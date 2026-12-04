@@ -150,8 +150,7 @@ def main():
     notas.sort(key=lambda n: n["fecha"], reverse=True)
     notas = notas[:MAX_NOTAS]
     for n in notas:
-        if not n["imagen"]:
-            n["imagen"] = imagen_og(n["enlace"])
+        n["imagen"] = imagen_og(n["enlace"]) or n["imagen"]
         n["imagen"] = ajustar(n["imagen"]) if n["imagen"] else ""
     print(f"{sum(1 for n in notas if n['imagen'])} de {len(notas)} notas con foto del medio.")
     salida = {
