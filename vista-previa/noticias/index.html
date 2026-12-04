@@ -123,7 +123,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
   function propia(n){ const op = FOTOS[GRUPOS[n.tema] || 'Fiscal']; return 'img/' + op[n._g % op.length] + '.jpg'; }
   function foto(n){ return n.imagen || propia(n); }
-  function poner(img, n){ img.src = foto(n); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.addEventListener('error', ()=>{ if (!img.dataset.cambio){ img.dataset.cambio = 1; img.src = propia(n); } }); }
+  function poner(img, n){ img.src = foto(n); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; const cambiar = ()=>{ if (!img.dataset.cambio){ img.dataset.cambio = 1; img.src = propia(n); } }; img.addEventListener('error', cambiar); img.addEventListener('load', ()=>{ if (img.naturalWidth < 400) cambiar(); }); }
   function enlace(n){ const a = el('a'); a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener'; return a; }
   function intercalar(lista){
     const por = {}; lista.forEach(n=>{ const g = GRUPOS[n.tema] || 'Fiscal'; (por[g] = por[g] || []).push(n); });
