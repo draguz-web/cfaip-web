@@ -265,8 +265,19 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 .cerro-pie{display:block;width:100%;height:auto;min-height:70px;color:var(--fondo-pie);margin-bottom:-1px}
 
 
+.noticias{border-top:1px solid var(--linea-osc)}
+.notas-inicio{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.notas-inicio a{display:flex;flex-direction:column;height:100%;background:var(--fondo-2);border:1px solid var(--linea-osc);border-radius:6px;overflow:hidden;color:var(--texto);text-decoration:none;transition:border-color .15s,transform .15s}
+.notas-inicio a:hover{border-color:var(--acero);transform:translateY(-3px)}
+.notas-inicio img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#22252a}
+.notas-inicio .cuerpo{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.notas-inicio .etiqueta{margin:0;font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--enlace)}
+.notas-inicio h3{font-size:1.08rem;font-stretch:100%;font-weight:700;line-height:1.3}
+.notas-inicio .meta{margin:auto 0 0;font-family:var(--sans);font-size:.85rem;color:var(--texto-2)}
+.notas-todas{display:table;margin:0 auto}
 @media (max-width:900px){
   .barra nav a:not(.boton){display:none}
+  .notas-inicio{grid-template-columns:1fr}
   .solicitar .contenedor{grid-template-columns:1fr;gap:36px}
   .portada h1{margin-top:14px}
   .portada{padding:3vh 0 7vh}
@@ -416,6 +427,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   </a>
   <nav aria-label="Principal">
     <a href="#servicios">Servicios</a>
+    <a href="#noticias">Noticias</a>
     <a href="#contacto">Contacto</a>
     <a class="boton claro" href="https://wa.me/528140297419" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span>81 4029 7419</span></a>
   </nav>
@@ -557,6 +569,17 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     </div>
   </section>
 
+  <section class="seccion noticias" id="noticias" hidden>
+    <div class="contenedor">
+      <div class="encabezado">
+        <h2>Noticias</h2>
+        <p>Lo más reciente en temas fiscales, créditos, IMSS e Infonavit. Se actualiza todos los días.</p>
+      </div>
+      <ul class="notas-inicio" id="notas-inicio"></ul>
+      <a class="boton blanco notas-todas" href="noticias/">Ver todas las noticias</a>
+    </div>
+  </section>
+
 </main>
 
 <svg class="cerro-pie" viewBox="0 70 1440 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -610,6 +633,32 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   </form>
 </section>
 
+<script>
+(function(){
+  const GRUPOS = {'SAT contribuyentes México':'Fiscal','reforma fiscal México':'Fiscal','créditos PyMEs México':'Créditos','Bancomext financiamiento':'Créditos','IMSS patrones':'IMSS e Infonavit','Infonavit crédito':'IMSS e Infonavit'};
+  const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Créditos':['creditos-1','creditos-2'],'IMSS e Infonavit':['imss-1','imss-2']}, usadas = {};
+  const caja = document.getElementById('notas-inicio');
+  const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
+  fetch('noticias/noticias.json', {cache:'no-store'}).then(r => r.json()).then(data=>{
+    const notas = data.notas || [], por = {}, elegidas = [];
+    notas.forEach(n=>{ const g = GRUPOS[n.tema] || 'Fiscal'; (por[g] = por[g] || []).push(n); });
+    const filas = Object.values(por);
+    for (let i = 0; elegidas.length < Math.min(3, notas.length); i++) filas.forEach(f=>{ if (f[i] && elegidas.length < 3) elegidas.push(f[i]); });
+    if (!elegidas.length) return;
+    elegidas.forEach(n=>{
+      const g = GRUPOS[n.tema] || 'Fiscal', k = usadas[g] = (usadas[g] || 0) + 1, propia = 'noticias/img/' + FOTOS[g][(k - 1) % 2] + '.jpg';
+      const li = el('li'), a = el('a'), img = el('img'), c = el('div', '', 'cuerpo');
+      a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener';
+      img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.width = 640; img.height = 360; img.src = n.imagen || propia;
+      const cambiar = ()=>{ if (!img.dataset.cambio){ img.dataset.cambio = 1; img.src = propia; } };
+      img.addEventListener('error', cambiar); img.addEventListener('load', ()=>{ if (img.naturalWidth < 400) cambiar(); });
+      c.append(el('p', g, 'etiqueta'), el('h3', n.titulo), el('p', (n.fuente || '') + ' · ' + new Date(n.fecha).toLocaleDateString('es-MX',{day:'numeric',month:'long'}), 'meta'));
+      a.append(img, c); li.append(a); caja.append(li);
+    });
+    document.getElementById('noticias').hidden = false;
+  }).catch(()=>{});
+})();
+</script>
 <script>
 (function(){
   if ('scrollRestoration' in history && !location.hash) { history.scrollRestoration = 'manual'; scrollTo(0,0); }
