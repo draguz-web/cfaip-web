@@ -275,9 +275,23 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 .notas-inicio h3{font-size:1.08rem;font-stretch:100%;font-weight:700;line-height:1.3}
 .notas-inicio .meta{margin:auto 0 0;font-family:var(--sans);font-size:.85rem;color:var(--texto-2)}
 .notas-todas{display:table;margin:0 auto}
+.notas-puntos{display:none}
+@media (min-width:901px){.notas-inicio li:nth-child(n+4){display:none}}
 @media (max-width:900px){
   .barra nav a:not(.boton){display:none}
-  .notas-inicio{grid-template-columns:1fr}
+  .notas-inicio{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px 14px;padding:0 24px 6px;scroll-padding:0 24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .notas-inicio::-webkit-scrollbar{display:none}
+  .notas-inicio li{flex:0 0 84%;scroll-snap-align:start}
+  .notas-inicio a{position:relative;aspect-ratio:4/5;border:0;border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.8)}
+  .notas-inicio a:hover{transform:none}
+  .notas-inicio img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+  .notas-inicio .cuerpo{position:relative;margin-top:auto;flex:0 0 auto;padding:90px 20px 22px;background:linear-gradient(to top,rgba(10,11,13,.96) 0%,rgba(10,11,13,.85) 55%,rgba(10,11,13,0) 100%)}
+  .notas-inicio .etiqueta{align-self:flex-start;background:var(--acero);color:#fff;padding:4px 10px;border-radius:99px;font-size:.7rem}
+  .notas-inicio h3{font-size:1.32rem;line-height:1.25;color:#fff}
+  .notas-inicio .meta{margin:4px 0 0;color:#C9CDD3}
+  .notas-puntos{display:flex;justify-content:center;gap:8px;margin:0 0 30px}
+  .notas-puntos span{width:8px;height:8px;border-radius:99px;background:var(--linea-osc);transition:width .2s,background .2s}
+  .notas-puntos span.activo{width:22px;background:var(--acero)}
   .solicitar .contenedor{grid-template-columns:1fr;gap:36px}
   .portada h1{margin-top:14px}
   .portada{padding:3vh 0 7vh}
@@ -289,6 +303,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 }
 @media (max-width:560px){
   .contenedor{padding:0 16px}
+  .notas-inicio{margin:0 -16px 14px;padding:0 16px 6px;scroll-padding:0 16px}
   .marca img{width:52px;height:52px}
   .marca span{font-size:1.2rem}
   .marca small{display:none}
@@ -576,6 +591,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         <p>Lo más reciente en temas fiscales, créditos, IMSS e Infonavit. Se actualiza todos los días.</p>
       </div>
       <ul class="notas-inicio" id="notas-inicio"></ul>
+      <div class="notas-puntos" id="notas-puntos" aria-hidden="true"></div>
       <a class="boton blanco notas-todas" href="noticias/">Ver todas las noticias</a>
     </div>
   </section>
@@ -643,7 +659,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     const notas = data.notas || [], por = {}, elegidas = [];
     notas.forEach(n=>{ const g = GRUPOS[n.tema] || 'Fiscal'; (por[g] = por[g] || []).push(n); });
     const filas = Object.values(por);
-    for (let i = 0; elegidas.length < Math.min(3, notas.length); i++) filas.forEach(f=>{ if (f[i] && elegidas.length < 3) elegidas.push(f[i]); });
+    for (let i = 0; elegidas.length < Math.min(6, notas.length); i++) filas.forEach(f=>{ if (f[i] && elegidas.length < 6) elegidas.push(f[i]); });
     if (!elegidas.length) return;
     elegidas.forEach(n=>{
       const g = GRUPOS[n.tema] || 'Fiscal', k = usadas[g] = (usadas[g] || 0) + 1, propia = 'noticias/img/' + FOTOS[g][(k - 1) % 2] + '.jpg';
@@ -655,6 +671,12 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
       c.append(el('p', g, 'etiqueta'), el('h3', n.titulo), el('p', (n.fuente || '') + ' · ' + new Date(n.fecha).toLocaleDateString('es-MX',{day:'numeric',month:'long'}), 'meta'));
       a.append(img, c); li.append(a); caja.append(li);
     });
+    const puntos = document.getElementById('notas-puntos');
+    elegidas.forEach((n, i)=>puntos.append(el('span', '', i ? '' : 'activo')));
+    caja.addEventListener('scroll', ()=>{
+      const ancho = caja.firstElementChild.offsetWidth + 14, i = Math.round(caja.scrollLeft / ancho);
+      [...puntos.children].forEach((p, j)=>p.classList.toggle('activo', j === Math.min(i, elegidas.length - 1)));
+    }, {passive:true});
     document.getElementById('noticias').hidden = false;
   }).catch(()=>{});
 })();
@@ -692,11 +714,6 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         [], [{ items: [
           ['Auditoría de "Empresa Limpia" (Due Diligence Express)', 'Verificación exhaustiva de que la sociedad no tiene deudas, juicios laborales, créditos fiscales ante el SAT/IMSS/INFONAVIT, ni antecedentes en listas negras (Art. 69-B del CFF).'],
           ['Gestión de entrega de documentación corporativa', 'Entrega de testimonio notarial original, boleta de inscripción en el Registro Público de Comercio (RPC), Constancia de Situación Fiscal, e.firma vigente, libros corporativos y sellos.']
-        ]}, { t: 'Para vendedores (traspasos de sociedades inactivas)', intro: 'Enfocados en dueños de empresas que dejaron de operar o se constituyeron y nunca se usaron, y buscan recuperar su inversión sin pasar por el costoso y largo proceso de liquidación.', items: [
-          ['Diagnóstico previo a la venta', 'Revisión del estatus fiscal y corporativo para confirmar que la empresa está al corriente en declaraciones (en ceros) y apta para ser transferida.'],
-          ['Valuación por antigüedad y características', 'Determinación del precio de venta según los años de constitución, registros especiales (como REPSE, padrón de importadores, permisos) o historial crediticio limpio.'],
-          ['Intermediación confidencial', 'Conexión directa con compradores verificados para evitar el mal uso de la razón social antes del cierre.'],
-          ['Qué incluye el traspaso', ['Elaboración de contratos de compraventa de acciones o partes sociales.', 'Asambleas de cambio de administración y poderes.', 'Actualización ante el SAT y Registro Público.', 'Modificación de objeto social o denominación (opcional).']]
         ]}], [], ['Compra', 'Venta']],
       ['Apertura de empresas', 'Asesoría y gestión de trámites para la creación y formalización de nuevos negocios.',
         ['Identificación oficial y CURP de los socios', 'Constancia de situación fiscal de los socios', 'Comprobante del domicilio donde operará el negocio', 'Giro o actividad del negocio', 'Nombre propuesto para la empresa']],
