@@ -64,14 +64,34 @@ def imagen_rss(item):
 def ajustar(img):
     if img.startswith("http://"):
         img = "https://" + img[7:]
-    if "bing.com/th" in img and "&w=" not in img:
-        img += "&w=640&h=360&c=7"
+    if "bing.com/th" in img:
+        img = re.sub(r"&(w|h|c)=\d+", "", img) + "&w=1200&h=1200&c=7"
     return img
+
+
+def imagen_msn(url):
+    m = re.search(r"/ar-(AA\w+)", url)
+    if not m:
+        return ""
+    try:
+        datos = json.loads(leer(f"https://assets.msn.com/content/view/v2/Detail/es-mx/{m.group(1)}"))
+    except Exception:
+        return ""
+    fotos = datos.get("imageResources") or []
+    if datos.get("thumbnail", {}).get("image", {}).get("url"):
+        fotos.append(datos["thumbnail"]["image"])
+    fotos = [f for f in fotos if isinstance(f, dict) and str(f.get("url", "")).startswith("http")]
+    if not fotos:
+        return ""
+    mejor = max(fotos, key=lambda f: f.get("width") or 0)
+    return mejor["url"]
 
 
 def imagen_og(url):
     if "news.google.com" in url:
         return ""
+    if "msn.com" in url:
+        return imagen_msn(url)
     try:
         pagina = leer(url, 400_000).decode("utf-8", "ignore")
     except Exception:
