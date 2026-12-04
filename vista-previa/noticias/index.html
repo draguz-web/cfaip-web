@@ -48,17 +48,35 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 .filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
 .filtros button{font-family:var(--sans);font-weight:600;font-size:.92rem;color:var(--texto-2);background:transparent;border:1px solid var(--linea);border-radius:999px;padding:8px 16px;cursor:pointer}
 .filtros button[aria-pressed="true"]{background:var(--acero);border-color:var(--acero);color:#fff}
-.notas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.nota a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:var(--fondo-2);border:1px solid var(--linea);border-top:3px solid var(--acero);border-radius:10px;padding:22px 22px 20px;transition:border-color .2s,transform .2s}
+.diseno{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}
+.notas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.nota a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:var(--fondo-2);border:1px solid var(--linea);border-radius:10px;overflow:hidden;transition:border-color .2s,transform .2s}
 .nota a:hover{border-color:var(--acero-cl);transform:translateY(-2px)}
+.nota img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#22252a}
+.nota .cuerpo{display:flex;flex-direction:column;flex:1;padding:20px 22px 20px}
 .etiqueta{font-family:var(--sans);font-weight:650;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--acero-cl);margin:0 0 10px}
-.nota h2{font-family:var(--sans);font-weight:700;font-size:1.12rem;line-height:1.3;margin:0 0 16px;flex:1}
-.meta{font-family:var(--sans);font-size:.86rem;color:var(--texto-2);display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--linea);padding-top:12px}
-.meta span:last-child{color:var(--acero-cl);white-space:nowrap}
-.vacio{border:1px dashed var(--linea);border-radius:10px;padding:32px;color:var(--texto-2);text-align:center}
+.nota h2{font-family:var(--sans);font-weight:750;font-size:1.25rem;line-height:1.28;margin:0 0 14px;flex:1}
+.meta{font-family:var(--sans);font-size:.86rem;color:var(--texto-2);display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px}
+.seguir{font-family:var(--sans);font-weight:650;font-size:.9rem;color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--acero)}
+.lateral{position:sticky;top:24px;display:flex;flex-direction:column;gap:24px}
+.buscar{display:block}
+.buscar input{width:100%;font:inherit;font-family:var(--sans);font-size:1rem;color:var(--texto);background:var(--fondo-2);border:1px solid var(--linea);border-radius:8px;padding:12px 14px}
+.buscar input::placeholder{color:#8B9099}
+.buscar input:focus{outline:2px solid var(--acero);outline-offset:1px}
+.recientes{background:var(--fondo-2);border:1px solid var(--linea);border-radius:10px;padding:20px}
+.recientes h3{font-family:var(--sans);font-weight:750;font-size:1.05rem;margin:0 0 14px;padding-left:12px;border-left:3px solid var(--acero)}
+.recientes ol{list-style:none;margin:0;padding:0}
+.recientes li+li{border-top:1px solid var(--linea)}
+.recientes a{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:start;padding:12px 0;text-decoration:none}
+.recientes img{width:72px;height:54px;object-fit:cover;border-radius:6px}
+.recientes strong{display:block;font-family:var(--serif);font-weight:500;font-size:.95rem;line-height:1.35}
+.recientes small{display:block;font-family:var(--sans);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--texto-2);margin-top:4px}
+.recientes a:hover strong{text-decoration:underline}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.vacio{border:1px dashed var(--linea);border-radius:10px;padding:32px;color:var(--texto-2);text-align:center;grid-column:1/-1}
 .aviso{font-family:var(--sans);font-size:.85rem;color:var(--texto-2);margin:32px 0 0;max-width:70ch}
-@media (max-width:960px){.notas{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:620px){.contenedor{padding:0 16px}.notas{grid-template-columns:1fr}main{padding:40px 0 64px}.marca span{font-size:1.1rem}.marca img{width:42px;height:42px}}
+@media (max-width:1000px){.diseno{grid-template-columns:1fr}.lateral{position:static;order:-1}.recientes{display:none}}
+@media (max-width:680px){.contenedor{padding:0 16px}.notas{grid-template-columns:1fr}main{padding:40px 0 64px}.marca span{font-size:1.1rem}.marca img{width:42px;height:42px}}
 </style>
 </head>
 <body>
@@ -74,7 +92,13 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
     <p class="intro">Lo más reciente en temas fiscales, créditos y obligaciones patronales en México, reunido cada mañana de medios nacionales.</p>
     <p class="actualizado" id="actualizado">Actualización diaria</p>
     <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tema"></div>
-    <ul class="notas" id="notas"></ul>
+    <div class="diseno">
+      <ul class="notas" id="notas"></ul>
+      <aside class="lateral">
+        <label class="buscar"><span class="oculto">Buscar noticias</span><input type="search" id="buscar" placeholder="Buscar" autocomplete="off"></label>
+        <section class="recientes"><h3>Publicaciones recientes</h3><ol id="recientes"></ol></section>
+      </aside>
+    </div>
     <p class="aviso">Cada nota abre en el sitio del medio que la publicó. CFAIP no es autor de estas notas.</p>
   </div>
 </main>
@@ -88,42 +112,60 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
     'IMSS patrones':'IMSS e Infonavit',
     'Infonavit crédito':'IMSS e Infonavit'
   };
+  const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Créditos':['creditos-1','creditos-2'],'IMSS e Infonavit':['imss-1','imss-2']};
   const lista = document.getElementById('notas');
+  const recientes = document.getElementById('recientes');
   const filtros = document.getElementById('filtros');
+  const buscar = document.getElementById('buscar');
   const fecha = d => new Date(d).toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'});
-  let todas = [];
-  function pintar(grupo){
+  const sinAcentos = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  let todas = [], grupo = 'Todas';
+  const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
+  function foto(n){ const op = FOTOS[GRUPOS[n.tema] || 'Fiscal']; return 'img/' + op[n._g % op.length] + '.jpg'; }
+  function enlace(n){ const a = el('a'); a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener'; return a; }
+  function intercalar(lista){
+    const por = {}; lista.forEach(n=>{ const g = GRUPOS[n.tema] || 'Fiscal'; (por[g] = por[g] || []).push(n); });
+    const filas = Object.values(por), out = [];
+    for (let i = 0; out.length < lista.length; i++) filas.forEach(f=>{ if (f[i]) out.push(f[i]); });
+    return out;
+  }
+  function pintar(){
     lista.replaceChildren();
-    const visibles = todas.filter(n => grupo === 'Todas' || GRUPOS[n.tema] === grupo);
-    if (!visibles.length){
-      const li = document.createElement('li'); li.className = 'vacio'; li.style.gridColumn = '1/-1';
-      li.textContent = 'Las noticias se cargan cada mañana. Vuelva a consultar en unas horas.';
-      lista.append(li); return;
-    }
+    const q = sinAcentos(buscar.value.trim());
+    const mezcla = grupo === 'Todas' ? intercalar(todas) : todas;
+    const visibles = mezcla.filter(n => (grupo === 'Todas' || GRUPOS[n.tema] === grupo) && (!q || sinAcentos(n.titulo + ' ' + n.fuente).includes(q)));
+    if (!visibles.length){ lista.append(el('li', todas.length ? 'No hay noticias con esa búsqueda.' : 'Las noticias se cargan cada mañana. Vuelva a consultar en unas horas.', 'vacio')); return; }
     visibles.forEach(n=>{
-      const li = document.createElement('li'); li.className = 'nota';
-      const a = document.createElement('a'); a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener';
-      const et = document.createElement('p'); et.className = 'etiqueta'; et.textContent = GRUPOS[n.tema] || 'General';
-      const h = document.createElement('h2'); h.textContent = n.titulo;
-      const m = document.createElement('div'); m.className = 'meta';
-      const f = document.createElement('span'); f.textContent = n.fuente || '';
-      const d = document.createElement('span'); d.textContent = fecha(n.fecha);
-      m.append(f, d); a.append(et, h, m); li.append(a); lista.append(li);
+      const li = el('li', '', 'nota'), a = enlace(n), img = el('img'), c = el('div', '', 'cuerpo'), m = el('p', '', 'meta');
+      img.src = foto(n); img.alt = ''; img.loading = 'lazy'; img.width = 640; img.height = 360;
+      m.append(el('span', n.fuente || ''), el('span', fecha(n.fecha)));
+      c.append(el('p', GRUPOS[n.tema] || 'General', 'etiqueta'), el('h2', n.titulo), m, el('span', 'Continuar leyendo ›', 'seguir'));
+      a.append(img, c); li.append(a); lista.append(li);
+    });
+  }
+  function laterales(){
+    recientes.replaceChildren();
+    todas.slice(0,5).forEach(n=>{
+      const li = el('li'), a = enlace(n), img = el('img'), t = el('span');
+      img.src = foto(n); img.alt = ''; img.loading = 'lazy'; img.width = 72; img.height = 54;
+      t.append(el('strong', n.titulo), el('small', fecha(n.fecha) + ' · ' + (n.fuente || '')));
+      a.append(img, t); li.append(a); recientes.append(li);
     });
   }
   function botones(){
     ['Todas', ...new Set(todas.map(n => GRUPOS[n.tema]).filter(Boolean))].forEach((g,i)=>{
-      const b = document.createElement('button'); b.type = 'button'; b.textContent = g; b.setAttribute('aria-pressed', i === 0);
-      b.addEventListener('click', ()=>{ filtros.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed', x === b)); pintar(g); });
+      const b = el('button', g); b.type = 'button'; b.setAttribute('aria-pressed', i === 0);
+      b.addEventListener('click', ()=>{ filtros.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed', x === b)); grupo = g; pintar(); });
       filtros.append(b);
     });
   }
+  buscar.addEventListener('input', pintar);
   fetch('noticias.json', {cache:'no-store'}).then(r => r.json()).then(data=>{
-    todas = data.notas || [];
+    const cuenta = {}; todas = (data.notas || []).map(n=>{ const g = GRUPOS[n.tema] || 'Fiscal'; cuenta[g] = (cuenta[g] || 0) + 1; return Object.assign(n,{_g:cuenta[g] - 1}); });
     if (data.actualizado) document.getElementById('actualizado').textContent = 'Actualizado el ' + fecha(data.actualizado);
-    if (todas.length) botones();
-    pintar('Todas');
-  }).catch(()=>pintar('Todas'));
+    if (todas.length){ botones(); laterales(); }
+    pintar();
+  }).catch(pintar);
 })();
 </script>
 </body>
