@@ -1,5 +1,7 @@
+import html
 import json
 import os
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -18,43 +20,125 @@ TEMAS = [
 MAX_NOTAS = 12
 DIAS = 14
 SALIDA = sys.argv[1] if len(sys.argv) > 1 else "vista-previa/noticias/noticias.json"
+AGENTE = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 
-def leer(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (noticias)"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+def leer(url, limite=None):
+    req = urllib.request.Request(url, headers={"User-Agent": AGENTE, "Accept-Language": "es-MX,es;q=0.9"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read(limite) if limite else r.read()
 
 
-def notas_de(xml):
+def local(tag):
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def hijo(item, nombre):
+    for e in item:
+        if local(e.tag) == nombre:
+            return e
+    return None
+
+
+def texto(item, nombre):
+    e = hijo(item, nombre)
+    return (e.text or "").strip() if e is not None else ""
+
+
+def enlace_real(url):
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    return q["url"][0] if "bing.com" in url and "url" in q else url
+
+
+def imagen_rss(item):
+    for e in item:
+        nombre = local(e.tag)
+        if nombre == "image" and (e.text or "").startswith("http"):
+            return e.text.strip()
+        if nombre in ("content", "thumbnail", "enclosure") and e.get("url", "").startswith("http"):
+            if nombre != "enclosure" or e.get("type", "image").startswith("image"):
+                return e.get("url")
+    return ""
+
+
+def ajustar(img):
+    if img.startswith("http://"):
+        img = "https://" + img[7:]
+    if "bing.com/th" in img and "&w=" not in img:
+        img += "&w=640&h=360&c=7"
+    return img
+
+
+def imagen_og(url):
+    if "news.google.com" in url:
+        return ""
+    try:
+        pagina = leer(url, 400_000).decode("utf-8", "ignore")
+    except Exception:
+        return ""
+    for patron in (
+        r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+        r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)',
+    ):
+        m = re.search(patron, pagina, re.I)
+        if m:
+            img = html.unescape(m.group(1)).strip()
+            return urllib.parse.urljoin(url, img) if img else ""
+    return ""
+
+
+def fuente_de(url):
+    host = urllib.parse.urlparse(url).netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def notas_de(xml, origen):
     raiz = ET.fromstring(xml)
-    for item in raiz.iter("item"):
-        titulo = (item.findtext("title") or "").strip()
-        fuente = (item.findtext("source") or "").strip()
-        if fuente and titulo.endswith(" - " + fuente):
+    for item in raiz.iter():
+        if local(item.tag) != "item":
+            continue
+        titulo = html.unescape(texto(item, "title"))
+        enlace = enlace_real(texto(item, "link"))
+        fuente = texto(item, "source")
+        if origen == "google" and fuente and titulo.endswith(" - " + fuente):
             titulo = titulo[: -len(" - " + fuente)].strip()
-        enlace = (item.findtext("link") or "").strip()
+        if not fuente:
+            fuente = fuente_de(enlace)
         try:
-            fecha = parsedate_to_datetime(item.findtext("pubDate"))
+            fecha = parsedate_to_datetime(texto(item, "pubdate"))
         except Exception:
             continue
+        if fecha.tzinfo is None:
+            fecha = fecha.replace(tzinfo=timezone.utc)
         if titulo and enlace:
-            yield {"titulo": titulo, "fuente": fuente, "enlace": enlace, "fecha": fecha}
+            yield {"titulo": titulo, "fuente": fuente, "enlace": enlace, "fecha": fecha, "imagen": imagen_rss(item)}
+
+
+def buscar(tema):
+    q = urllib.parse.quote(tema)
+    fuentes = [
+        ("bing", f"https://www.bing.com/news/search?q={q}&format=rss&setlang=es-MX&cc=MX"),
+        ("google", f"https://news.google.com/rss/search?q={urllib.parse.quote(f'{tema} when:{DIAS}d')}&hl=es-419&gl=MX&ceid=MX:es-419"),
+    ]
+    for origen, url in fuentes:
+        try:
+            notas = list(notas_de(leer(url), origen))
+        except Exception as e:
+            print(f"{origen} sin respuesta para {tema}: {e}")
+            continue
+        if notas:
+            print(f"{origen}: {len(notas)} notas para {tema}")
+            return notas
+    return []
 
 
 def main():
     limite = datetime.now(timezone.utc) - timedelta(days=DIAS)
     vistas, notas = set(), []
     for tema in TEMAS:
-        q = urllib.parse.quote(f"{tema} when:{DIAS}d")
-        url = f"https://news.google.com/rss/search?q={q}&hl=es-419&gl=MX&ceid=MX:es-419"
-        try:
-            xml = leer(url)
-        except Exception as e:
-            print(f"Sin respuesta para {tema}: {e}")
-            continue
-        for n in notas_de(xml):
-            clave = n["titulo"].lower()
+        for n in buscar(tema):
+            clave = re.sub(r"\W+", " ", n["titulo"].lower()).strip()
             if n["fecha"] < limite or clave in vistas:
                 continue
             vistas.add(clave)
@@ -64,14 +148,20 @@ def main():
         print("No se obtuvieron notas; se conserva el archivo anterior.")
         return
     notas.sort(key=lambda n: n["fecha"], reverse=True)
+    notas = notas[:MAX_NOTAS]
+    for n in notas:
+        if not n["imagen"]:
+            n["imagen"] = imagen_og(n["enlace"])
+        n["imagen"] = ajustar(n["imagen"]) if n["imagen"] else ""
+    print(f"{sum(1 for n in notas if n['imagen'])} de {len(notas)} notas con foto del medio.")
     salida = {
         "actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-        "notas": [dict(n, fecha=n["fecha"].isoformat(timespec="minutes")) for n in notas[:MAX_NOTAS]],
+        "notas": [dict(n, fecha=n["fecha"].isoformat(timespec="minutes")) for n in notas],
     }
     os.makedirs(os.path.dirname(SALIDA) or ".", exist_ok=True)
     with open(SALIDA, "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, indent=1)
-    print(f"{len(salida['notas'])} notas guardadas.")
+    print(f"{len(notas)} notas guardadas.")
 
 
 if __name__ == "__main__":

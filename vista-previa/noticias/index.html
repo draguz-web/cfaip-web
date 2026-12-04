@@ -121,7 +121,9 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
   const sinAcentos = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   let todas = [], grupo = 'Todas';
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
-  function foto(n){ const op = FOTOS[GRUPOS[n.tema] || 'Fiscal']; return 'img/' + op[n._g % op.length] + '.jpg'; }
+  function propia(n){ const op = FOTOS[GRUPOS[n.tema] || 'Fiscal']; return 'img/' + op[n._g % op.length] + '.jpg'; }
+  function foto(n){ return n.imagen || propia(n); }
+  function poner(img, n){ img.src = foto(n); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.addEventListener('error', ()=>{ if (!img.dataset.cambio){ img.dataset.cambio = 1; img.src = propia(n); } }); }
   function enlace(n){ const a = el('a'); a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener'; return a; }
   function intercalar(lista){
     const por = {}; lista.forEach(n=>{ const g = GRUPOS[n.tema] || 'Fiscal'; (por[g] = por[g] || []).push(n); });
@@ -137,7 +139,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
     if (!visibles.length){ lista.append(el('li', todas.length ? 'No hay noticias con esa búsqueda.' : 'Las noticias se cargan cada mañana. Vuelva a consultar en unas horas.', 'vacio')); return; }
     visibles.forEach(n=>{
       const li = el('li', '', 'nota'), a = enlace(n), img = el('img'), c = el('div', '', 'cuerpo'), m = el('p', '', 'meta');
-      img.src = foto(n); img.alt = ''; img.loading = 'lazy'; img.width = 640; img.height = 360;
+      poner(img, n); img.width = 640; img.height = 360;
       m.append(el('span', n.fuente || ''), el('span', fecha(n.fecha)));
       c.append(el('p', GRUPOS[n.tema] || 'General', 'etiqueta'), el('h2', n.titulo), m, el('span', 'Continuar leyendo ›', 'seguir'));
       a.append(img, c); li.append(a); lista.append(li);
@@ -147,7 +149,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
     recientes.replaceChildren();
     todas.slice(0,5).forEach(n=>{
       const li = el('li'), a = enlace(n), img = el('img'), t = el('span');
-      img.src = foto(n); img.alt = ''; img.loading = 'lazy'; img.width = 72; img.height = 54;
+      poner(img, n); img.width = 72; img.height = 54;
       t.append(el('strong', n.titulo), el('small', fecha(n.fecha) + ' · ' + (n.fuente || '')));
       a.append(img, t); li.append(a); recientes.append(li);
     });
