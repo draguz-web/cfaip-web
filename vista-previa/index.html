@@ -217,6 +217,13 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 .ficha-temas details>ul li{margin-bottom:4px}
 .ficha-temas details>ul li::marker{color:var(--acero)}
 .ficha-temas-wa{display:inline-block;margin:0 14px 14px 18px;font-family:var(--sans);font-weight:650;font-size:.9rem;color:var(--acero-osc)}
+.ficha-tema-solo{font-family:var(--sans);font-weight:650;font-size:.98rem;padding:12px 14px;border:1px solid #DCDFE3;border-left:4px solid var(--acero);border-radius:8px;margin-bottom:8px;background:#fff}
+.ficha-eleccion{border:0;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ficha-eleccion[hidden]{display:none}
+.ficha-eleccion legend{font-family:var(--sans);font-weight:650;font-size:1rem;margin-bottom:10px;padding:0}
+.ficha-eleccion label{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:650;font-size:1rem;border:1.5px solid #C9CFD6;border-radius:8px;padding:12px 18px;cursor:pointer;background:#fff;min-width:130px}
+.ficha-eleccion label:has(input:checked){border-color:var(--acero-osc);background:#EEF1F4}
+.ficha-eleccion input{width:20px;height:20px;accent-color:var(--acero-osc);margin:0}
 .ficha-temas-intro{margin:0 0 12px}
 .ficha-casillas{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ficha-casillas a{display:block;color:inherit;text-decoration:none;font-family:var(--sans);font-weight:650;font-size:.98rem;line-height:1.3;background:#EEF1F4;border:1px solid #D3DAE2;border-left:4px solid var(--acero);border-radius:8px;padding:14px 14px 14px 40px;position:relative}
@@ -487,6 +494,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
       </header>
       <ul class="ficha-casillas" id="ficha-casillas" hidden></ul>
       <p id="ficha-desc" style="white-space:pre-line"></p>
+      <fieldset class="ficha-eleccion" id="ficha-eleccion" hidden><legend>¿Qué le interesa?</legend></fieldset>
       <div class="ficha-temas" id="ficha-temas" hidden></div>
       <h4 id="ficha-docs-titulo">Documentos a solicitar (si el trámite lo requiere)</h4>
       <ul class="ficha-docs" id="ficha-docs"></ul>
@@ -558,7 +566,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   <div class="contenedor">
     <div class="rejilla">
       <div>
-        <h2>¿Por dónde empezamos?</h2>
+        <h2>CFAIP Consultores</h2>
         <a class="boton" href="https://wa.me/528140297419" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp</a>
       </div>
       <dl>
@@ -620,20 +628,19 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         ['Identificación oficial (INE) y CURP', 'Comprobante de domicilio reciente', 'Constancia de situación fiscal (RFC)', 'Estados de cuenta bancarios de los últimos 3 a 6 meses', 'Declaraciones o estados financieros, si es negocio', 'Acta constitutiva y poderes, si es persona moral']],
       ['Apoyo gubernamental', 'Te ayudamos a identificar oportunidades de apoyo gubernamental y financiamiento, orientándote durante el proceso para acceder a los recursos disponibles.\n\nAsimismo, brindamos apoyo en la gestión de trámites y procesos administrativos, contribuyendo a agilizar los procedimientos burocráticos y simplificar los procesos ante las instituciones correspondientes.',
         ['Identificación oficial y CURP del representante', 'Constancia de situación fiscal', 'Comprobante de domicilio del negocio', 'Descripción del proyecto o del uso del apoyo', 'Estados de cuenta de los últimos 12 meses']],
-      ['Créditos para exportadores e importadores', 'Brindamos asesoría y gestión para que empresas dedicadas al comercio internacional puedan identificar y acceder a alternativas de financiamiento destinadas a operaciones de importación y exportación, capital de trabajo y expansión comercial, de acuerdo con las necesidades de cada negocio.',
+      ['Créditos para exportadores e importadores', 'Brindamos asesoría y gestión para empresas dedicadas al comercio internacional puedan identificar y acceder a alternativas de financiamiento destinadas a operaciones de importación y exportación, capital de trabajo y expansión comercial, de acuerdo las necesidades de cada negocio.',
         [], [{ t: 'Soluciones que gestionamos', items: [
-          ['Créditos para Capital de Trabajo y Equipamiento', 'Gestionar líneas de crédito como el programa Crédito PyMEx de Bancomext (para necesidades menores a 3 millones de dólares) o financiamiento directo para empresas más grandes.'],
-          ['Factoraje Internacional y Descuento de Facturas', 'Ayudar a los exportadores a adelantar el cobro de sus facturas emitidas en el extranjero para obtener liquidez inmediata sin esperar los plazos de pago del comprador.'],
-          ['Instrumentos de Pago y Garantía', 'Asesorar en la apertura y negociación de Cartas de Crédito (créditos documentarios) y seguros de crédito a la exportación para proteger a tus clientes contra el impago internacional.'],
-          ['Optimización de Recursos y Programas Fiscales', 'Guiar a las empresas en la obtención de beneficios arancelarios y devolución de impuestos mediante programas de la Secretaría de Economía como IMMEX, PROSEC y Drawback.']
+          ['Créditos para Capital de Trabajo y Equipamiento', 'Gestionar líneas de crédito como el programa Crédito PyMEx de Bancomext (hasta 3 millones de dólares) o financiamiento empresarial mayor (más de 3 millones de dólares).'],
+          ['Factoraje Nacional y Internacional', 'Ayuda a adelantar el cobro de sus facturas emitidas para obtener liquidez inmediata.'],
+          ['Cartas de crédito', ''],
+          ['Gestión de estímulos y devoluciones, regularización y saneamiento fiscal y acceso a programas de fomento económico', '']
         ]}]],
       ['Créditos hipotecarios', 'Ofrecemos alternativas de financiamiento para la adquisición, construcción o remodelación de bienes inmuebles, brindando asesoría y acompañamiento durante el proceso para encontrar opciones acordes a las necesidades y posibilidades de cada cliente.',
         ['Identificación oficial y CURP', 'Comprobante de domicilio', 'Comprobantes de ingresos (recibos de nómina o estados de cuenta)', 'Constancia de situación fiscal', 'Datos de la propiedad que quiere comprar, si ya la tiene']]
     ]},
     emp: { nombre: 'Compra y venta de empresas', items: [
-      ['Compra y venta de empresas', 'Nos especializamos en la compra y venta de empresas de diversos giros comerciales.\nIdeales para clientes que necesitan una empresa con antigüedad.\n\nCompra y venta de empresas con activos y flujos.',
-        [], [{ t: 'Para compradores', items: [
-          ['Catálogo de sociedades disponibles', 'Oferta de empresas ya constituidas (S.A. de C.V., S. de R.L., S.A.P.I., etc.) con distintas antigüedades, objetos sociales amplios y regímenes fiscales.'],
+      ['Compra y venta de empresas (con y sin activos)', 'S.A. de C.V., S. de R.L., S.A.P.I., etc., con distintas antigüedades, objetos sociales amplios y regímenes fiscales.',
+        [], [{ items: [
           ['Auditoría de "Empresa Limpia" (Due Diligence Express)', 'Verificación exhaustiva de que la sociedad no tiene deudas, juicios laborales, créditos fiscales ante el SAT/IMSS/INFONAVIT, ni antecedentes en listas negras (Art. 69-B del CFF).'],
           ['Gestión de entrega de documentación corporativa', 'Entrega de testimonio notarial original, boleta de inscripción en el Registro Público de Comercio (RPC), Constancia de Situación Fiscal, e.firma vigente, libros corporativos y sellos.']
         ]}, { t: 'Para vendedores (traspasos de sociedades inactivas)', intro: 'Enfocados en dueños de empresas que dejaron de operar o se constituyeron y nunca se usaron, y buscan recuperar su inversión sin pasar por el costoso y largo proceso de liquidación.', items: [
@@ -641,7 +648,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
           ['Valuación por antigüedad y características', 'Determinación del precio de venta según los años de constitución, registros especiales (como REPSE, padrón de importadores, permisos) o historial crediticio limpio.'],
           ['Intermediación confidencial', 'Conexión directa con compradores verificados para evitar el mal uso de la razón social antes del cierre.'],
           ['Qué incluye el traspaso', ['Elaboración de contratos de compraventa de acciones o partes sociales.', 'Asambleas de cambio de administración y poderes.', 'Actualización ante el SAT y Registro Público.', 'Modificación de objeto social o denominación (opcional).']]
-        ]}]],
+        ]}], [], ['Compra', 'Venta']],
       ['Apertura de empresas', 'Asesoría y gestión de trámites para la creación y formalización de nuevos negocios.',
         ['Identificación oficial y CURP de los socios', 'Constancia de situación fiscal de los socios', 'Comprobante del domicilio donde operará el negocio', 'Giro o actividad del negocio', 'Nombre propuesto para la empresa']],
       ['Recuperación de e.firma', 'Apoyo en los procesos de recuperación y renovación de la firma electrónica ante el SAT.',
@@ -654,12 +661,12 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         []],
       ['Policía y Tránsito', 'Especificar qué servicio o asunto necesita atender para darle la atención pertinente.',
         []],
-      ['SAT', 'Ofrecemos asesoría y gestión de trámites ante el Servicio de Administración Tributaria (SAT), incluyendo renovación de e.firma, trámite de e.firma para personas morales por primera vez, cambios de domicilio fiscal, verificaciones de domicilio, actualización de datos fiscales, constancias de situación fiscal y aclaraciones administrativas.\n\nBrindamos acompañamiento y gestión remota en los trámites que lo permiten, facilitando los procesos y evitando desplazamientos y visitas innecesarias a las oficinas del SAT.',
-        ['RFC o constancia de situación fiscal', 'e.firma vigente, o identificación oficial para tramitarla', 'Comprobante de domicilio', 'Documento o requerimiento que recibió, si aplica']],
+      ['SAT', 'Ofrecemos asesoría y gestión de trámites ante el Servicio de Administración Tributaria (SAT), incluyendo renovación de e.firma, trámite de e.firma para personas morales por primera vez, cambios de domicilio fiscal, verificaciones de domicilio, actualización de datos fiscales, constancias de situación fiscal y aclaraciones administrativas.\n\nBrindamos acompañamiento y gestión remota en los trámites que lo permiten, facilitando los procesos.',
+        []],
       ['Nómina e IMSS', 'Especificar qué servicio o asunto necesita atender para darle la atención pertinente.',
         []],
       ['Desarrollo Urbano, Catastro, Registro Público y Notarías', 'Nuestros servicios incluyen regularización de propiedades, gestión de permisos y licencias, actualización de información catastral, inscripciones registrales, certificados, escrituras, trámites notariales y seguimiento de procesos administrativos y legales, facilitando la gestión y agilización de cada procedimiento.',
-        ['Escritura de la propiedad', 'Expediente catastral o recibo de predial', 'Identificación del propietario', 'Planos, si el trámite lo pide']],
+        ['Escritura de la propiedad', 'Expediente catastral o recibo de predial', 'Identificación del propietario', 'Planos (si el trámite lo requiere)']],
       ['Control Vehicular', 'Ofrecemos asesoría y gestión de trámites relacionados con el control vehicular, incluyendo altas y bajas de placas, cambios de propietario, refrendos, regularización de vehículos, aclaración de adeudos, pago de derechos y seguimiento de trámites ante las autoridades correspondientes, facilitando los procesos administrativos de manera ágil y profesional.',
         ['Identificación oficial', 'Factura del vehículo', 'Tarjeta de circulación', 'Comprobante de domicilio', 'Pagos de refrendo anteriores']],
       ['Registro de obras', 'Ofrecemos asesoría y gestión de trámites para el registro y regularización de obras ante las dependencias correspondientes, incluyendo licencias de construcción, permisos, manifestaciones de obra, registros, actualizaciones y seguimiento administrativo, facilitando el cumplimiento de los requisitos legales y normativos aplicables.',
@@ -668,26 +675,30 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         ['La boleta o el oficio de la multa', 'Identificación oficial', 'Cualquier documento relacionado con el caso']],
       ['Licencias y permisos', '',
         [], [{ items: [
-          ['Desarrollo urbano e inmobiliario', ['Licencias de uso de suelo.', 'Licencias de construcción.', 'Licencias de uso de edificación.', 'Demoliciones y ampliaciones.', 'Alineamientos y números oficiales.'], 'Hola, necesito un trámite de desarrollo urbano e inmobiliario. Mi situación es: '],
-          ['Comercio y establecimientos', ['Permisos para apertura de negocios.', 'Anuencias municipales.', 'Permisos para anuncios publicitarios.', 'Permisos para venta de alcohol.', 'Permisos para espectáculos y eventos.'], 'Hola, necesito un trámite de comercio y establecimientos. Mi situación es: '],
-          ['Medio ambiente', ['Permisos ambientales.', 'Autorizaciones de impacto ambiental.', 'Autorizaciones para tala o poda.'], 'Hola, necesito un trámite de medio ambiente. Mi situación es: '],
-          ['Permisos estatales y federales', ['Protección Civil.', 'COFEPRIS.', 'SEMARNAT.', 'Permisos y autorizaciones de funcionamiento según el giro.'], 'Hola, necesito un trámite de permisos estatales y federales. Mi situación es: ']
+          ['Desarrollo urbano e inmobiliario', ''],
+          ['Comercio y establecimientos', ''],
+          ['Medio ambiente', ''],
+          ['Permisos estatales y federales', '']
         ]}]]
     ]},
     bie: { nombre: 'Bienes raíces', items: [
       ['Intestados', 'También gestionamos procesos de regularización de inmuebles, brindando apoyo en la revisión documental, trámites legales, notariales y registrales para facilitar la certeza jurídica y la correcta situación legal de cada propiedad.',
-        ['Acta de defunción', 'Actas de nacimiento y de matrimonio que prueben el parentesco', 'Identificaciones de los herederos', 'Escritura o documento de la propiedad', 'Último recibo de predial'], [], [['Compramos tu propiedad intestada', 'Hola, quiero vender una propiedad intestada. Mi situación es: '], ['Regularizamos tus escrituras', 'Hola, quiero regularizar mis escrituras. Mi situación es: ']]],
-      ['Administración de propiedades', 'Ofrecemos servicios integrales de administración de bienes inmuebles, tanto particulares como comerciales, incluyendo plazas, locales comerciales, edificios, casas habitación y propiedades destinadas a rentas temporales como Airbnb.\n\nNos encargamos de la gestión operativa y administrativa, seguimiento de rentas, atención a inquilinos, coordinación de mantenimiento y supervisión de propiedades, buscando optimizar su funcionamiento y rentabilidad.',
-        ['Escritura o documento de la propiedad', 'Contratos de arrendamiento vigentes', 'Datos de inquilinos y pagos', 'Recibos de servicios e impuestos']],
+        [], [], [['Compramos tu propiedad intestada', 'Hola, quiero vender una propiedad intestada. Mi situación es: '], ['Regularizamos tus escrituras', 'Hola, quiero regularizar mis escrituras. Mi situación es: ']]],
+      ['Administración de propiedades', 'Ofrecemos servicios integrales de administración de bienes inmuebles particulares, incluyendo plazas, locales comerciales, edificios, casas habitación y propiedades destinadas a renta.',
+        []],
       ['Pago de impuestos', 'Ofrecemos asesoría y gestión en el cumplimiento de obligaciones fiscales, incluyendo cálculo, revisión y gestión de pagos de impuestos federales, estatales y municipales, así como seguimiento de adeudos, regularizaciones y aclaraciones ante las autoridades correspondientes, facilitando los procesos administrativos y contribuyendo al cumplimiento oportuno de sus obligaciones tributarias.',
-        ['Número de expediente catastral o último recibo de predial', 'Constancia de situación fiscal, si aplica', 'Datos del propietario']],
+        []],
     ]}
   };
 
   const flechita = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>';
   const ficha = document.getElementById('ficha');
   function abrirFicha(cat, n){
-    const [titulo, desc, docs, temas = [], casillas = []] = SERVICIOS[cat].items[n];
+    const [titulo, desc, docs, temas = [], casillas = [], eleccion = []] = SERVICIOS[cat].items[n];
+    const elec = document.getElementById('ficha-eleccion'); elec.querySelectorAll('label').forEach(x=>x.remove()); elec.hidden = !eleccion.length;
+    const base = `Hola, me interesa el servicio de ${titulo} (${SERVICIOS[cat].nombre}).`;
+    const enlaceWa = ()=>{ const sel = [...elec.querySelectorAll('input:checked')].map(i=>i.value); document.getElementById('ficha-wa').href = 'https://wa.me/528140297419?text=' + encodeURIComponent(sel.length ? `${base}\nIdentificador: ${sel.join(' y ').toUpperCase()}` : base); };
+    eleccion.forEach(op=>{ const l = document.createElement('label'), i = document.createElement('input'); i.type = 'checkbox'; i.value = op; i.addEventListener('change', enlaceWa); l.append(i, ' ' + op); elec.append(l); });
     const cas = document.getElementById('ficha-casillas'); cas.replaceChildren(); cas.hidden = !casillas.length;
     casillas.forEach(([c, msg])=>{ const li = document.createElement('li'), a = document.createElement('a'); a.textContent = c; a.href = 'https://wa.me/528140297419?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener'; li.append(a); cas.append(li); });
     document.getElementById('ficha-area').textContent = SERVICIOS[cat].nombre;
@@ -702,6 +713,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
       if (g.t) caja.append(el('h4', g.t));
       if (g.intro) caja.append(el('p', g.intro, 'ficha-temas-intro'));
       g.items.forEach(([t, x, msg])=>{
+        if (!x) { caja.append(el('div', t, 'ficha-tema-solo')); return; }
         const d = el('details'); d.append(el('summary', t));
         if (Array.isArray(x)) { const ul = el('ul'); x.forEach(li=>ul.append(el('li', li))); d.append(ul); } else d.append(el('p', x));
         if (msg) { const a = el('a', 'Escribir por WhatsApp', 'ficha-temas-wa'); a.href = 'https://wa.me/528140297419?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener'; d.append(a); }
@@ -709,7 +721,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
       });
     });
     docs.forEach(d=>{ const li = document.createElement('li'); li.textContent = d; ul.append(li); });
-    document.getElementById('ficha-wa').href = 'https://wa.me/528140297419?text=' + encodeURIComponent(`Hola, me interesa el servicio de ${titulo} (${SERVICIOS[cat].nombre}).`);
+    enlaceWa();
     if (typeof ficha.showModal === 'function') ficha.showModal(); else ficha.setAttribute('open','');
   }
   ficha.querySelectorAll('[data-cerrar]').forEach(b=>b.addEventListener('click',()=>ficha.close()));
