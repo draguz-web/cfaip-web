@@ -58,6 +58,18 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 .nota h2{font-family:var(--sans);font-weight:750;font-size:1.25rem;line-height:1.28;margin:0 0 14px;flex:1}
 .meta{font-family:var(--sans);font-size:.86rem;color:var(--texto-2);display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px}
 .seguir{font-family:var(--sans);font-weight:650;font-size:.9rem;color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--acero)}
+.divisas{margin:0 0 32px;border:1px solid #2E3137;border-radius:10px;background:#1B1D21;padding:16px 20px 14px}
+.divisas-titulo{max-width:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 12px;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#B3C3D4}
+.divisas-titulo span{font-weight:500;letter-spacing:0;text-transform:none;color:#B9BDC4}
+.divisas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.divisas li{display:flex;flex-direction:column;gap:2px;font-family:var(--sans);padding-left:12px;border-left:2px solid #6F849B}
+.divisas .moneda{font-size:.82rem;color:#B9BDC4}
+.divisas .valor{font-size:1.35rem;font-weight:750;color:#fff;font-variant-numeric:tabular-nums}
+.divisas .cambio{font-size:.8rem;font-weight:600;color:#B9BDC4}
+.divisas .sube{color:#7FD6A1}
+.divisas .baja{color:#F09A8E}
+.divisas-nota{max-width:none;margin:10px 0 0;font-family:var(--sans);font-size:.75rem;color:#8E949D}
+@media (max-width:900px){.divisas ul{display:flex;overflow-x:auto;scrollbar-width:none;gap:18px}.divisas ul::-webkit-scrollbar{display:none}.divisas li{flex:0 0 auto;min-width:118px}}
 .lateral{position:sticky;top:24px;display:flex;flex-direction:column;gap:24px}
 .buscar{display:block}
 .buscar input{width:100%;font:inherit;font-family:var(--sans);font-size:1rem;color:var(--texto);background:var(--fondo-2);border:1px solid var(--linea);border-radius:8px;padding:12px 14px}
@@ -91,7 +103,12 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
     <h1>Noticias</h1>
     <p class="intro">Lo más reciente en temas fiscales, créditos y obligaciones patronales en México, reunido cada mañana de medios nacionales.</p>
     <p class="actualizado" id="actualizado">Actualización diaria</p>
-    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tema"></div>
+    <div class="divisas" id="divisas" hidden>
+        <p class="divisas-titulo">Tipo de cambio <span id="divisas-fecha"></span></p>
+        <ul id="divisas-lista"></ul>
+        <p class="divisas-nota" id="divisas-nota"></p>
+      </div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tema"></div>
     <div class="diseno">
       <ul class="notas" id="notas"></ul>
       <aside class="lateral">
@@ -168,6 +185,27 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
     if (todas.length){ botones(); laterales(); }
     pintar();
   }).catch(pintar);
+})();
+</script>
+<script>
+(function(){
+  const caja = document.getElementById('divisas'), lista = document.getElementById('divisas-lista');
+  const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
+  fetch('divisas.json', {cache:'no-store'}).then(r => r.json()).then(d=>{
+    if (!d.monedas || !d.monedas.length) return;
+    d.monedas.forEach(m=>{
+      const li = el('li');
+      li.append(el('span', m.nombre, 'moneda'), el('strong', '$' + Number(m.valor).toFixed(2), 'valor'));
+      if (m.cambio !== null && m.cambio !== undefined){
+        const c = Number(m.cambio), signo = c > 0 ? '▲ ' : c < 0 ? '▼ ' : '';
+        li.append(el('span', signo + Math.abs(c).toFixed(2) + '%', 'cambio ' + (c > 0 ? 'sube' : c < 0 ? 'baja' : '')));
+      }
+      lista.append(li);
+    });
+    document.getElementById('divisas-fecha').textContent = new Date(d.fecha + 'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'});
+    document.getElementById('divisas-nota').textContent = 'Pesos mexicanos por unidad. Referencia: ' + d.fuente + '.';
+    caja.hidden = false;
+  }).catch(()=>{});
 })();
 </script>
 </body>
