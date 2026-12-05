@@ -9,7 +9,6 @@ MONEDAS = [
     ("USD", "Dólar"),
     ("EUR", "Euro"),
     ("CAD", "Dólar canadiense"),
-    ("GBP", "Libra esterlina"),
     ("CNY", "Yuan chino"),
 ]
 SALIDA = sys.argv[1] if len(sys.argv) > 1 else "vista-previa/noticias/divisas.json"
@@ -48,6 +47,44 @@ def dolar_dof():
     previo = valores[dias[-2]] if len(dias) > 1 else None
     cambio = round((valor / previo - 1) * 100, 2) if previo else None
     return {"fecha": dias[-1], "valor": round(valor, 4), "cambio": cambio}
+
+
+def indicadores_dof():
+    try:
+        pagina = bajar("https://www.dof.gob.mx/indicadores.php").decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"DOF indicadores sin respuesta: {e}")
+        return {}
+    texto = re.sub(r"<[^>]+>", " ", pagina)
+    texto = re.sub(r"&nbsp;|\s+", " ", texto)
+    buscar = {
+        "USD": (r"D[OÓ]LAR", 10, 40),
+        "UDI": (r"UDIS?", 5, 15),
+        "TIIE28": (r"TIIE\D{0,20}28", 1, 25),
+    }
+    valores = {}
+    for clave, (etiqueta, minimo, maximo) in buscar.items():
+        for m in re.finditer(etiqueta + r"[^0-9]{0,80}?(\d{1,2}\.\d{2,6})", texto, re.I):
+            v = float(m.group(1))
+            if minimo < v < maximo:
+                valores[clave] = v
+                break
+    print(f"DOF indicadores: {valores}")
+    return valores
+
+
+def uma_inegi():
+    try:
+        pagina = bajar("https://www.inegi.org.mx/temas/uma/").decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"INEGI sin respuesta: {e}")
+        return None
+    texto = re.sub(r"<[^>]+>", " ", pagina)
+    m = re.search(r"[Dd]iari[oa]\D{0,60}?\$?\s?(\d{2,3}\.\d{2})", texto)
+    if m and 80 < float(m.group(1)) < 250:
+        return float(m.group(1))
+    print("INEGI: no se encontró la UMA.")
+    return None
 
 
 def del_bce():
@@ -89,19 +126,40 @@ def de_respaldo():
 def main():
     salida = del_bce() or de_respaldo()
     dof = dolar_dof()
+    indicadores = indicadores_dof()
+    if not dof and indicadores.get("USD"):
+        dof = {"fecha": date.today().isoformat(), "valor": round(indicadores["USD"], 4), "cambio": None}
     if dof:
         if not salida:
             salida = {"fecha": dof["fecha"], "fuente": "", "monedas": []}
         salida["monedas"] = [m for m in salida["monedas"] if m["clave"] != "USD"]
         salida["monedas"].insert(0, {"clave": "USD", "nombre": "Dólar", "valor": dof["valor"], "cambio": dof["cambio"]})
         salida["fuente"] = "Diario Oficial de la Federación (dólar)" + (" y " + salida["fuente"] + " (demás monedas)" if salida["fuente"] else "")
-    if not salida:
+    extras = []
+    if indicadores.get("UDI"):
+        extras.append({"clave": "UDI", "nombre": "UDI", "valor": round(indicadores["UDI"], 6), "formato": "pesos4"})
+    if indicadores.get("TIIE28"):
+        extras.append({"clave": "TIIE28", "nombre": "TIIE 28 días", "valor": round(indicadores["TIIE28"], 4), "formato": "porcentaje"})
+    uma = uma_inegi()
+    if uma:
+        extras.append({"clave": "UMA", "nombre": "UMA diaria", "valor": uma, "formato": "pesos"})
+    if not salida and not extras:
         print("Sin tipo de cambio; se conserva el archivo anterior.")
         return
+    salida = salida or {"fecha": date.today().isoformat(), "fuente": "", "monedas": []}
+    salida["indicadores"] = extras
+    fuentes = []
+    if dof or extras[:2]:
+        fuentes.append("DOF")
+    if any(m["clave"] != "USD" for m in salida["monedas"]):
+        fuentes.append("Banco Central Europeo")
+    if uma:
+        fuentes.append("INEGI")
+    salida["nota"] = "Monedas en pesos por unidad. Fuentes: " + ", ".join(fuentes) + "." if fuentes else ""
     os.makedirs(os.path.dirname(SALIDA) or ".", exist_ok=True)
     with open(SALIDA, "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, indent=1)
-    print(f"{len(salida['monedas'])} monedas guardadas ({salida['fuente']}, {salida['fecha']}).")
+    print(f"{len(salida['monedas'])} monedas y {len(extras)} indicadores guardados ({salida['fuente']}, {salida['fecha']}).")
 
 
 if __name__ == "__main__":
