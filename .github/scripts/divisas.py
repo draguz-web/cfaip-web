@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import sys
 import urllib.request
 from datetime import date, timedelta
@@ -15,10 +16,38 @@ SALIDA = sys.argv[1] if len(sys.argv) > 1 else "vista-previa/noticias/divisas.js
 CLAVES = ",".join(c for c, _ in MONEDAS)
 
 
-def leer(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+def bajar(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"})
     with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read())
+        return r.read()
+
+
+def leer(url):
+    return json.loads(bajar(url))
+
+
+def dolar_dof():
+    hoy = date.today()
+    desde = (hoy - timedelta(days=12)).strftime("%d/%m/%Y")
+    hasta = hoy.strftime("%d/%m/%Y")
+    try:
+        pagina = bajar(f"https://www.dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha={desde}&hfecha={hasta}").decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"DOF sin respuesta: {e}")
+        return None
+    filas = re.findall(r"(\d{2})[-/](\d{2})[-/](\d{4})\D{1,200}?(\d{2}\.\d{4,6})", pagina, re.S)
+    valores = {}
+    for d, m, a, v in filas:
+        if 10 < float(v) < 40:
+            valores[f"{a}-{m}-{d}"] = float(v)
+    if not valores:
+        print("DOF: no se encontró el tipo de cambio en la página.")
+        return None
+    dias = sorted(valores)
+    valor = valores[dias[-1]]
+    previo = valores[dias[-2]] if len(dias) > 1 else None
+    cambio = round((valor / previo - 1) * 100, 2) if previo else None
+    return {"fecha": dias[-1], "valor": round(valor, 4), "cambio": cambio}
 
 
 def del_bce():
@@ -59,6 +88,13 @@ def de_respaldo():
 
 def main():
     salida = del_bce() or de_respaldo()
+    dof = dolar_dof()
+    if dof:
+        if not salida:
+            salida = {"fecha": dof["fecha"], "fuente": "", "monedas": []}
+        salida["monedas"] = [m for m in salida["monedas"] if m["clave"] != "USD"]
+        salida["monedas"].insert(0, {"clave": "USD", "nombre": "Dólar", "valor": dof["valor"], "cambio": dof["cambio"]})
+        salida["fuente"] = "Diario Oficial de la Federación (dólar)" + (" y " + salida["fuente"] + " (demás monedas)" if salida["fuente"] else "")
     if not salida:
         print("Sin tipo de cambio; se conserva el archivo anterior.")
         return
