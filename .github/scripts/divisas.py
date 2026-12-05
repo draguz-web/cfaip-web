@@ -87,6 +87,23 @@ def uma_inegi():
     return None
 
 
+def mercados():
+    ids = [("pax-gold", "ORO", "Oro (onza)"), ("bitcoin", "BTC", "Bitcoin"), ("ethereum", "ETH", "Ethereum"), ("solana", "SOL", "Solana")]
+    try:
+        datos = leer("https://api.coingecko.com/api/v3/simple/price?ids=" + ",".join(i for i, _, _ in ids) + "&vs_currencies=mxn&include_24hr_change=true")
+    except Exception as e:
+        print(f"CoinGecko sin respuesta: {e}")
+        return []
+    salida = []
+    for i, clave, nombre in ids:
+        d = datos.get(i) or {}
+        if d.get("mxn"):
+            cambio = d.get("mxn_24h_change")
+            salida.append({"clave": clave, "nombre": nombre, "valor": round(d["mxn"], 2), "cambio": None if cambio is None else round(cambio, 2), "formato": "pesos0"})
+    print(f"CoinGecko: {len(salida)} precios")
+    return salida
+
+
 def del_bce():
     inicio = (date.today() - timedelta(days=10)).isoformat()
     for base in ("https://api.frankfurter.dev/v1", "https://api.frankfurter.app"):
@@ -143,11 +160,13 @@ def main():
     uma = uma_inegi()
     if uma:
         extras.append({"clave": "UMA", "nombre": "UMA diaria", "valor": uma, "formato": "pesos"})
-    if not salida and not extras:
+    otros = mercados()
+    if not salida and not extras and not otros:
         print("Sin tipo de cambio; se conserva el archivo anterior.")
         return
     salida = salida or {"fecha": date.today().isoformat(), "fuente": "", "monedas": []}
     salida["indicadores"] = extras
+    salida["mercados"] = otros
     fuentes = []
     if dof or extras[:2]:
         fuentes.append("DOF")
@@ -155,7 +174,9 @@ def main():
         fuentes.append("Banco Central Europeo")
     if uma:
         fuentes.append("INEGI")
-    salida["nota"] = "Monedas en pesos por unidad. Fuentes: " + ", ".join(fuentes) + "." if fuentes else ""
+    if otros:
+        fuentes.append("CoinGecko")
+    salida["nota"] = "Valores en pesos mexicanos. Oro y cripto: variación en 24 horas. Fuentes: " + ", ".join(fuentes) + "." if fuentes else ""
     os.makedirs(os.path.dirname(SALIDA) or ".", exist_ok=True)
     with open(SALIDA, "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, indent=1)

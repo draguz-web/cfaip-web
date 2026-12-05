@@ -266,19 +266,32 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 
 
 .noticias{border-top:1px solid var(--linea-osc)}
-.notas-inicio{list-style:none;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.notas-inicio a{display:flex;flex-direction:column;height:100%;background:var(--fondo-2);border:1px solid var(--linea-osc);border-radius:6px;overflow:hidden;color:var(--texto);text-decoration:none;transition:border-color .15s,transform .15s}
-.notas-inicio a:hover{border-color:var(--acero);transform:translateY(-3px)}
-.notas-inicio img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#22252a}
-.notas-inicio .cuerpo{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.notas-inicio .etiqueta{margin:0;font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--enlace)}
-.notas-inicio h3{font-size:1.08rem;font-stretch:100%;font-weight:700;line-height:1.3}
-.notas-inicio .meta{margin:auto 0 0;font-family:var(--sans);font-size:.85rem;color:var(--texto-2)}
+.carrusel{position:relative}
+.notas-inicio{list-style:none;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 14px;padding:0 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.notas-inicio::-webkit-scrollbar{display:none}
+.notas-inicio li{flex:0 0 calc((100% - 40px) / 3);scroll-snap-align:start}
+.notas-inicio a{position:relative;display:flex;flex-direction:column;aspect-ratio:1/1;border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;background:#22252a;box-shadow:0 18px 40px -18px rgba(0,0,0,.8)}
+.notas-inicio img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.notas-inicio a:hover img{transform:scale(1.04)}
+.notas-inicio .cuerpo{position:relative;margin-top:auto;display:flex;flex-direction:column;gap:8px;padding:90px 22px 22px;background:linear-gradient(to top,rgba(10,11,13,.96) 0%,rgba(10,11,13,.85) 55%,rgba(10,11,13,0) 100%)}
+.notas-inicio .etiqueta{align-self:flex-start;margin:0;background:var(--acero);color:#fff;padding:4px 10px;border-radius:99px;font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.notas-inicio h3{font-size:1.22rem;font-stretch:100%;font-weight:700;line-height:1.25;color:#fff}
+.notas-inicio .meta{margin:4px 0 0;font-family:var(--sans);font-size:.85rem;color:#C9CDD3}
+.notas-puntos{display:flex;justify-content:center;gap:8px;margin:0 0 30px}
+.notas-puntos span{width:8px;height:8px;border-radius:99px;background:var(--linea-osc);transition:width .2s,background .2s}
+.notas-puntos span.activo{width:22px;background:var(--acero)}
+.carrusel-btn{position:absolute;top:calc(50% - 32px);z-index:2;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:var(--tinta);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -8px rgba(0,0,0,.7);transition:opacity .2s}
+.carrusel-btn svg{width:20px;height:20px}
+.carrusel-btn.prev{left:-23px}
+.carrusel-btn.next{right:-23px}
+.carrusel-btn[disabled]{opacity:0;pointer-events:none}
 .notas-todas{display:table;margin:0 auto}
 .divisas{margin:0 0 32px;border:1px solid #2E3137;border-radius:10px;background:#1B1D21;padding:16px 20px 14px}
 .divisas-titulo{max-width:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 12px;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#B3C3D4}
 .divisas-titulo span{font-weight:500;letter-spacing:0;text-transform:none;color:#B9BDC4}
-.divisas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px}
+.divisas-grupos{display:flex;flex-direction:column;gap:16px}
+.divisas h4{margin:0 0 8px;font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8E949D}
+.divisas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .divisas li{display:flex;flex-direction:column;gap:2px;font-family:var(--sans);padding-left:12px;border-left:2px solid #6F849B}
 .divisas .moneda{font-size:.82rem;color:#B9BDC4}
 .divisas .valor{font-size:1.35rem;font-weight:750;color:#fff;font-variant-numeric:tabular-nums}
@@ -286,25 +299,15 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 .divisas .sube{color:#7FD6A1}
 .divisas .baja{color:#F09A8E}
 .divisas li.indicador{border-left-color:#C9CFD6}
+.divisas li.mercado{border-left-color:#C9A54B}
 .divisas-nota{max-width:none;margin:10px 0 0;font-family:var(--sans);font-size:.75rem;color:#8E949D}
 @media (max-width:900px){.divisas{padding:16px 16px 14px}.divisas ul{grid-template-columns:1fr 1fr;gap:16px 12px}.divisas-titulo{font-size:.72rem}.divisas-titulo span{white-space:nowrap}.divisas .valor{font-size:1.2rem}}
-.notas-puntos{display:none}
-@media (min-width:901px){.notas-inicio li:nth-child(n+4){display:none}}
 @media (max-width:900px){
   .barra nav a:not(.boton){display:none}
-  .notas-inicio{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px 14px;padding:0 24px 6px;scroll-padding:0 24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .notas-inicio::-webkit-scrollbar{display:none}
-  .notas-inicio li{flex:0 0 84%;scroll-snap-align:start}
-  .notas-inicio a{position:relative;aspect-ratio:1/1;border:0;border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.8)}
-  .notas-inicio a:hover{transform:none}
-  .notas-inicio img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
-  .notas-inicio .cuerpo{position:relative;margin-top:auto;flex:0 0 auto;padding:90px 20px 22px;background:linear-gradient(to top,rgba(10,11,13,.96) 0%,rgba(10,11,13,.85) 55%,rgba(10,11,13,0) 100%)}
-  .notas-inicio .etiqueta{align-self:flex-start;background:var(--acero);color:#fff;padding:4px 10px;border-radius:99px;font-size:.7rem}
-  .notas-inicio h3{font-size:1.32rem;line-height:1.25;color:#fff}
-  .notas-inicio .meta{margin:4px 0 0;color:#C9CDD3}
-  .notas-puntos{display:flex;justify-content:center;gap:8px;margin:0 0 30px}
-  .notas-puntos span{width:8px;height:8px;border-radius:99px;background:var(--linea-osc);transition:width .2s,background .2s}
-  .notas-puntos span.activo{width:22px;background:var(--acero)}
+  .notas-inicio{gap:14px;margin:0 -24px 14px;padding:0 24px 6px;scroll-padding:0 24px}
+  .notas-inicio li{flex:0 0 84%}
+  .notas-inicio h3{font-size:1.32rem}
+  .carrusel-btn{display:none}
   .solicitar .contenedor{grid-template-columns:1fr;gap:36px}
   .portada h1{margin-top:14px}
   .portada{padding:3vh 0 7vh}
@@ -610,11 +613,15 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         <p>Lo más reciente en temas fiscales, créditos, IMSS e Infonavit. Se actualiza todos los días.</p>
       </div>
       <div class="divisas" id="divisas" hidden>
-        <p class="divisas-titulo">Tipo de cambio e indicadores <span id="divisas-fecha"></span></p>
-        <ul id="divisas-lista"></ul>
+        <p class="divisas-titulo">Indicadores económicos <span id="divisas-fecha"></span></p>
+        <div class="divisas-grupos" id="divisas-lista"></div>
         <p class="divisas-nota" id="divisas-nota"></p>
       </div>
-      <ul class="notas-inicio" id="notas-inicio"></ul>
+      <div class="carrusel">
+        <button class="carrusel-btn prev" type="button" id="notas-prev" aria-label="Noticias anteriores" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
+        <ul class="notas-inicio" id="notas-inicio"></ul>
+        <button class="carrusel-btn next" type="button" id="notas-next" aria-label="Más noticias"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button>
+      </div>
       <div class="notas-puntos" id="notas-puntos" aria-hidden="true"></div>
       <a class="boton blanco notas-todas" href="noticias/">Ver todas las noticias</a>
     </div>
@@ -697,11 +704,19 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     });
     const puntos = document.getElementById('notas-puntos');
     elegidas.forEach((n, i)=>puntos.append(el('span', '', i ? '' : 'activo')));
-    caja.addEventListener('scroll', ()=>{
-      const ancho = caja.firstElementChild.offsetWidth + 14, i = Math.round(caja.scrollLeft / ancho);
+    const prev = document.getElementById('notas-prev'), next = document.getElementById('notas-next');
+    const paso = ()=>caja.firstElementChild.offsetWidth + (parseFloat(getComputedStyle(caja).columnGap) || 0);
+    const revisar = ()=>{
+      const i = Math.round(caja.scrollLeft / paso()), fin = caja.scrollLeft + caja.clientWidth >= caja.scrollWidth - 4;
       [...puntos.children].forEach((p, j)=>p.classList.toggle('activo', j === Math.min(i, elegidas.length - 1)));
-    }, {passive:true});
+      prev.disabled = caja.scrollLeft < 4; next.disabled = fin;
+    };
+    prev.addEventListener('click', ()=>caja.scrollBy({left: -paso(), behavior: 'smooth'}));
+    next.addEventListener('click', ()=>caja.scrollBy({left: paso(), behavior: 'smooth'}));
+    caja.addEventListener('scroll', revisar, {passive:true});
+    addEventListener('resize', revisar);
     document.getElementById('noticias').hidden = false;
+    revisar();
   }).catch(()=>{});
 })();
 </script>
@@ -922,23 +937,23 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   const caja = document.getElementById('divisas'), lista = document.getElementById('divisas-lista');
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
   fetch('noticias/divisas.json', {cache:'no-store'}).then(r => r.json()).then(d=>{
-    if (!(d.monedas || []).length && !(d.indicadores || []).length) return;
-    (d.monedas || []).forEach(m=>{
-      const li = el('li');
-      li.append(el('span', m.nombre, 'moneda'), el('strong', '$' + Number(m.valor).toFixed(2), 'valor'));
-      if (m.cambio !== null && m.cambio !== undefined){
-        const c = Number(m.cambio), signo = c > 0 ? '▲ ' : c < 0 ? '▼ ' : '';
-        li.append(el('span', signo + Math.abs(c).toFixed(2) + '%', 'cambio ' + (c > 0 ? 'sube' : c < 0 ? 'baja' : '')));
-      }
-      lista.append(li);
+    const fmt = (v, f)=> f === 'porcentaje' ? v.toFixed(2) + '%' : f === 'pesos0' ? '$' + v.toLocaleString('es-MX',{maximumFractionDigits:0}) : '$' + v.toFixed(f === 'pesos4' ? 4 : 2);
+    const grupos = [['Tipo de cambio', d.monedas, ''], ['Indicadores', d.indicadores, 'indicador'], ['Oro y criptomonedas', d.mercados, 'mercado']].filter(g=>(g[1] || []).length);
+    if (!grupos.length) return;
+    grupos.forEach(([titulo, items, cls])=>{
+      const sec = el('div'), ul = el('ul');
+      items.forEach(m=>{
+        const li = el('li', '', cls);
+        li.append(el('span', m.nombre, 'moneda'), el('strong', fmt(Number(m.valor), m.formato), 'valor'));
+        if (m.cambio !== null && m.cambio !== undefined){
+          const c = Number(m.cambio), signo = c > 0 ? '▲ ' : c < 0 ? '▼ ' : '';
+          li.append(el('span', signo + Math.abs(c).toFixed(2) + '%', 'cambio ' + (c > 0 ? 'sube' : c < 0 ? 'baja' : '')));
+        }
+        ul.append(li);
+      });
+      sec.append(el('h4', titulo), ul); lista.append(sec);
     });
     document.getElementById('divisas-fecha').textContent = new Date(d.fecha + 'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'});
-    (d.indicadores || []).forEach(m=>{
-      const v = Number(m.valor), li = el('li', '', 'indicador');
-      const txt = m.formato === 'porcentaje' ? v.toFixed(2) + '%' : '$' + v.toFixed(m.formato === 'pesos4' ? 4 : 2);
-      li.append(el('span', m.nombre, 'moneda'), el('strong', txt, 'valor'));
-      lista.append(li);
-    });
     document.getElementById('divisas-nota').textContent = d.nota || ('Pesos mexicanos por unidad. Referencia: ' + d.fuente + '.');
     caja.hidden = false;
   }).catch(()=>{});
