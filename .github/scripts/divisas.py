@@ -1,6 +1,5 @@
 import json
 import os
-import re
 import sys
 import urllib.request
 from datetime import date, timedelta
@@ -25,22 +24,32 @@ def leer(url):
     return json.loads(bajar(url))
 
 
+SIDOF = "https://sidof.segob.gob.mx/dof/sidof/indicadores/"
+
+
+def numero(v):
+    try:
+        return float(str(v).replace("%", "").replace(",", "").strip())
+    except ValueError:
+        return None
+
+
 def dolar_dof():
     hoy = date.today()
-    desde = (hoy - timedelta(days=12)).strftime("%d/%m/%Y")
-    hasta = hoy.strftime("%d/%m/%Y")
+    desde = (hoy - timedelta(days=12)).strftime("%d-%m-%Y")
     try:
-        pagina = bajar(f"https://www.dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha={desde}&hfecha={hasta}").decode("utf-8", "ignore")
+        datos = leer(f"{SIDOF}158/{desde}/{hoy.strftime('%d-%m-%Y')}")
     except Exception as e:
-        print(f"DOF sin respuesta: {e}")
+        print(f"DOF (dólar) sin respuesta: {e}")
         return None
-    filas = re.findall(r"(\d{2})[-/](\d{2})[-/](\d{4})\D{1,200}?(\d{2}\.\d{4,6})", pagina, re.S)
     valores = {}
-    for d, m, a, v in filas:
-        if 10 < float(v) < 40:
-            valores[f"{a}-{m}-{d}"] = float(v)
+    for i in datos.get("ListaIndicadores") or []:
+        v = numero(i.get("valor"))
+        d, m, a = (i.get("fecha") or "--").split("-")
+        if v and 10 < v < 40:
+            valores[f"{a}-{m}-{d}"] = v
     if not valores:
-        print("DOF: no se encontró el tipo de cambio en la página.")
+        print("DOF: sin valores del dólar.")
         return None
     dias = sorted(valores)
     valor = valores[dias[-1]]
@@ -51,40 +60,19 @@ def dolar_dof():
 
 def indicadores_dof():
     try:
-        pagina = bajar("https://www.dof.gob.mx/indicadores.php").decode("utf-8", "ignore")
+        datos = leer(SIDOF)
     except Exception as e:
         print(f"DOF indicadores sin respuesta: {e}")
         return {}
-    texto = re.sub(r"<[^>]+>", " ", pagina)
-    texto = re.sub(r"&nbsp;|\s+", " ", texto)
-    buscar = {
-        "USD": (r"D[OÓ]LAR", 10, 40),
-        "UDI": (r"UDIS?", 5, 15),
-        "TIIE28": (r"TIIE\D{0,20}28", 1, 25),
-    }
+    tipos = {158: ("USD", 10, 40), 159: ("UDI", 5, 15), 165: ("TIIE28", 1, 25)}
     valores = {}
-    for clave, (etiqueta, minimo, maximo) in buscar.items():
-        for m in re.finditer(etiqueta + r"[^0-9]{0,80}?(\d{1,2}\.\d{2,6})", texto, re.I):
-            v = float(m.group(1))
-            if minimo < v < maximo:
-                valores[clave] = v
-                break
+    for i in datos.get("ListaIndicadores") or []:
+        t = tipos.get(i.get("codTipoIndicador"))
+        v = numero(i.get("valor"))
+        if t and v and t[1] < v < t[2]:
+            valores[t[0]] = v
     print(f"DOF indicadores: {valores}")
     return valores
-
-
-def uma_inegi():
-    try:
-        pagina = bajar("https://www.inegi.org.mx/temas/uma/").decode("utf-8", "ignore")
-    except Exception as e:
-        print(f"INEGI sin respuesta: {e}")
-        return None
-    texto = re.sub(r"<[^>]+>", " ", pagina)
-    m = re.search(r"[Dd]iari[oa]\D{0,60}?\$?\s?(\d{2,3}\.\d{2})", texto)
-    if m and 80 < float(m.group(1)) < 250:
-        return float(m.group(1))
-    print("INEGI: no se encontró la UMA.")
-    return None
 
 
 def mercados():
@@ -157,9 +145,6 @@ def main():
         extras.append({"clave": "UDI", "nombre": "UDI", "valor": round(indicadores["UDI"], 6), "formato": "pesos4"})
     if indicadores.get("TIIE28"):
         extras.append({"clave": "TIIE28", "nombre": "TIIE 28 días", "valor": round(indicadores["TIIE28"], 4), "formato": "porcentaje"})
-    uma = uma_inegi()
-    if uma:
-        extras.append({"clave": "UMA", "nombre": "UMA diaria", "valor": uma, "formato": "pesos"})
     otros = mercados()
     if not salida and not extras and not otros:
         print("Sin tipo de cambio; se conserva el archivo anterior.")
@@ -172,8 +157,6 @@ def main():
         fuentes.append("DOF")
     if any(m["clave"] != "USD" for m in salida["monedas"]):
         fuentes.append("Banco Central Europeo")
-    if uma:
-        fuentes.append("INEGI")
     if otros:
         fuentes.append("CoinGecko")
     salida["nota"] = "Valores en pesos mexicanos. Oro y cripto: variación en 24 horas. Fuentes: " + ", ".join(fuentes) + "." if fuentes else ""

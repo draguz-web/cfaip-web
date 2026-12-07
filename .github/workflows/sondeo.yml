@@ -10,4 +10,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python .github/scripts/sondeo.py
+      - run: python .github/scripts/divisas.py /tmp/d.json && cat /tmp/d.json
