@@ -1,5 +1,7 @@
 name: Sondeo indicadores
-on: workflow_dispatch
+on:
+  push:
+    branches: [prueba-indicadores]
 jobs:
   sondeo:
     runs-on: ubuntu-latest
