@@ -583,6 +583,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
             <label><input type="radio" name="area" value="la administración de una propiedad"> Administración de propiedades</label>
             <label><input type="radio" name="area" value="un trámite ante SAT o IMSS"> Trámite ante SAT o IMSS</label>
             <label><input type="radio" name="area" value="licencias y permisos"> Licencias y permisos</label>
+            <label><input type="radio" name="area" value="comercio exterior"> Comercio exterior</label>
             <label><input type="radio" name="area" value="una multa"> Multas</label>
             <label><input type="radio" name="area" value="otro asunto"> Otro</label>
           </div>
@@ -779,6 +780,16 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
           ['Comercio y establecimientos', ''],
           ['Medio ambiente', ''],
           ['Permisos estatales y federales', '']
+        ]}]],
+      ['Asesoría en Comercio Exterior', 'Asesoría y gestión en operaciones de comercio exterior y en procedimientos ante la autoridad aduanera.',
+        [], [{ items: [
+          ['Operaciones virtuales', ''],
+          ['Operaciones especiales', ''],
+          ['Aéreo', ''],
+          ['Terrestre', ''],
+          ['Marítimo', ''],
+          ['Resolución de retención de mercancía', ''],
+          ['Resolución de PAMAs y embargos', '']
         ]}]]
     ]},
     bie: { nombre: 'Bienes raíces', items: [
@@ -895,7 +906,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   }
   function opciones(){
     const c = document.createElement('div'); c.className = 'chips';
-    [['Crédito PyME','un crédito PyME'],['Crédito hipotecario','un crédito hipotecario'],['Crédito para exportar o importar','un crédito para exportar o importar'],['Compra y venta de empresas','la compra o venta de una empresa'],['Abrir una empresa','abrir una empresa'],['Propiedad intestada','una propiedad intestada'],['Administración de propiedades','la administración de una propiedad'],['Trámite ante SAT o IMSS','un trámite ante SAT o IMSS'],['Licencias y permisos','licencias y permisos'],['Multas','una multa'],['Otro','otro asunto']].forEach(([et,val])=>{
+    [['Crédito PyME','un crédito PyME'],['Crédito hipotecario','un crédito hipotecario'],['Crédito para exportar o importar','un crédito para exportar o importar'],['Compra y venta de empresas','la compra o venta de una empresa'],['Abrir una empresa','abrir una empresa'],['Propiedad intestada','una propiedad intestada'],['Administración de propiedades','la administración de una propiedad'],['Trámite ante SAT o IMSS','un trámite ante SAT o IMSS'],['Licencias y permisos','licencias y permisos'],['Comercio exterior','comercio exterior'],['Multas','una multa'],['Otro','otro asunto']].forEach(([et,val])=>{
       const b = document.createElement('button'); b.type = 'button'; b.textContent = et;
       b.addEventListener('click',()=>{ c.remove(); burbuja(et,'yo'); tema = val; paso = 1;
         responder('Muy bien. Cuéntenos su caso en pocas palabras y díganos su nombre, y un asesor lo revisa.'); chatTexto.focus(); });
