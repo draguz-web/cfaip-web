@@ -1,0 +1,62 @@
+{
+ "fecha": "2026-12-07",
+ "fuente": "Banco Central Europeo",
+ "monedas": [
+  {
+   "clave": "USD",
+   "nombre": "Dólar",
+   "valor": 19.8039,
+   "cambio": 0.0
+  },
+  {
+   "clave": "EUR",
+   "nombre": "Euro",
+   "valor": 21.5169,
+   "cambio": 0.59
+  },
+  {
+   "clave": "CAD",
+   "nombre": "Dólar canadiense",
+   "valor": 13.9295,
+   "cambio": 0.36
+  },
+  {
+   "clave": "CNY",
+   "nombre": "Yuan chino",
+   "valor": 2.971,
+   "cambio": 0.07
+  }
+ ],
+ "indicadores": [],
+ "mercados": [
+  {
+   "clave": "ORO",
+   "nombre": "Oro (onza)",
+   "valor": 74066,
+   "cambio": -0.32,
+   "formato": "pesos0"
+  },
+  {
+   "clave": "BTC",
+   "nombre": "Bitcoin",
+   "valor": 946755,
+   "cambio": 4.26,
+   "formato": "pesos0"
+  },
+  {
+   "clave": "ETH",
+   "nombre": "Ethereum",
+   "valor": 29015,
+   "cambio": 1.93,
+   "formato": "pesos0"
+  },
+  {
+   "clave": "SOL",
+   "nombre": "Solana",
+   "valor": 1192.29,
+   "cambio": -1.84,
+   "formato": "pesos0"
+  }
+ ],
+ "nota": "Valores en pesos mexicanos. Oro y cripto: variación en 24 horas. Fuentes: Banco Central Europeo, CoinGecko."
+}
