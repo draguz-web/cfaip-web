@@ -19,12 +19,7 @@ TEMAS = {
     "Secretaría de Hacienda": "Gobierno",
     "Secretaría de Economía México": "Gobierno",
     "Gobierno de Nuevo León anuncia": "Gobierno",
-    "site:imcp.org.mx": "Fiscal",
 }
-FEEDS = {
-    "site:imcp.org.mx": "https://imcp.org.mx/category/noticias-fiscales/feed/",
-}
-NOMBRES = {"imcp.org.mx": "IMCP"}
 POR_GRUPO = 4
 MAX_NOTAS = 12
 DIAS = 14
@@ -117,8 +112,7 @@ def imagen_og(url):
 
 def fuente_de(url):
     host = urllib.parse.urlparse(url).netloc.lower()
-    host = host[4:] if host.startswith("www.") else host
-    return NOMBRES.get(host, host)
+    return host[4:] if host.startswith("www.") else host
 
 
 def notas_de(xml, origen):
@@ -145,7 +139,7 @@ def notas_de(xml, origen):
 
 def buscar(tema):
     q = urllib.parse.quote(tema)
-    fuentes = ([("feed", FEEDS[tema])] if tema in FEEDS else []) + [
+    fuentes = [
         ("bing", f"https://www.bing.com/news/search?q={q}&format=rss&setlang=es-MX&cc=MX"),
         ("google", f"https://news.google.com/rss/search?q={urllib.parse.quote(f'{tema} when:{DIAS}d')}&hl=es-419&gl=MX&ceid=MX:es-419"),
     ]
