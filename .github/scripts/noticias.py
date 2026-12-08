@@ -25,6 +25,7 @@ POR_GRUPO = 4
 OFICIALES_POR_GRUPO = 2
 OFICIALES = {"SCJN comunicados", "Gobierno de Nuevo León"}
 MX = timezone(timedelta(hours=-6))
+PREFERIDAS = r"finanzas|tesorer|econom|fiscal|impuesto|tr[aá]mite|empleo|inversi|desarrollo urbano|movilidad|trabajo|empresa|licencia|permiso|predial|catastro"
 MAX_NOTAS = 12
 DIAS = 14
 SALIDA = sys.argv[1] if len(sys.argv) > 1 else "vista-previa/noticias/noticias.json"
@@ -171,6 +172,7 @@ def nuevo_leon():
             "enlace": base + ruta,
             "fecha": datetime(int(a), int(m), int(d), 12, tzinfo=MX),
             "imagen": urllib.parse.urljoin(base, img),
+            "prioridad": 1 if re.search(PREFERIDAS, urllib.parse.unquote(img) + " " + titulo, re.I) else 0,
         }
 
 
@@ -219,7 +221,7 @@ def main():
         return
     notas.sort(key=lambda n: n["fecha"], reverse=True)
     cuenta, elegidas = {}, []
-    for n in notas:
+    for n in sorted(notas, key=lambda n: -n.get("prioridad", 0)):
         g = TEMAS[n["tema"]]
         if n["tema"] in OFICIALES and cuenta.get(g, 0) < OFICIALES_POR_GRUPO:
             cuenta[g] = cuenta.get(g, 0) + 1
@@ -245,7 +247,7 @@ def main():
     print(f"{sum(1 for n in notas if n['imagen'])} de {len(notas)} notas con foto del medio.")
     salida = {
         "actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-        "notas": [dict(n, fecha=n["fecha"].isoformat(timespec="minutes")) for n in notas],
+        "notas": [{k: v for k, v in dict(n, fecha=n["fecha"].isoformat(timespec="minutes")).items() if k != "prioridad"} for n in notas],
     }
     os.makedirs(os.path.dirname(SALIDA) or ".", exist_ok=True)
     with open(SALIDA, "w", encoding="utf-8") as f:
