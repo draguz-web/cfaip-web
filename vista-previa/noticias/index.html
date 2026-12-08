@@ -72,6 +72,16 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 .divisas .baja{color:#F09A8E}
 .divisas li.indicador{border-left-color:#C9CFD6}
 .divisas li.mercado{border-left-color:#C9A54B}
+.divisas-calc{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-family:var(--sans)}
+.divisas-calc input,.divisas-calc select{font:inherit;font-size:.95rem;color:#fff;background:#24272C;border:1px solid #3A3E45;border-radius:8px;padding:9px 10px;min-height:42px}
+.divisas-calc input{width:9em;font-variant-numeric:tabular-nums}
+.divisas-calc select{cursor:pointer}
+.divisas-calc input:focus,.divisas-calc select:focus,.divisas-calc button:focus-visible{outline:2px solid #8093A7;outline-offset:1px}
+.divisas-calc button{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #3A3E45;background:#24272C;color:#B3C3D4;cursor:pointer}
+.divisas-calc button:hover{background:#2E3137}
+.divisas-calc button svg{width:18px;height:18px}
+.divisas-calc output{font-size:1.35rem;font-weight:750;color:#fff;font-variant-numeric:tabular-nums;margin-left:4px}
+@media (max-width:900px){.divisas-calc{display:grid;grid-template-columns:1fr auto 1fr}.divisas-calc input{grid-column:1/-1;width:100%}.divisas-calc select{width:100%;min-width:0}.divisas-calc output{grid-column:1/-1;margin:2px 0 0;font-size:1.2rem}}
 .divisas-nota{max-width:none;margin:10px 0 0;font-family:var(--sans);font-size:.75rem;color:#8E949D}
 @media (max-width:900px){.divisas{padding:16px 16px 14px}.divisas ul{grid-template-columns:1fr 1fr;gap:16px 12px}.divisas-titulo{font-size:.72rem}.divisas-titulo span{white-space:nowrap}.divisas .valor{font-size:1.2rem}}
 .lateral{position:sticky;top:24px;display:flex;flex-direction:column;gap:24px}
@@ -212,6 +222,29 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
       });
       sec.append(el('h4', titulo), ul); lista.append(sec);
     });
+    const tasas = [['MXN','Peso mexicano',1], ...[...(d.monedas || []), ...(d.mercados || [])].map(m=>[m.clave, m.nombre, Number(m.valor)])].filter(t=>t[2] > 0);
+    if (tasas.length > 1){
+      const sec = el('div'), calc = el('div', '', 'divisas-calc'), monto = el('input'), de = el('select'), a = el('select'), cambiar = el('button'), res = el('output');
+      monto.type = 'text'; monto.inputMode = 'decimal'; monto.value = '1,000'; monto.setAttribute('aria-label', 'Cantidad');
+      de.setAttribute('aria-label', 'De'); a.setAttribute('aria-label', 'A');
+      tasas.forEach(([c, n])=>{ de.append(new Option(n + ' (' + c + ')', c)); a.append(new Option(n + ' (' + c + ')', c)); });
+      de.value = 'USD'; a.value = 'MXN';
+      cambiar.type = 'button'; cambiar.setAttribute('aria-label', 'Invertir monedas');
+      cambiar.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg>';
+      res.setAttribute('aria-live', 'polite');
+      const valor = c => tasas.find(t=>t[0] === c)[2];
+      const calcular = ()=>{
+        const n = parseFloat(monto.value.replace(/[^0-9.]/g, ''));
+        if (!(n >= 0)){ res.textContent = ''; return; }
+        const r = n * valor(de.value) / valor(a.value);
+        const dec = r === 0 ? 2 : r < 0.01 ? 8 : r < 1 ? 4 : 2;
+        res.textContent = '= ' + r.toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:dec}) + ' ' + a.value;
+      };
+      [monto, de, a].forEach(x=>x.addEventListener('input', calcular));
+      cambiar.addEventListener('click', ()=>{ const t = de.value; de.value = a.value; a.value = t; calcular(); });
+      calc.append(monto, de, cambiar, a, res); calcular();
+      sec.append(el('h4', 'Calculadora de divisas'), calc); lista.append(sec);
+    }
     document.getElementById('divisas-fecha').textContent = new Date(d.fecha + 'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'});
     document.getElementById('divisas-nota').textContent = d.nota || ('Pesos mexicanos por unidad. Referencia: ' + d.fuente + '.');
     caja.hidden = false;
