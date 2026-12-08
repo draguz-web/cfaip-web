@@ -18,12 +18,13 @@ TEMAS = {
     "Tribunal Federal de Justicia Administrativa": "Legal",
     "Secretaría de Hacienda": "Gobierno",
     "Secretaría de Economía México": "Gobierno",
+    "El País SAT": "Fiscal",
     "SCJN comunicados": "Legal",
     "Gobierno de Nuevo León": "Gobierno",
 }
 POR_GRUPO = 4
 OFICIALES_POR_GRUPO = 2
-OFICIALES = {"SCJN comunicados", "Gobierno de Nuevo León"}
+OFICIALES = {"El País SAT", "SCJN comunicados", "Gobierno de Nuevo León"}
 MX = timezone(timedelta(hours=-6))
 PREFERIDAS = r"finanzas|tesorer|econom|fiscal|impuesto|tr[aá]mite|empleo|inversi|desarrollo urbano|movilidad|trabajo|empresa|licencia|permiso|predial|catastro"
 MAX_NOTAS = 12
@@ -176,7 +177,13 @@ def nuevo_leon():
         }
 
 
-DIRECTAS = {"SCJN comunicados": scjn, "Gobierno de Nuevo León": nuevo_leon}
+def el_pais():
+    for n in notas_de(leer("https://feeds.elpais.com/mrss-s/list/ep/site/elpais.com/tag/sat_a"), "feed"):
+        n["fuente"] = "EL PAÍS"
+        yield n
+
+
+DIRECTAS = {"El País SAT": el_pais, "SCJN comunicados": scjn, "Gobierno de Nuevo León": nuevo_leon}
 
 
 def buscar(tema):
@@ -240,7 +247,7 @@ def main():
             elegidas.append(n)
     notas = sorted(elegidas[:MAX_NOTAS], key=lambda n: n["fecha"], reverse=True)
     for n in notas:
-        if n["tema"] in DIRECTAS:
+        if n["tema"] in DIRECTAS and n["imagen"]:
             continue
         n["imagen"] = imagen_og(n["enlace"]) or n["imagen"]
         n["imagen"] = ajustar(n["imagen"]) if n["imagen"] else ""
