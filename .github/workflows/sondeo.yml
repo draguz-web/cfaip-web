@@ -1,0 +1,10 @@
+name: Sondeo
+on:
+  push:
+    branches: [noticias-temas]
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python .github/scripts/sondeo.py
