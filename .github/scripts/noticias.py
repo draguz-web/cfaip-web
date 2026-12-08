@@ -150,7 +150,7 @@ def anteriores():
 
 
 def scjn():
-    pagina = leer("https://www.scjn.gob.mx/multimedia/comunicados")
+    pagina = leer("https://www.scjn.gob.mx/multimedia/comunicados").decode("utf-8", "replace")
     previas, ahora = anteriores(), datetime.now(timezone.utc)
     filas = re.findall(r'comunicado\.asp\?id=(\d+)"[^>]*>([^<]+)</a>', pagina)
     for i, (num, titulo) in enumerate(filas[:6]):
@@ -162,7 +162,7 @@ def scjn():
 
 def nuevo_leon():
     base = "https://www.nl.gob.mx"
-    pagina = leer(base + "/es/noticias")
+    pagina = leer(base + "/es/noticias").decode("utf-8", "replace")
     patron = r'<img src="([^"]+)"[^>]*>.*?Publicado el (\d\d)/(\d\d)/(\d{4}).*?href="(/es/boletines/[^"]+)".*?field--type-string[^>]*>([^<]+)<'
     for img, d, m, a, ruta, titulo in re.findall(patron, pagina, re.S):
         yield {
