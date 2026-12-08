@@ -1,12 +1,12 @@
 {
  "fecha": "2026-12-07",
- "fuente": "Banco Central Europeo",
+ "fuente": "Diario Oficial de la Federación (dólar) y Banco Central Europeo (demás monedas)",
  "monedas": [
   {
    "clave": "USD",
    "nombre": "Dólar",
-   "valor": 19.8039,
-   "cambio": 0.0
+   "valor": 19.7427,
+   "cambio": 0.33
   },
   {
    "clave": "EUR",
@@ -27,36 +27,49 @@
    "cambio": 0.07
   }
  ],
- "indicadores": [],
+ "indicadores": [
+  {
+   "clave": "UDI",
+   "nombre": "UDI",
+   "valor": 8.971117,
+   "formato": "pesos4"
+  },
+  {
+   "clave": "TIIE28",
+   "nombre": "TIIE 28 días",
+   "valor": 6.4544,
+   "formato": "porcentaje"
+  }
+ ],
  "mercados": [
   {
    "clave": "ORO",
    "nombre": "Oro (onza)",
-   "valor": 74066,
-   "cambio": -0.32,
+   "valor": 74488,
+   "cambio": 0.84,
    "formato": "pesos0"
   },
   {
    "clave": "BTC",
    "nombre": "Bitcoin",
-   "valor": 946755,
-   "cambio": 4.26,
+   "valor": 928475,
+   "cambio": 1.26,
    "formato": "pesos0"
   },
   {
    "clave": "ETH",
    "nombre": "Ethereum",
-   "valor": 29015,
-   "cambio": 1.93,
+   "valor": 28336,
+   "cambio": -0.43,
    "formato": "pesos0"
   },
   {
    "clave": "SOL",
    "nombre": "Solana",
-   "valor": 1192.29,
-   "cambio": -1.84,
+   "valor": 1171.55,
+   "cambio": -2.6,
    "formato": "pesos0"
   }
  ],
- "nota": "Valores en pesos mexicanos. Oro y cripto: variación en 24 horas. Fuentes: Banco Central Europeo, CoinGecko."
+ "nota": "Valores en pesos mexicanos. Oro y cripto: variación en 24 horas. Fuentes: DOF, Banco Central Europeo, CoinGecko."
 }
