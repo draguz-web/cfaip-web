@@ -12,10 +12,13 @@ from email.utils import parsedate_to_datetime
 TEMAS = [
     "SAT contribuyentes México",
     "reforma fiscal México",
-    "créditos PyMEs México",
-    "Bancomext financiamiento",
-    "IMSS patrones",
-    "Infonavit crédito",
+    "Resolución Miscelánea Fiscal",
+    "Suprema Corte México resolución",
+    "reforma ley México DOF",
+    "Tribunal Federal de Justicia Administrativa",
+    "Gobierno de México anuncia",
+    "Secretaría de Hacienda",
+    "Gobierno de Nuevo León",
 ]
 MAX_NOTAS = 12
 DIAS = 14

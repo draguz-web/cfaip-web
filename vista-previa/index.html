@@ -611,7 +611,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     <div class="contenedor">
       <div class="encabezado">
         <h2>Noticias</h2>
-        <p>Lo más reciente en temas fiscales, créditos, IMSS e Infonavit. Se actualiza todos los días.</p>
+        <p>Lo más reciente en temas fiscales, legales y gubernamentales. Se actualiza todos los días.</p>
       </div>
       <div class="divisas" id="divisas" hidden>
         <p class="divisas-titulo">Indicadores económicos <span id="divisas-fecha"></span></p>
@@ -683,8 +683,8 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 
 <script>
 (function(){
-  const GRUPOS = {'SAT contribuyentes México':'Fiscal','reforma fiscal México':'Fiscal','créditos PyMEs México':'Créditos','Bancomext financiamiento':'Créditos','IMSS patrones':'IMSS e Infonavit','Infonavit crédito':'IMSS e Infonavit'};
-  const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Créditos':['creditos-1','creditos-2'],'IMSS e Infonavit':['imss-1','imss-2']}, usadas = {};
+  const GRUPOS = {'SAT contribuyentes México':'Fiscal','reforma fiscal México':'Fiscal','Resolución Miscelánea Fiscal':'Fiscal','Suprema Corte México resolución':'Legal','reforma ley México DOF':'Legal','Tribunal Federal de Justicia Administrativa':'Legal','Gobierno de México anuncia':'Gobierno','Secretaría de Hacienda':'Gobierno','Gobierno de Nuevo León':'Gobierno'};
+  const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Legal':['fiscal-2','fiscal-1'],'Gobierno':['fiscal-1','fiscal-2']}, usadas = {};
   const caja = document.getElementById('notas-inicio');
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
   fetch('noticias/noticias.json', {cache:'no-store'}).then(r => r.json()).then(data=>{
