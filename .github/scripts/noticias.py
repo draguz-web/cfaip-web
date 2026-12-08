@@ -19,10 +19,10 @@ TEMAS = {
     "Secretaría de Hacienda": "Gobierno",
     "Secretaría de Economía México": "Gobierno",
     "Gobierno de Nuevo León anuncia": "Gobierno",
-    "IMCP noticias fiscales": "Fiscal",
+    "site:imcp.org.mx": "Fiscal",
 }
 FEEDS = {
-    "IMCP noticias fiscales": "https://imcp.org.mx/category/noticias-fiscales/feed/",
+    "site:imcp.org.mx": "https://imcp.org.mx/category/noticias-fiscales/feed/",
 }
 NOMBRES = {"imcp.org.mx": "IMCP"}
 POR_GRUPO = 4
@@ -145,7 +145,7 @@ def notas_de(xml, origen):
 
 def buscar(tema):
     q = urllib.parse.quote(tema)
-    fuentes = [("feed", FEEDS[tema])] if tema in FEEDS else [
+    fuentes = ([("feed", FEEDS[tema])] if tema in FEEDS else []) + [
         ("bing", f"https://www.bing.com/news/search?q={q}&format=rss&setlang=es-MX&cc=MX"),
         ("google", f"https://news.google.com/rss/search?q={urllib.parse.quote(f'{tema} when:{DIAS}d')}&hl=es-419&gl=MX&ceid=MX:es-419"),
     ]
