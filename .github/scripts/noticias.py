@@ -9,17 +9,18 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-TEMAS = [
-    "SAT contribuyentes México",
-    "reforma fiscal México",
-    "Resolución Miscelánea Fiscal",
-    "Suprema Corte México resolución",
-    "reforma ley México DOF",
-    "Tribunal Federal de Justicia Administrativa",
-    "Gobierno de México anuncia",
-    "Secretaría de Hacienda",
-    "Gobierno de Nuevo León",
-]
+TEMAS = {
+    "SAT contribuyentes México": "Fiscal",
+    "reforma fiscal México": "Fiscal",
+    "Resolución Miscelánea Fiscal": "Fiscal",
+    "Suprema Corte contribuyentes": "Legal",
+    "reforma ley DOF publica": "Legal",
+    "Tribunal Federal de Justicia Administrativa": "Legal",
+    "Secretaría de Hacienda": "Gobierno",
+    "Secretaría de Economía México": "Gobierno",
+    "Gobierno de Nuevo León anuncia": "Gobierno",
+}
+POR_GRUPO = 4
 MAX_NOTAS = 12
 DIAS = 14
 SALIDA = sys.argv[1] if len(sys.argv) > 1 else "vista-previa/noticias/noticias.json"
@@ -169,7 +170,18 @@ def main():
         print("No se obtuvieron notas; se conserva el archivo anterior.")
         return
     notas.sort(key=lambda n: n["fecha"], reverse=True)
-    notas = notas[:MAX_NOTAS]
+    cuenta, elegidas = {}, []
+    for n in notas:
+        g = TEMAS[n["tema"]]
+        if cuenta.get(g, 0) < POR_GRUPO:
+            cuenta[g] = cuenta.get(g, 0) + 1
+            elegidas.append(n)
+    for n in notas:
+        if len(elegidas) >= MAX_NOTAS:
+            break
+        if n not in elegidas:
+            elegidas.append(n)
+    notas = sorted(elegidas[:MAX_NOTAS], key=lambda n: n["fecha"], reverse=True)
     for n in notas:
         n["imagen"] = imagen_og(n["enlace"]) or n["imagen"]
         n["imagen"] = ajustar(n["imagen"]) if n["imagen"] else ""
