@@ -161,7 +161,7 @@ def main():
     for tema in TEMAS:
         for n in buscar(tema):
             clave = re.sub(r"\W+", " ", n["titulo"].lower()).strip()
-            if n["fecha"] < limite or clave in vistas:
+            if n["fecha"] < limite or clave in vistas or len(n["titulo"]) < 30:
                 continue
             vistas.add(clave)
             n["tema"] = tema
