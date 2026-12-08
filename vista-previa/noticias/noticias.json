@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T18:50+00:00",
+ "actualizado": "2026-12-08T19:00+00:00",
  "notas": [
   {
    "titulo": "Urgen a publicar Ley de Bienestar Animal para frenar corridas de toros en Jalisco: “Es maltrato y es ilegal”, alerta activista",
@@ -35,10 +35,10 @@
   },
   {
    "titulo": "Hacienda presume gasolina más barata: casi 3 pesos menos por litro",
-   "fuente": "Debate",
-   "enlace": "https://www.debate.com.mx/estados/hacienda-presume-gasolina-mas-barata-casi-3-pesos-menos-por-litro-20261208-0074.html",
+   "fuente": "Debate on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/hacienda-presume-gasolina-m%C3%A1s-barata-casi-3-pesos-menos-por-litro/ar-AA2j7ZxJ",
    "fecha": "2026-12-08T08:57+00:00",
-   "imagen": "",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j7UEz.img",
    "tema": "Secretaría de Hacienda"
   },
   {
@@ -66,14 +66,6 @@
    "tema": "Secretaría de Hacienda"
   },
   {
-   "titulo": "Defiende Sheinbaum fallo de la SCJN sobre doble obligación fiscal de maquiladoras y acusa malinterpretación",
-   "fuente": "Periódico Zócalo",
-   "enlace": "https://www.zocalo.com.mx/defiende-sheinbaum-fallo-de-la-scjn-sobre-doble-obligacion-fiscal-de-maquiladoras-y-acusa-malinterpretacion/",
-   "fecha": "2026-12-08T08:05+00:00",
-   "imagen": "https://www.zocalo.com.mx/wp-content/uploads/2026/12/okclaudia.jpg",
-   "tema": "reforma fiscal México"
-  },
-  {
    "titulo": "Golpe fiscal a maquiladoras: Suprema Corte valida el “doble cobro” de IVA y frena pagos diferidos al SAT",
    "fuente": "El Contribuyente",
    "enlace": "https://www.elcontribuyente.mx/2026/12/golpe-fiscal-a-maquiladoras-suprema-corte-valida-el-doble-cobro-de-iva-y-frena-pagos-diferidos-al-sat/",
@@ -95,6 +87,14 @@
    "enlace": "https://xeu.mx/veracruz/1443026/cerrara-el-sat-en-diciembre-por-las-fiestas-navidenas-esto-inform-la-oficina-en-veracruz",
    "fecha": "2026-12-08T04:26+00:00",
    "imagen": "https://xeu.mx/contenidos/imagenes/noticias/standard/2026/12/1443026xeu20261208122911.webp",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Expanden padrón contribuyentes",
+   "fuente": "El Heraldo de San Luis Potosí",
+   "enlace": "https://elheraldoslp.com.mx/new/2026/12/08/expanden-padron-contribuyentes/",
+   "fecha": "2026-12-08T01:03+00:00",
+   "imagen": "https://elheraldoslp.com.mx/new/wp-content/uploads/2026/12/ECONOMIA-Y-FINANZAS-2.jpg",
    "tema": "SAT contribuyentes México"
   }
  ]
