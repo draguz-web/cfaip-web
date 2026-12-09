@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="es-MX">
 <head>
+<script src="../idioma.js"></script>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -38,6 +39,9 @@ a{color:inherit}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
 .marca img{width:52px;height:52px;object-fit:contain}
 .marca span{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:1.3rem;letter-spacing:.02em}
+.idioma{font-family:"Archivo",var(--sans,sans-serif);font-weight:700;font-size:.8rem;line-height:1;letter-spacing:.08em;color:inherit;background:transparent;border:1.5px solid currentColor;border-radius:99px;padding:8px 11px;cursor:pointer;opacity:.85}
+.idioma:hover{opacity:1}
+.acciones{display:flex;align-items:center;gap:16px}
 .volver{font-family:var(--sans);font-weight:650;font-size:.95rem;text-decoration:none;color:var(--acero-osc);display:inline-flex;align-items:center;gap:6px}
 .volver:hover{text-decoration:underline}
 main{padding:64px 0 96px}
@@ -120,7 +124,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 <header class="barra">
   <div class="contenedor">
     <a class="marca" href="../"><img src="../img/logo.svg" alt="Logotipo de CFAIP" width="52" height="52"><span>CFAIP</span></a>
-    <a class="volver" href="../">← Volver al inicio</a>
+    <span class="acciones"><button class="idioma" type="button" data-idioma>EN</button><a class="volver" href="../">← Volver al inicio</a></span>
   </div>
 </header>
 <main>
@@ -155,13 +159,14 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 </main>
 <script>
 (function(){
+  const T = window.T || ((s, v) => v ? s.replace(/\{(\w+)\}/g, (t, n) => v[n] ?? t) : s);
   const GRUPOS = {'SAT contribuyentes México':'Fiscal','reforma fiscal México':'Fiscal','Resolución Miscelánea Fiscal':'Fiscal','Suprema Corte contribuyentes':'Legal','reforma ley DOF publica':'Legal','Tribunal Federal de Justicia Administrativa':'Legal','Secretaría de Hacienda':'Gobierno','Secretaría de Economía México':'Gobierno','El País SAT':'Fiscal','SCJN comunicados':'Legal','Gobierno de Nuevo León':'Gobierno'};
   const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Legal':['fiscal-2','fiscal-1'],'Gobierno':['fiscal-1','fiscal-2']};
   const lista = document.getElementById('notas');
   const recientes = document.getElementById('recientes');
   const filtros = document.getElementById('filtros');
   const buscar = document.getElementById('buscar');
-  const fecha = d => new Date(d).toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'});
+  const fecha = d => new Date(d).toLocaleDateString(window.LOCALE || 'es-MX',{day:'numeric',month:'long',year:'numeric'});
   const sinAcentos = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   let todas = [], grupo = 'Todas';
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
@@ -208,7 +213,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
   buscar.addEventListener('input', pintar);
   fetch('noticias.json', {cache:'no-store'}).then(r => r.json()).then(data=>{
     const cuenta = {}; todas = (data.notas || []).map(n=>{ const g = GRUPOS[n.tema] || 'Fiscal'; cuenta[g] = (cuenta[g] || 0) + 1; return Object.assign(n,{_g:cuenta[g] - 1}); });
-    if (data.actualizado) document.getElementById('actualizado').textContent = 'Actualizado el ' + fecha(data.actualizado);
+    if (data.actualizado) document.getElementById('actualizado').textContent = T('Actualizado el {fecha}', {fecha: fecha(data.actualizado)});
     if (todas.length){ botones(); laterales(); }
     pintar();
   }).catch(pintar);
@@ -216,6 +221,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 </script>
 <script>
 (function(){
+  const T = window.T || ((s, v) => v ? s.replace(/\{(\w+)\}/g, (t, n) => v[n] ?? t) : s);
   const caja = document.getElementById('divisas'), lista = document.getElementById('divisas-lista');
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
   fetch('divisas.json', {cache:'no-store'}).then(r => r.json()).then(d=>{
@@ -251,14 +257,14 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
         if (!(n >= 0)){ res.textContent = ''; return; }
         const r = n * valor(de.value) / valor(a.value);
         const dec = r === 0 ? 2 : r < 0.01 ? 8 : r < 1 ? 4 : 2;
-        res.textContent = '= ' + r.toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:dec}) + ' ' + a.value;
+        res.textContent = '= ' + r.toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:dec}) + ' ' + T(a.value);
       };
       [monto, de, a].forEach(x=>x.addEventListener('input', calcular));
       cambiar.addEventListener('click', ()=>{ const t = de.value; de.value = a.value; a.value = t; calcular(); });
       calc.append(monto, de, cambiar, a, res); calcular();
       sec.append(el('h4', 'Calculadora de divisas'), calc); lista.append(sec);
     }
-    document.getElementById('divisas-fecha').textContent = new Date(d.fecha + 'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'});
+    document.getElementById('divisas-fecha').textContent = new Date(d.fecha + 'T12:00:00').toLocaleDateString(window.LOCALE || 'es-MX',{day:'numeric',month:'long'});
     document.getElementById('divisas-nota').textContent = d.nota || ('Pesos mexicanos por unidad. Referencia: ' + d.fuente + '.');
     caja.hidden = false;
   }).catch(()=>{});

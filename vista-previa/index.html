@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="es-MX">
 <head>
+<script src="idioma.js"></script>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -93,6 +94,8 @@ p{margin:0 0 1em;max-width:62ch}
 .marca small{display:block;max-width:26ch;font-stretch:100%;font-weight:500;letter-spacing:0;color:var(--gris);font-size:.82rem;line-height:1.3;margin-top:4px}
 .barra nav{display:flex;align-items:center;gap:26px;font-family:var(--sans);font-size:.95rem}
 .barra nav a:not(.boton){color:var(--tinta);text-decoration:none}
+.idioma{font-family:"Archivo",var(--sans,sans-serif);font-weight:700;font-size:.8rem;line-height:1;letter-spacing:.08em;color:var(--tinta);background:transparent;border:1.5px solid currentColor;border-radius:99px;padding:8px 11px;cursor:pointer;opacity:.85}
+.idioma:hover{opacity:1}
 .barra nav a:not(.boton):hover{color:var(--acero)}
 
 .cielo{position:relative;overflow:hidden;color:var(--tinta);
@@ -470,6 +473,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     <a href="#servicios">Servicios</a>
     <a href="#noticias">Noticias</a>
     <a href="#contacto">Contacto</a>
+    <button class="idioma" type="button" data-idioma>EN</button>
     <a class="boton claro" href="https://wa.me/528140297419" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span>81 4029 7419</span></a>
   </nav>
 </header>
@@ -701,6 +705,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 
 <script>
 (function(){
+  const T = window.T || ((s, v) => v ? s.replace(/\{(\w+)\}/g, (t, n) => v[n] ?? t) : s);
   const GRUPOS = {'SAT contribuyentes México':'Fiscal','reforma fiscal México':'Fiscal','Resolución Miscelánea Fiscal':'Fiscal','Suprema Corte contribuyentes':'Legal','reforma ley DOF publica':'Legal','Tribunal Federal de Justicia Administrativa':'Legal','Secretaría de Hacienda':'Gobierno','Secretaría de Economía México':'Gobierno','El País SAT':'Fiscal','SCJN comunicados':'Legal','Gobierno de Nuevo León':'Gobierno'};
   const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Legal':['fiscal-2','fiscal-1'],'Gobierno':['fiscal-1','fiscal-2']}, usadas = {};
   const caja = document.getElementById('notas-inicio');
@@ -718,7 +723,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
       img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.width = 640; img.height = 360; img.src = n.imagen || propia;
       const cambiar = ()=>{ if (!img.dataset.cambio){ img.dataset.cambio = 1; img.src = propia; } };
       img.addEventListener('error', cambiar); img.addEventListener('load', ()=>{ if (img.naturalWidth < 400) cambiar(); });
-      c.append(el('p', g, 'etiqueta'), el('h3', n.titulo), el('p', (n.fuente || '') + ' · ' + new Date(n.fecha).toLocaleDateString('es-MX',{day:'numeric',month:'long'}), 'meta'));
+      c.append(el('p', g, 'etiqueta'), el('h3', n.titulo), el('p', (n.fuente || '') + ' · ' + new Date(n.fecha).toLocaleDateString(window.LOCALE || 'es-MX',{day:'numeric',month:'long'}), 'meta'));
       a.append(img, c); li.append(a); caja.append(li);
     });
     const puntos = document.getElementById('notas-puntos');
@@ -741,12 +746,13 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 </script>
 <script>
 (function(){
+  const T = window.T || ((s, v) => v ? s.replace(/\{(\w+)\}/g, (t, n) => v[n] ?? t) : s);
   if ('scrollRestoration' in history && !location.hash) { history.scrollRestoration = 'manual'; scrollTo(0,0); }
   const hoy = new Date();
-  const fechaLarga = hoy.toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'});
+  const fechaLarga = hoy.toLocaleDateString(window.LOCALE || 'es-MX',{day:'numeric',month:'long',year:'numeric'});
   document.getElementById('fecha').textContent = fechaLarga;
   document.getElementById('fecha').dateTime = hoy.toISOString().slice(0,10);
-  document.getElementById('sello-fecha').textContent = hoy.toLocaleDateString('es-MX',{day:'2-digit',month:'2-digit',year:'numeric'});
+  document.getElementById('sello-fecha').textContent = hoy.toLocaleDateString(window.LOCALE || 'es-MX',{day:'2-digit',month:'2-digit',year:'numeric'});
   document.getElementById('anio').textContent = hoy.getFullYear();
 
   const conMovimiento = !matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -824,11 +830,11 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   function abrirFicha(cat, n){
     const [titulo, desc, docs, temas = [], casillas = [], eleccion = []] = SERVICIOS[cat].items[n];
     const elec = document.getElementById('ficha-eleccion'); elec.querySelectorAll('label').forEach(x=>x.remove()); elec.hidden = !eleccion.length;
-    const base = `Hola, me interesa el servicio de ${titulo} (${SERVICIOS[cat].nombre}).`;
-    const enlaceWa = ()=>{ const sel = [...elec.querySelectorAll('input:checked')].map(i=>i.value); document.getElementById('ficha-wa').href = 'https://wa.me/528140297419?text=' + encodeURIComponent(sel.length ? `${base}\nIdentificador: ${sel.join(' y ').toUpperCase()}` : base); };
+    const base = T('Hola, me interesa el servicio de {titulo} ({area}).', {titulo: T(titulo), area: T(SERVICIOS[cat].nombre)});
+    const enlaceWa = ()=>{ const sel = [...elec.querySelectorAll('input:checked')].map(i=>i.value); document.getElementById('ficha-wa').href = 'https://wa.me/528140297419?text=' + encodeURIComponent(sel.length ? `${base}\n${T('Identificador')}: ${sel.map(x=>T(x)).join(window.IDIOMA === 'en' ? ' and ' : ' y ').toUpperCase()}` : base); };
     eleccion.forEach(op=>{ const l = document.createElement('label'), i = document.createElement('input'); i.type = 'checkbox'; i.value = op; i.addEventListener('change', enlaceWa); l.append(i, ' ' + op); elec.append(l); });
     const cas = document.getElementById('ficha-casillas'); cas.replaceChildren(); cas.hidden = !casillas.length;
-    casillas.forEach(([c, msg])=>{ const li = document.createElement('li'), a = document.createElement('a'); a.textContent = c; a.href = 'https://wa.me/528140297419?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener'; li.append(a); cas.append(li); });
+    casillas.forEach(([c, msg])=>{ const li = document.createElement('li'), a = document.createElement('a'); a.textContent = c; a.href = 'https://wa.me/528140297419?text=' + encodeURIComponent(T(msg)); a.target = '_blank'; a.rel = 'noopener'; li.append(a); cas.append(li); });
     document.getElementById('ficha-area').textContent = SERVICIOS[cat].nombre;
     document.getElementById('ficha-titulo').textContent = titulo;
     document.getElementById('ficha-desc').textContent = desc; document.getElementById('ficha-desc').hidden = !desc;
@@ -844,7 +850,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         if (!x) { caja.append(el('div', t, 'ficha-tema-solo')); return; }
         const d = el('details'); d.append(el('summary', t));
         if (Array.isArray(x)) { const ul = el('ul'); x.forEach(li=>ul.append(el('li', li))); d.append(ul); } else d.append(el('p', x));
-        if (msg) { const a = el('a', 'Escribir por WhatsApp', 'ficha-temas-wa'); a.href = 'https://wa.me/528140297419?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener'; d.append(a); }
+        if (msg) { const a = el('a', 'Escribir por WhatsApp', 'ficha-temas-wa'); a.href = 'https://wa.me/528140297419?text=' + encodeURIComponent(T(msg)); a.target = '_blank'; a.rel = 'noopener'; d.append(a); }
         caja.append(d);
       });
     });
@@ -891,7 +897,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     }
     error.textContent = '';
     const area = form.area.value;
-    const texto = `Hola, soy ${nombre}. Necesito ayuda con ${area}.\n\n${caso}`;
+    const texto = T('Hola, soy {nombre}. Necesito ayuda con {area}.', {nombre, area: T(area)}) + '\n\n' + caso;
     const sello = document.getElementById('sello');
     sello.classList.remove('puesto'); void sello.offsetWidth; sello.classList.add('puesto');
     setTimeout(()=>window.open('https://wa.me/528140297419?text='+encodeURIComponent(texto),'_blank','noopener'), 650);
@@ -933,7 +939,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   }
   function iniciar(){
     if (lista.childElementCount) return;
-    burbuja('¡Hola! 👋 Somos CFAIP, Consultor Financiero.' + (abierto ? '' : '\nAhorita estamos fuera de horario, pero déjenos su mensaje y le contestamos a primera hora.'),'ellos');
+    burbuja(T('¡Hola! 👋 Somos CFAIP, Consultor Financiero.') + (abierto ? '' : '\n' + T('Ahorita estamos fuera de horario, pero déjenos su mensaje y le contestamos a primera hora.')),'ellos');
     responder('¿Con qué le podemos ayudar?', ()=>opciones());
   }
   function abrir(){ chat.hidden = false; chatBoton.setAttribute('aria-expanded','true'); iniciar(); chatTexto.focus(); }
@@ -948,7 +954,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     lista.querySelector('.chips')?.remove();
     escritos.push(t);
     const cuerpo = escritos.join('\n');
-    const mensaje = tema ? `Hola, escribo desde la página. Necesito ayuda con ${tema}.\n\n${cuerpo}` : `Hola, escribo desde la página.\n\n${cuerpo}`;
+    const mensaje = (tema ? T('Hola, escribo desde la página. Necesito ayuda con {tema}.', {tema: T(tema)}) : T('Hola, escribo desde la página.')) + '\n\n' + cuerpo;
     lista.querySelectorAll('.msj.ellos a.boton').forEach(x=>x.closest('.msj').remove());
     paso++;
     responder('¡Gracias! Para que un asesor le conteste directo, toque el botón y se abre WhatsApp con su mensaje ya escrito.', d=>{
@@ -962,6 +968,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 </script>
 <script>
 (function(){
+  const T = window.T || ((s, v) => v ? s.replace(/\{(\w+)\}/g, (t, n) => v[n] ?? t) : s);
   const caja = document.getElementById('divisas'), lista = document.getElementById('divisas-lista');
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
   fetch('noticias/divisas.json', {cache:'no-store'}).then(r => r.json()).then(d=>{
@@ -997,14 +1004,14 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         if (!(n >= 0)){ res.textContent = ''; return; }
         const r = n * valor(de.value) / valor(a.value);
         const dec = r === 0 ? 2 : r < 0.01 ? 8 : r < 1 ? 4 : 2;
-        res.textContent = '= ' + r.toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:dec}) + ' ' + a.value;
+        res.textContent = '= ' + r.toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:dec}) + ' ' + T(a.value);
       };
       [monto, de, a].forEach(x=>x.addEventListener('input', calcular));
       cambiar.addEventListener('click', ()=>{ const t = de.value; de.value = a.value; a.value = t; calcular(); });
       calc.append(monto, de, cambiar, a, res); calcular();
       sec.append(el('h4', 'Calculadora de divisas'), calc); lista.append(sec);
     }
-    document.getElementById('divisas-fecha').textContent = new Date(d.fecha + 'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'long'});
+    document.getElementById('divisas-fecha').textContent = new Date(d.fecha + 'T12:00:00').toLocaleDateString(window.LOCALE || 'es-MX',{day:'numeric',month:'long'});
     document.getElementById('divisas-nota').textContent = d.nota || ('Pesos mexicanos por unidad. Referencia: ' + d.fuente + '.');
     caja.hidden = false;
   }).catch(()=>{});
