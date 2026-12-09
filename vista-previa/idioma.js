@@ -376,7 +376,7 @@
     var otro = idioma === 'en' ? 'es' : 'en';
     try { localStorage.setItem('idioma', otro); } catch (e) {}
     var u = location.pathname + location.search.replace(/([?&])lang=(es|en)&?/, '$1').replace(/[?&]$/, '') + location.hash;
-    if (u !== location.pathname + location.search + location.hash) history.replaceState(null, '', u);
+    if (u !== location.pathname + location.search + location.hash) { try { history.replaceState(null, '', u); } catch (e) {} }
     location.reload();
   }
   function botones(){
