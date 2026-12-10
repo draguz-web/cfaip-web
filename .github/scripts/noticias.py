@@ -116,6 +116,48 @@ def imagen_og(url):
     return ""
 
 
+def ancho(url):
+    try:
+        d = leer(url, 65536)
+    except Exception:
+        return None
+    if d[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(d[16:20], "big")
+    if d[:6] in (b"GIF87a", b"GIF89a"):
+        return int.from_bytes(d[6:8], "little")
+    if d[:4] == b"RIFF" and d[8:12] == b"WEBP":
+        if d[12:16] == b"VP8 ":
+            return int.from_bytes(d[26:28], "little") & 0x3FFF
+        if d[12:16] == b"VP8L":
+            return (int.from_bytes(d[21:23], "little") & 0x3FFF) + 1
+        if d[12:16] == b"VP8X":
+            return int.from_bytes(d[24:27], "little") + 1
+    if d[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(d):
+            if d[i] != 0xFF:
+                i += 1
+                continue
+            marca = d[i + 1]
+            if marca in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                return int.from_bytes(d[i + 7:i + 9], "big")
+            if marca in (0xD8, 0x01) or 0xD0 <= marca <= 0xD7:
+                i += 2
+                continue
+            i += 2 + int.from_bytes(d[i + 2:i + 4], "big")
+    return None
+
+
+def util(img):
+    if not img or "placeholder" in img.lower():
+        return ""
+    if "bing.com/th" in img:
+        a = ancho(re.sub(r"&(w|h|c)=\d+", "", img))
+        if a is not None and a < 400:
+            return ""
+    return img
+
+
 def fuente_de(url):
     host = urllib.parse.urlparse(url).netloc.lower()
     return host[4:] if host.startswith("www.") else host
@@ -248,8 +290,9 @@ def main():
     notas = sorted(elegidas[:MAX_NOTAS], key=lambda n: n["fecha"], reverse=True)
     for n in notas:
         if n["tema"] in DIRECTAS and n["imagen"]:
+            n["imagen"] = util(n["imagen"])
             continue
-        n["imagen"] = imagen_og(n["enlace"]) or n["imagen"]
+        n["imagen"] = util(imagen_og(n["enlace"])) or util(n["imagen"])
         n["imagen"] = ajustar(n["imagen"]) if n["imagen"] else ""
     print(f"{sum(1 for n in notas if n['imagen'])} de {len(notas)} notas con foto del medio.")
     salida = {
