@@ -55,7 +55,7 @@ def dolar_dof():
     valor = valores[dias[-1]]
     previo = valores[dias[-2]] if len(dias) > 1 else None
     cambio = round((valor / previo - 1) * 100, 2) if previo else None
-    return {"fecha": dias[-1], "valor": round(valor, 4), "cambio": cambio}
+    return {"fecha": dias[-1], "valor": valor, "cambio": cambio}
 
 
 def indicadores_dof():
@@ -111,7 +111,7 @@ def del_bce():
                 continue
             valor = 1 / hoy[clave]
             cambio = (valor / (1 / ayer[clave]) - 1) * 100 if ayer.get(clave) else None
-            monedas.append({"clave": clave, "nombre": nombre, "valor": round(valor, 4), "cambio": None if cambio is None else round(cambio, 2)})
+            monedas.append({"clave": clave, "nombre": nombre, "valor": round(valor, 6), "cambio": None if cambio is None else round(cambio, 2)})
         if monedas:
             return {"fecha": dias[-1], "fuente": "Banco Central Europeo", "monedas": monedas}
     return None
@@ -124,7 +124,7 @@ def de_respaldo():
         print(f"open.er-api sin respuesta: {e}")
         return None
     tasas = datos.get("rates") or {}
-    monedas = [{"clave": c, "nombre": n, "valor": round(1 / tasas[c], 4), "cambio": None} for c, n in MONEDAS if tasas.get(c)]
+    monedas = [{"clave": c, "nombre": n, "valor": round(1 / tasas[c], 6), "cambio": None} for c, n in MONEDAS if tasas.get(c)]
     return {"fecha": date.today().isoformat(), "fuente": "ExchangeRate-API", "monedas": monedas} if monedas else None
 
 
@@ -133,7 +133,7 @@ def main():
     dof = dolar_dof()
     indicadores = indicadores_dof()
     if not dof and indicadores.get("USD"):
-        dof = {"fecha": date.today().isoformat(), "valor": round(indicadores["USD"], 4), "cambio": None}
+        dof = {"fecha": date.today().isoformat(), "valor": indicadores["USD"], "cambio": None}
     if dof:
         if not salida:
             salida = {"fecha": dof["fecha"], "fuente": "", "monedas": []}
@@ -142,9 +142,9 @@ def main():
         salida["fuente"] = "Diario Oficial de la Federación (dólar)" + (" y " + salida["fuente"] + " (demás monedas)" if salida["fuente"] else "")
     extras = []
     if indicadores.get("UDI"):
-        extras.append({"clave": "UDI", "nombre": "UDI", "valor": round(indicadores["UDI"], 6), "formato": "pesos4"})
+        extras.append({"clave": "UDI", "nombre": "UDI", "valor": indicadores["UDI"], "formato": "pesos4"})
     if indicadores.get("TIIE28"):
-        extras.append({"clave": "TIIE28", "nombre": "TIIE 28 días", "valor": round(indicadores["TIIE28"], 4), "formato": "porcentaje"})
+        extras.append({"clave": "TIIE28", "nombre": "TIIE 28 días", "valor": indicadores["TIIE28"], "formato": "porcentaje"})
     otros = mercados()
     if not salida and not extras and not otros:
         print("Sin tipo de cambio; se conserva el archivo anterior.")

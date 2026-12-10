@@ -219,7 +219,8 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
   const caja = document.getElementById('divisas'), lista = document.getElementById('divisas-lista');
   const el = (tag, txt, cls)=>{ const e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; return e; };
   fetch('divisas.json', {cache:'no-store'}).then(r => r.json()).then(d=>{
-    const fmt = (v, f)=> f === 'porcentaje' ? v.toFixed(2) + '%' : f === 'pesos0' ? '$' + v.toLocaleString('es-MX',{maximumFractionDigits:0}) : '$' + v.toFixed(f === 'pesos4' ? 4 : 2);
+    const exacto = v => v.toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:6});
+    const fmt = (v, f)=> f === 'porcentaje' ? exacto(v) + '%' : '$' + exacto(v);
     const grupos = [['Tipo de cambio', d.monedas, ''], ['Indicadores', d.indicadores, 'indicador'], ['Oro y criptomonedas', d.mercados, 'mercado']].filter(g=>(g[1] || []).length);
     if (!grupos.length) return;
     grupos.forEach(([titulo, items, cls])=>{
@@ -250,7 +251,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
         const n = parseFloat(monto.value.replace(/[^0-9.]/g, ''));
         if (!(n >= 0)){ res.textContent = ''; return; }
         const r = n * valor(de.value) / valor(a.value);
-        const dec = r === 0 ? 2 : r < 0.01 ? 8 : r < 1 ? 4 : 2;
+        const dec = r < 0.01 ? 8 : 6;
         res.textContent = '= ' + r.toLocaleString('es-MX',{minimumFractionDigits:2, maximumFractionDigits:dec}) + ' ' + a.value;
       };
       [monto, de, a].forEach(x=>x.addEventListener('input', calcular));
