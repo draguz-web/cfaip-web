@@ -31,43 +31,37 @@
   {
    "clave": "UDI",
    "nombre": "UDI",
-   "valor": 8.977573,
+   "valor": 8.980803,
    "formato": "pesos4"
-  },
-  {
-   "clave": "TIIE28",
-   "nombre": "TIIE 28 días",
-   "valor": 6.4243,
-   "formato": "porcentaje"
   }
  ],
  "mercados": [
   {
    "clave": "ORO",
    "nombre": "Oro (onza)",
-   "valor": 74573,
-   "cambio": 0.7,
+   "valor": 74225,
+   "cambio": 0.17,
    "formato": "pesos0"
   },
   {
    "clave": "BTC",
    "nombre": "Bitcoin",
-   "valor": 969126,
-   "cambio": 3.67,
+   "valor": 963857,
+   "cambio": 2.17,
    "formato": "pesos0"
   },
   {
    "clave": "ETH",
    "nombre": "Ethereum",
-   "valor": 29388,
-   "cambio": 4.62,
+   "valor": 29329,
+   "cambio": 4.13,
    "formato": "pesos0"
   },
   {
    "clave": "SOL",
    "nombre": "Solana",
-   "valor": 1211.18,
-   "cambio": 3.21,
+   "valor": 1205.13,
+   "cambio": 1.79,
    "formato": "pesos0"
   }
  ],
