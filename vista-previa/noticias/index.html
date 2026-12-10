@@ -88,6 +88,17 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 .recientes strong{display:block;font-family:var(--serif);font-weight:500;font-size:.95rem;line-height:1.35}
 .recientes small{display:block;font-family:var(--sans);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--texto-2);margin-top:4px}
 .recientes a:hover strong{text-decoration:underline}
+.fuentes{margin:48px 0 0}
+.fuentes h2{font-family:var(--sans);font-weight:750;font-size:1.05rem;margin:0 0 14px;padding-left:12px;border-left:3px solid var(--acero)}
+.fuentes ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fuentes a{display:flex;flex-direction:column;gap:4px;height:100%;box-sizing:border-box;padding:16px 44px 16px 16px;position:relative;background:var(--fondo-2);border:1px solid var(--linea);border-radius:10px;text-decoration:none;color:var(--texto)}
+.fuentes a:hover{border-color:var(--acero)}
+.fuentes a:hover strong{text-decoration:underline}
+.fuentes strong{font-family:var(--sans);font-weight:700;font-size:.98rem}
+.fuentes span{font-family:var(--sans);font-size:.82rem;color:var(--texto-2)}
+.fuentes svg{position:absolute;top:16px;right:14px;width:18px;height:18px;color:var(--acero)}
+@media (max-width:1000px){.fuentes ul{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.fuentes ul{grid-template-columns:1fr}}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .vacio{border:1px dashed var(--linea);border-radius:10px;padding:32px;color:var(--texto-2);text-align:center;grid-column:1/-1}
 .aviso{font-family:var(--sans);font-size:.85rem;color:var(--texto-2);margin:32px 0 0;max-width:70ch}
@@ -105,7 +116,7 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
 <main>
   <div class="contenedor">
     <h1>Noticias</h1>
-    <p class="intro">Lo más reciente en temas fiscales, créditos y obligaciones patronales en México, reunido cada mañana de medios nacionales.</p>
+    <p class="intro">Lo más reciente en temas fiscales, legales y gubernamentales en México, reunido cada mañana de medios nacionales.</p>
     <p class="actualizado" id="actualizado">Actualización diaria</p>
     <div class="divisas" id="divisas" hidden>
         <p class="divisas-titulo">Indicadores económicos <span id="divisas-fecha"></span></p>
@@ -120,20 +131,22 @@ h1{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:clamp(2.2
         <section class="recientes"><h3>Publicaciones recientes</h3><ol id="recientes"></ol></section>
       </aside>
     </div>
+    <section class="fuentes" aria-labelledby="fuentes-titulo">
+      <h2 id="fuentes-titulo">Fuentes oficiales</h2>
+      <ul>
+        <li><a href="https://imcp.org.mx/category/noticias-fiscales/" target="_blank" rel="noopener"><strong>IMCP</strong><span>Noticias fiscales del Instituto Mexicano de Contadores Públicos</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li><a href="https://www.scjn.gob.mx/multimedia/comunicados" target="_blank" rel="noopener"><strong>Suprema Corte de Justicia</strong><span>Comunicados de prensa de la SCJN</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li><a href="https://www.nl.gob.mx/es/noticias" target="_blank" rel="noopener"><strong>Gobierno de Nuevo León</strong><span>Boletines y noticias del Gobierno del Estado</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        <li><a href="https://www.dof.gob.mx/" target="_blank" rel="noopener"><strong>Diario Oficial de la Federación</strong><span>Publicaciones oficiales y tipo de cambio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+      </ul>
+    </section>
     <p class="aviso">Cada nota abre en el sitio del medio que la publicó. CFAIP no es autor de estas notas.</p>
   </div>
 </main>
 <script>
 (function(){
-  const GRUPOS = {
-    'SAT contribuyentes México':'Fiscal',
-    'reforma fiscal México':'Fiscal',
-    'créditos PyMEs México':'Créditos',
-    'Bancomext financiamiento':'Créditos',
-    'IMSS patrones':'IMSS e Infonavit',
-    'Infonavit crédito':'IMSS e Infonavit'
-  };
-  const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Créditos':['creditos-1','creditos-2'],'IMSS e Infonavit':['imss-1','imss-2']};
+  const GRUPOS = {'SAT contribuyentes México':'Fiscal','reforma fiscal México':'Fiscal','Resolución Miscelánea Fiscal':'Fiscal','Suprema Corte contribuyentes':'Legal','reforma ley DOF publica':'Legal','Tribunal Federal de Justicia Administrativa':'Legal','Secretaría de Hacienda':'Gobierno','Secretaría de Economía México':'Gobierno','El País SAT':'Fiscal','SCJN comunicados':'Legal','Gobierno de Nuevo León':'Gobierno'};
+  const FOTOS = {'Fiscal':['fiscal-1','fiscal-2'],'Legal':['fiscal-2','fiscal-1'],'Gobierno':['fiscal-1','fiscal-2']};
   const lista = document.getElementById('notas');
   const recientes = document.getElementById('recientes');
   const filtros = document.getElementById('filtros');
