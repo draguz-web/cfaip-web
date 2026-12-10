@@ -11,19 +11,19 @@
   {
    "clave": "EUR",
    "nombre": "Euro",
-   "valor": 21.5151,
+   "valor": 21.515093,
    "cambio": -0.11
   },
   {
    "clave": "CAD",
    "nombre": "Dólar canadiense",
-   "valor": 13.8539,
+   "valor": 13.853869,
    "cambio": -0.36
   },
   {
    "clave": "CNY",
    "nombre": "Yuan chino",
-   "valor": 2.9706,
+   "valor": 2.970621,
    "cambio": 0.16
   }
  ],
@@ -45,29 +45,29 @@
   {
    "clave": "ORO",
    "nombre": "Oro (onza)",
-   "valor": 74066,
-   "cambio": -0.36,
+   "valor": 74152,
+   "cambio": -0.09,
    "formato": "pesos0"
   },
   {
    "clave": "BTC",
    "nombre": "Bitcoin",
-   "valor": 948242,
-   "cambio": -5.62,
+   "valor": 951186,
+   "cambio": -5.42,
    "formato": "pesos0"
   },
   {
    "clave": "ETH",
    "nombre": "Ethereum",
-   "valor": 29354,
-   "cambio": -1.37,
+   "valor": 29387,
+   "cambio": -1.59,
    "formato": "pesos0"
   },
   {
    "clave": "SOL",
    "nombre": "Solana",
-   "valor": 1180.97,
-   "cambio": -3.43,
+   "valor": 1185.91,
+   "cambio": -3.47,
    "formato": "pesos0"
   }
  ],
