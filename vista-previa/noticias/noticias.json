@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T17:57+00:00",
+ "actualizado": "2026-12-10T18:07+00:00",
  "notas": [
   {
    "titulo": "Fortalece IVNL certeza jurídica de familias de Guadalupe con 103 acciones patrimoniales",
@@ -54,7 +54,7 @@
    "fuente": "Reporte Índigo",
    "enlace": "https://www.reporteindigo.com/viral/el-sat-se-va-de-vacaciones-en-diciembre-los-dias-en-los-que-no-podras-realizar-tramites-20261210-0038.html",
    "fecha": "2026-12-10T09:17+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.IaGqsd32LMuXSq_a8fp6hA&pid=News&w=640&h=360&c=7",
+   "imagen": "",
    "tema": "Resolución Miscelánea Fiscal"
   },
   {
@@ -66,14 +66,6 @@
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "Morena convoca a reunión urgente para definir futuro de reforma de gastos médicos; bancada busca consenso",
-   "fuente": "El Universal on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/other/morena-convoca-a-reuni%C3%B3n-urgente-para-definir-futuro-de-reforma-de-gastos-m%C3%A9dicos-bancada-busca-consenso/ar-AA2jhAdA",
-   "fecha": "2026-12-10T08:39+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA24fn0S.img",
-   "tema": "reforma fiscal México"
-  },
-  {
    "titulo": "Por disposición del artículo 86-D del Código Fiscal, el SAT multará a los contribuyentes que no registren sus datos de contacto",
    "fuente": "El Cronista",
    "enlace": "https://www.cronista.com/mexico/vida-estilo/por-disposicion-del-articulo-86-d-del-codigo-fiscal-el-sat-multara-a-los-contribuyentes-que-no-registren-sus-datos-de-contacto/",
@@ -82,19 +74,27 @@
    "tema": "SAT contribuyentes México"
   },
   {
+   "titulo": "Prevén aumento en impuestos tras reformas fiscales en 2027",
+   "fuente": "MEGANOTICIAS",
+   "enlace": "https://www.meganoticias.mx/guadalajara/noticia/advierten-posible-reforma-fiscal-ante-aumento-del-gasto-p%C3%BAblico/796799",
+   "fecha": "2026-12-10T04:23+00:00",
+   "imagen": "https://www.meganoticias.mx/uploads/noticias/prevén-aumento-en-impuestos-tras-reformas-fiscales-en-2027-796799.jpg",
+   "tema": "reforma fiscal México"
+  },
+  {
    "titulo": "Acumula Nuevo León 145 mil millones de dólares en inversión tras anuncio de adquisición de Viakable",
    "fuente": "Gobierno de Nuevo León",
    "enlace": "https://www.nl.gob.mx/es/boletines/acumula-nuevo-leon-145-mil-millones-de-dolares-en-inversion-tras-anuncio-de-adquisicion",
    "fecha": "2026-12-09T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Iconos/placeholder_brandNL_Fondonaranja.png",
+   "imagen": "",
    "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "¿Declaraste tarde? La Suprema Corte confirma que empresas del Edomex pierden este subsidio y no recuperan lo pagado",
-   "fuente": "El Cronista on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/declaraste-tarde-la-suprema-corte-confirma-que-empresas-del-edomex-pierden-este-subsidio-y-no-recuperan-lo-pagado/ar-AA2jcIEX",
-   "fecha": "2026-12-09T09:18+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iIBfv.img",
+   "titulo": "Según un criterio de la Suprema Corte, las empresas residentes en México deberán retener el IVA al comprar mercancías del extranjero con \" retorno virtual\"",
+   "fuente": "El Cronista",
+   "enlace": "https://www.cronista.com/mexico/actualidad-mx/segun-un-criterio-de-la-suprema-corte-las-empresas-residentes-en-mexico-deberan-retener-el-iva-al-comprar-mercancias-del-extranjero-con-retorno-virtual/",
+   "fecha": "2026-12-09T10:29+00:00",
+   "imagen": "https://www.cronista.com/resizer/v2/4YQZIICBRFFX3PTWHVKOGDRQEQ.jpg?auth=262f88c45f089f86bc1c244ec825a71d2db273f3f7d655665b8c37759e0fb5a6&height=630&width=1200&quality=70&smart=true",
    "tema": "Suprema Corte contribuyentes"
   }
  ]
