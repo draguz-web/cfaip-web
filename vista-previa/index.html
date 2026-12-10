@@ -422,13 +422,13 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
   html{scroll-behavior:auto}
   .sello.puesto{animation:none;opacity:.88;transform:rotate(-14deg)}
 }
-.categorias{grid-template-columns:repeat(4,1fr);gap:20px}
+.categorias{grid-template-columns:repeat(5,1fr);gap:18px}
 .tarjeta img{aspect-ratio:auto;height:clamp(120px,22vh,190px)}
 .tarjeta-texto{padding:14px 52px 16px 16px}
 .tarjeta-texto b{font-size:1.08rem}
 .tarjeta-texto small{font-size:.85rem}
 .servicios button{font-size:.92rem}
-@media (max-width:1100px){.categorias{grid-template-columns:repeat(2,1fr)}.tarjeta img{height:clamp(130px,24vh,220px)}}
+@media (max-width:1100px){.categorias{grid-template-columns:repeat(2,1fr)}.categoria:last-child:nth-child(odd){grid-column:1/-1}.tarjeta img{height:clamp(130px,24vh,220px)}}
 @media (max-width:640px){.categorias{grid-template-columns:1fr;gap:12px}
 .tarjeta{display:grid;grid-template-columns:96px 1fr;align-items:stretch}
 .tarjeta img{height:100%;min-height:92px;aspect-ratio:auto}
@@ -515,6 +515,14 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
             <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
           </button>
           <ul class="servicios" id="lista-tra" hidden></ul>
+        </article>
+        <article class="categoria" id="categoria-cex">
+          <button class="tarjeta" type="button" aria-expanded="false" aria-controls="lista-cex" data-cat="cex">
+            <img src="img/comercio-exterior.jpg" alt="" width="942" height="468" loading="lazy">
+            <span class="tarjeta-texto"><b>Asesoría en comercio exterior</b><small>Ver servicios</small></span>
+            <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="servicios" id="lista-cex" hidden></ul>
         </article>
         <article class="categoria" id="categoria-bie">
           <button class="tarjeta" type="button" aria-expanded="false" aria-controls="lista-bie" data-cat="bie">
@@ -780,17 +788,16 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
           ['Comercio y establecimientos', ''],
           ['Medio ambiente', ''],
           ['Permisos estatales y federales', '']
-        ]}]],
-      ['Asesoría en Comercio Exterior', 'Asesoría y gestión en operaciones de comercio exterior y en procedimientos ante la autoridad aduanera.',
-        [], [{ items: [
-          ['Operaciones virtuales', ''],
-          ['Operaciones especiales', ''],
-          ['Aéreo', ''],
-          ['Terrestre', ''],
-          ['Marítimo', ''],
-          ['Resolución de retención de mercancía', ''],
-          ['Resolución de PAMAs y embargos', '']
         ]}]]
+    ]},
+    cex: { nombre: 'Asesoría en comercio exterior', items: [
+      ['Operaciones virtuales', 'Asesoría y gestión en operaciones virtuales de comercio exterior.', []],
+      ['Operaciones especiales', 'Asesoría y gestión en operaciones especiales de comercio exterior.', []],
+      ['Aéreo', 'Asesoría y gestión en operaciones de comercio exterior por vía aérea.', []],
+      ['Terrestre', 'Asesoría y gestión en operaciones de comercio exterior por vía terrestre.', []],
+      ['Marítimo', 'Asesoría y gestión en operaciones de comercio exterior por vía marítima.', []],
+      ['Resolución de retención de mercancía', 'Asesoría y gestión ante la autoridad aduanera para resolver la retención de mercancía.', []],
+      ['Resolución de PAMAs y embargos', 'Asesoría y gestión en Procedimientos Administrativos en Materia Aduanera (PAMA) y embargos.', []]
     ]},
     bie: { nombre: 'Bienes raíces', items: [
       ['Intestados', 'Apoyamos en la revisión de documentos y realizamos trámites legales, notariales y ante RPP.',
