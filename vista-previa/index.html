@@ -174,6 +174,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 .tarjeta-texto{display:block;padding:16px 60px 18px 20px;font-family:var(--sans);border-top:3px solid var(--acero)}
 .tarjeta-texto b{display:block;font-stretch:112%;font-weight:800;font-size:1.3rem;line-height:1.15}
 .tarjeta-texto small{display:block;color:#C6CAD0;font-size:.92rem;margin-top:6px}
+.tarjeta-texto small span+span::before{content:" · "}
 .flecha{position:absolute;right:16px;bottom:22px;z-index:1;width:30px;height:30px;padding:4px;border-radius:50%;background:var(--acero);transition:transform .25s}
 .tarjeta:hover{border-color:var(--acero);transform:translateY(-3px)}
 .tarjeta:hover img{transform:scale(1.04)}
@@ -448,7 +449,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 .flecha{top:50%;bottom:auto;margin-top:-15px;right:12px}
 .tarjeta[aria-expanded="true"] .flecha{transform:rotate(180deg)}}
 @media (max-width:560px){.nombre-2{white-space:nowrap;font-size:3.6vw;letter-spacing:.09em}.nombre-2 i{margin:0 .15em}}
-@media (min-width:1101px){.tarjeta-texto{min-height:7.6rem}}
+@media (min-width:1101px){.tarjeta-texto{min-height:9rem;display:flex;flex-direction:column}.tarjeta-texto small{margin-top:auto;padding-top:8px}.tarjeta-texto small span{display:block}.tarjeta-texto small span+span::before{content:none}.flecha{bottom:18px}}
 .portada .lugar{margin-top:min(24px,2.6vh);justify-content:center}
 .portada .acciones{margin-top:min(36px,3.8vh)}
 .portada{align-items:center;padding:4vh 0 6vh}
@@ -862,7 +863,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
       b.addEventListener('click', ()=>abrirFicha(cat, n));
       li.append(b); ul.append(li);
     });
-    document.querySelector(`.tarjeta[data-cat="${cat}"] small`).textContent = `${c.items.length} servicios · Toque para ver`;
+    const s = document.querySelector(`.tarjeta[data-cat="${cat}"] small`); s.textContent = ''; const s1 = document.createElement('span'), s2 = document.createElement('span'); s1.textContent = `${c.items.length} servicios`; s2.textContent = 'Toque para ver'; s.append(s1, s2);
   });
   const tarjetas = [...document.querySelectorAll('.tarjeta')];
   function desplegar(t, abrir){
