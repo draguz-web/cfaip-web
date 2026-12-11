@@ -5,8 +5,8 @@
   {
    "clave": "USD",
    "nombre": "Dólar",
-   "valor": 19.759,
-   "cambio": -0.79
+   "valor": 19.8703,
+   "cambio": 0.56
   },
   {
    "clave": "EUR",
@@ -31,13 +31,13 @@
   {
    "clave": "UDI",
    "nombre": "UDI",
-   "valor": 8.980803,
+   "valor": 8.981336,
    "formato": "pesos4"
   },
   {
    "clave": "TIIE28",
    "nombre": "TIIE 28 días",
-   "valor": 6.4544,
+   "valor": 6.4745,
    "formato": "porcentaje"
   }
  ],
@@ -45,29 +45,29 @@
   {
    "clave": "ORO",
    "nombre": "Oro (onza)",
-   "valor": 74152,
-   "cambio": -0.09,
+   "valor": 73951,
+   "cambio": -0.34,
    "formato": "pesos0"
   },
   {
    "clave": "BTC",
    "nombre": "Bitcoin",
-   "valor": 951186,
-   "cambio": -5.42,
+   "valor": 928873,
+   "cambio": -1.65,
    "formato": "pesos0"
   },
   {
    "clave": "ETH",
    "nombre": "Ethereum",
-   "valor": 29387,
-   "cambio": -1.59,
+   "valor": 28755,
+   "cambio": -0.49,
    "formato": "pesos0"
   },
   {
    "clave": "SOL",
    "nombre": "Solana",
-   "valor": 1185.91,
-   "cambio": -3.47,
+   "valor": 1135.68,
+   "cambio": -3.98,
    "formato": "pesos0"
   }
  ],
