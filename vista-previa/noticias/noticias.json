@@ -1,6 +1,38 @@
 {
- "actualizado": "2026-12-11T09:16+00:00",
+ "actualizado": "2026-12-12T05:55+00:00",
  "notas": [
+  {
+   "titulo": "¡Combustibles se quedan sin aguinaldo! Hacienda baja el estímulo fiscal a la Premium y Diésel",
+   "fuente": "Radio Fórmula",
+   "enlace": "https://www.radioformula.com.mx/economia/combustibles-se-quedan-sin-aguinaldo-hacienda-baja-el-estimulo-fiscal-a-la-premium-y-diesel-20261211-0082.html",
+   "fecha": "2026-12-11T18:05+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.NeHKbqwEO1KJlx5ekidx8w&pid=News&w=640&h=360&c=7",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "Entrega Samuel García obra civil de la Estación Parque Fundidora de L6 del Metro",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/entrega-samuel-garcia-obra-civil-de-la-estacion-parque-fundidora-de-l6-del-metro",
+   "fecha": "2026-12-11T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261211_01_estacion_parque_fundidora_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Reforma laboral 2027: registro de asistencia, horas extra y multas",
+   "fuente": "La Verdad Noticias on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/reforma-laboral-2027-registro-de-asistencia-horas-extra-y-multas/ar-AA2jnw97",
+   "fecha": "2026-12-11T11:38+00:00",
+   "imagen": "",
+   "tema": "reforma ley DOF publica"
+  },
+  {
+   "titulo": "Oficina móvil del SAT en Veracruz atiende a más de 150 personas que realizan trámites sin previa cita",
+   "fuente": "Imagen de Veracruz",
+   "enlace": "https://imagendeveracruz.mx/veracruz/oficina-movil-del-sat-en-veracruz-atiende-a-mas-de-150-personas-que-realizan-tramites-sin-previa-cita-20261211-0043.html",
+   "fecha": "2026-12-11T09:51+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.ZVfVLkuTDUVCylspk87vIA&pid=News&w=640&h=360&c=7",
+   "tema": "SAT contribuyentes México"
+  },
   {
    "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
    "fuente": "SCJN",
@@ -8,6 +40,38 @@
    "fecha": "2026-12-11T09:16+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
+  },
+  {
+   "titulo": "Por disposición del artículo 25 de la Ley de Ingresos 2027, el SAT permitirá a estos contribuyentes pagar solo 7% de IVA desde enero",
+   "fuente": "El Cronista on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/por-disposici%C3%B3n-del-art%C3%ADculo-25-de-la-ley-de-ingresos-2027-el-sat-permitir%C3%A1-a-estos-contribuyentes-pagar-solo-7-de-iva-desde-enero/ar-AA2jmkam",
+   "fecha": "2026-12-11T08:47+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA23ckto.img",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "SAT amplía plazo para habilitar el Buzón Tributario: quiénes deben cumplir antes del 31 de diciembre de 2026",
+   "fuente": "Debate",
+   "enlace": "https://www.debate.com.mx/economia/sat-amplia-plazo-para-habilitar-el-buzon-tributario-quienes-deben-cumplir-antes-del-31-de-diciembre-de-2026-20261211-0032.html",
+   "fecha": "2026-12-11T06:22+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.gdD43U5_ajJbVGwezcDfcQ&pid=News&w=640&h=360&c=7",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Si no has activado el Buzón Tributario del SAT, podrías recibir una multa de 11,540 pesos en enero",
+   "fuente": "Diario de Tabasco",
+   "enlace": "https://www.diariodetabasco.mx/negocios/2026/12/11/si-no-has-activado-el-buzon-tributario-del-sat-podrias-recibir-una-multa-de-11540-pesos-en-enero/",
+   "fecha": "2026-12-11T06:07+00:00",
+   "imagen": "https://www.diariodetabasco.mx/wp-content/uploads/2026/12/BUZON-TRIBUTARIOS-02.jpg",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Reforma Laboral: registro de asistencia, horas extra y multas, las disposiciones que entran en vigor a partir de enero de 2027",
+   "fuente": "Infobae",
+   "enlace": "https://www.infobae.com/mexico/2026/12/11/reforma-laboral-registro-de-asistencia-horas-extra-y-multas-las-disposiciones-que-entran-en-vigor-a-partir-de-enero-de-2027/",
+   "fecha": "2026-12-11T05:34+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/3V54PFJR5JDVLAMBKQJVR7K7QI.png?auth=529abc959bbeb463f2fb5a6dea76dc109a7772c101b209d9802183629a2a15f3&smart=true&width=1200&height=630&quality=85",
+   "tema": "reforma ley DOF publica"
   },
   {
    "titulo": "Señala Estado riesgos financieros en dictamen legislativo del Paquete Fiscal 2027",
@@ -26,76 +90,12 @@
    "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Secretaría de Medio Ambiente lleva \"Bosques Ciudadanos\" a Cerralvo y Pesquería",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/secretaria-de-medio-ambiente-lleva-bosques-ciudadanos-cerralvo-y-pesqueria",
-   "fecha": "2026-12-10T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20de%20Medio%20Ambiente/Noticias/20261210_07_bosques_ciudadanos_cerralvoyp_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Llevan un mundo mágico a Posada Capullos 2026",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/llevan-un-mundo-magico-posada-capullos-2026",
-   "fecha": "2026-12-10T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261210_06_mundomagico_posada_capullos_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
    "fecha": "2026-12-10T17:57+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
-   "fecha": "2026-12-10T17:56+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "La Suprema Corte garantizó certeza jurídica en materia fiscal, de comercio exterior y de ciencias y humanidades.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8595",
-   "fecha": "2026-12-10T17:55+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "México recibe respiro de S&P en su nota soberana; Banco Base advierte necesidad de reforma fiscal para 2028",
-   "fuente": "El Universal on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/m%C3%A9xico-recibe-respiro-de-s-p-en-su-nota-soberana-banco-base-advierte-necesidad-de-reforma-fiscal-para-2028/ar-AA2ji3rk",
-   "fecha": "2026-12-10T13:08+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA232dNn.img",
-   "tema": "reforma fiscal México"
-  },
-  {
-   "titulo": "¿El SAT se va de vacaciones en diciembre? Los días en los que no podrás realizar trámites",
-   "fuente": "Reporte Índigo",
-   "enlace": "https://www.reporteindigo.com/viral/el-sat-se-va-de-vacaciones-en-diciembre-los-dias-en-los-que-no-podras-realizar-tramites-20261210-0038.html",
-   "fecha": "2026-12-10T09:17+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.lqNr89UmXVOTV4ns7qnWVA&pid=News&w=640&h=360&c=7",
-   "tema": "Resolución Miscelánea Fiscal"
-  },
-  {
-   "titulo": "¿Qué pasa con los trámites del SAT durante las vacaciones de diciembre? Fechas que deben tener presentes los contribuyentes",
-   "fuente": "Debate on MSN",
-   "enlace": "https://www.msn.com/es-mx/news/other/qué-pasa-con-los-trámites-del-sat-durante-las-vacaciones-de-diciembre-fechas-que-deben-tener-presentes-los-contribuyentes/ar-AA2jitFZ",
-   "fecha": "2026-12-10T09:09+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jhX6s.img",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "Límites a deducciones fiscales podrían ampliarse a contribuyentes en 2028: comisión fiscal del CCE",
-   "fuente": "El Economista",
-   "enlace": "https://www.eleconomista.com.mx/sectorfinanciero/limites-deducciones-fiscales-ampliarse-contribuyentes-2028-comision-fiscal-cce-20261210-848383.html",
-   "fecha": "2026-12-10T05:58+00:00",
-   "imagen": "https://imagenes.eleconomista.com.mx/files/image_1200_600/uploads/2026/12/10/6b1b85520ef97.jpeg",
-   "tema": "reforma fiscal México"
   }
  ]
 }
