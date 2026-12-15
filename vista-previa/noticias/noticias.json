@@ -1,6 +1,70 @@
 {
- "actualizado": "2026-12-14T03:49+00:00",
+ "actualizado": "2026-12-15T10:07+00:00",
  "notas": [
+  {
+   "titulo": "#InformaciónConfidencial: Pemex, el elefante en la habitación y la reforma fiscal",
+   "fuente": "EL CEO",
+   "enlace": "https://elceo.com/opinion/informacionconfidencial-pemex-elefante-en-la-habitacion-reforma-fiscal/",
+   "fecha": "2026-12-15T00:00+00:00",
+   "imagen": "https://elceo.com/wp-content/uploads/2026/12/pemex_reforma_fiscal_apoyos.jpg",
+   "tema": "reforma fiscal México"
+  },
+  {
+   "titulo": "AMDA advierte pérdida de hasta 70 mil empleos en distribuidoras de autos por reforma al ISR",
+   "fuente": "El Heraldo de México",
+   "enlace": "https://heraldodemexico.com.mx/economia/2026/12/14/amda-advierte-perdida-de-hasta-70-mil-empleos-en-distribuidoras-de-autos-por-reforma-al-isr-2932476.html",
+   "fecha": "2026-12-14T19:40+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.WMTMLAL_p6eE55ub9y9ppg&pid=News&w=640&h=360&c=7",
+   "tema": "reforma fiscal México"
+  },
+  {
+   "titulo": "Otorgan a Broxel licitación de vales de despensa",
+   "fuente": "Pulso Diario de San Luis",
+   "enlace": "https://pulsoslp.com.mx/nacional/otorgan-a-broxel-licitacion-de-vales-de-despensa/2118543",
+   "fecha": "2026-12-14T19:00+00:00",
+   "imagen": "https://blobcore.pulsoslp.com.mx/images/2026/12/15/otorgan-a-broxel-licitacion-de-vales-de-despensa-71e5dd25-focus-0-0-600-315.webp",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "Le dan contratos a Broxel por 13 mmdp a pesar de alertas; es para vales de despensa en dependencias federales",
+   "fuente": "El Universal",
+   "enlace": "https://www.eluniversal.com.mx/nacion/le-dan-contratos-a-broxel-por-13-mmdp-a-pesar-de-alertas-es-para-vales-de-despensa-en-dependencias-federales/",
+   "fecha": "2026-12-14T18:53+00:00",
+   "imagen": "https://www.eluniversal.com.mx/resizer/v2/RCUFQYTUOFGVXPIGS4IE2FLSLY.jpg?auth=347a11a5ba5f91e31962e5c5e53dd8604c51349087ba8ec6e22a4e2aff26f421",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "SAT habilita simulador para declaración anual 2026 de empresas en Tampico, Tamaulipas",
+   "fuente": "Vox Populi Noticias",
+   "enlace": "https://voxpopulinoticias.com.mx/2026/12/sat-habilita-simulador-para-declaracion-anual-2026-en-tampico/",
+   "fecha": "2026-12-14T16:57+00:00",
+   "imagen": "https://voxpopulinoticias.com.mx/wp-content/uploads/2026/12/declaracion-anual-2026-Tampico.jpg",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Costará 35.6 mdp impartir justicia administrativa federal",
+   "fuente": "El Heraldo de Aguascalientes",
+   "enlace": "https://www.heraldo.mx/costara-35-6-mdp-impartir-justicia-administrativa-federal/",
+   "fecha": "2026-12-14T16:00+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.Uv9cv_Lo5y3-uk7cwFaEQQ&pid=News&w=640&h=360&c=7",
+   "tema": "Tribunal Federal de Justicia Administrativa"
+  },
+  {
+   "titulo": "En 2030, ¿cómo será la jornada laboral con la reforma de las 40 horas en México?",
+   "fuente": "Debate on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/en-2030-c%C3%B3mo-ser%C3%A1-la-jornada-laboral-con-la-reforma-de-las-40-horas-en-m%C3%A9xico/ar-AA2jxxq7",
+   "fecha": "2026-12-14T13:16+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxpp6.img",
+   "tema": "reforma ley DOF publica"
+  },
+  {
+   "titulo": "El SAT proyecta más de 5 mil trámites gratuitos mediante su programa Oficina Móvil en 14 estados",
+   "fuente": "Mi Bolsillo on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/el-sat-proyecta-m%C3%A1s-de-5-mil-tr%C3%A1mites-gratuitos-mediante-su-programa-oficina-m%C3%B3vil-en-14-estados/ar-AA2jxEzL",
+   "fecha": "2026-12-14T12:01+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxmYk.img",
+   "tema": "SAT contribuyentes México"
+  },
   {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
    "fuente": "SCJN",
@@ -26,76 +90,12 @@
    "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Extiende Puerto Fronterizo Colombia - Laredo horarios de cruce hacia y desde Estados Unidos",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/extiende-puerto-fronterizo-colombia-laredo-horarios-de-cruce-hacia-y-desde-estados-unidos",
-   "fecha": "2026-12-13T12:00-06:00",
-   "imagen": "",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Sheinbaum presenta el Plan México ante empresarios en el G20; expone avances de la economía mexicana",
-   "fuente": "El Universal on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/sheinbaum-presenta-el-plan-m%C3%A9xico-ante-empresarios-en-el-g20-expone-avances-de-la-econom%C3%ADa-mexicana/ar-AA2jua1A",
-   "fecha": "2026-12-13T17:55+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ju04v.img",
-   "tema": "Secretaría de Economía México"
-  },
-  {
-   "titulo": "¿Qué cambiará con la reforma laboral 2027 en México a partir del 1 de enero?",
-   "fuente": "RÉCORD on MSN",
-   "enlace": "https://www.msn.com/es-us/noticias/other/qu%C3%A9-cambiar%C3%A1-con-la-reforma-laboral-2027-en-m%C3%A9xico-a-partir-del-1-de-enero/ar-AA2jtxKS",
-   "fecha": "2026-12-13T13:17+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jtZOz.img",
-   "tema": "reforma ley DOF publica"
-  },
-  {
-   "titulo": "Inscribirse al RFC, el trámite más solicitado en oficinas del SAT Durango",
-   "fuente": "El Siglo de Durango",
-   "enlace": "https://www.elsiglodedurango.com.mx/noticia/2026/inscribirse-al-rfc-el-tramite-mas-solicitado-en-oficinas-del-sat-durango.html",
-   "fecha": "2026-12-13T05:35+00:00",
-   "imagen": "https://tecolotito.elsiglodedurango.com.mx/i/2026/12/1385963.jpeg",
-   "tema": "SAT contribuyentes México"
-  },
-  {
    "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
    "fecha": "2026-12-13T04:32+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "200 mil empresas sostienen a México: la reforma fiscal de 2027 pone la liquidez en jaque",
-   "fuente": "PoderMX",
-   "enlace": "https://podermx.tv/politica-sociedad/200-mil-empresas-sostienen-a-mexico-la-reforma-fiscal-de-2027-pone-la-liquidez-en-jaque/",
-   "fecha": "2026-12-12T06:59+00:00",
-   "imagen": "https://podermx.tv/wp-content/uploads/2026/12/foto-cam-01-primer-orador-a.jpg",
-   "tema": "reforma fiscal México"
-  },
-  {
-   "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8598",
-   "fecha": "2026-12-11T09:16+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "SAT amplía plazo para habilitar el Buzón Tributario: quiénes deben cumplir antes del 31 de diciembre de 2026",
-   "fuente": "Debate",
-   "enlace": "https://www.debate.com.mx/economia/sat-amplia-plazo-para-habilitar-el-buzon-tributario-quienes-deben-cumplir-antes-del-31-de-diciembre-de-2026-20261211-0032.html",
-   "fecha": "2026-12-11T06:22+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.gdD43U5_ajJbVGwezcDfcQ&pid=News&w=640&h=360&c=7",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "¿El SAT se va de vacaciones en diciembre? Los días en los que no podrás realizar trámites",
-   "fuente": "Reporte Índigo",
-   "enlace": "https://www.reporteindigo.com/viral/el-sat-se-va-de-vacaciones-en-diciembre-los-dias-en-los-que-no-podras-realizar-tramites-20261210-0038.html",
-   "fecha": "2026-12-10T09:17+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.lqNr89UmXVOTV4ns7qnWVA&pid=News&w=640&h=360&c=7",
-   "tema": "Resolución Miscelánea Fiscal"
   }
  ]
 }
