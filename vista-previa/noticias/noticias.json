@@ -1,45 +1,85 @@
 {
- "actualizado": "2026-12-15T10:07+00:00",
+ "actualizado": "2026-12-16T05:59+00:00",
  "notas": [
   {
-   "titulo": "#InformaciónConfidencial: Pemex, el elefante en la habitación y la reforma fiscal",
-   "fuente": "EL CEO",
-   "enlace": "https://elceo.com/opinion/informacionconfidencial-pemex-elefante-en-la-habitacion-reforma-fiscal/",
-   "fecha": "2026-12-15T00:00+00:00",
-   "imagen": "https://elceo.com/wp-content/uploads/2026/12/pemex_reforma_fiscal_apoyos.jpg",
-   "tema": "reforma fiscal México"
+   "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8598",
+   "fecha": "2026-12-16T05:59+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
   },
   {
-   "titulo": "AMDA advierte pérdida de hasta 70 mil empleos en distribuidoras de autos por reforma al ISR",
-   "fuente": "El Heraldo de México",
-   "enlace": "https://heraldodemexico.com.mx/economia/2026/12/14/amda-advierte-perdida-de-hasta-70-mil-empleos-en-distribuidoras-de-autos-por-reforma-al-isr-2932476.html",
-   "fecha": "2026-12-14T19:40+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.WMTMLAL_p6eE55ub9y9ppg&pid=News&w=640&h=360&c=7",
-   "tema": "reforma fiscal México"
+   "titulo": "Establece Tesorería lineamientos para garantizar la continuidad y el ejercicio responsable del Presupuesto",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/establece-tesoreria-lineamientos-para-garantizar-la-continuidad-y-el-ejercicio",
+   "fecha": "2026-12-15T12:00-06:00",
+   "imagen": "",
+   "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Otorgan a Broxel licitación de vales de despensa",
-   "fuente": "Pulso Diario de San Luis",
-   "enlace": "https://pulsoslp.com.mx/nacional/otorgan-a-broxel-licitacion-de-vales-de-despensa/2118543",
-   "fecha": "2026-12-14T19:00+00:00",
-   "imagen": "https://blobcore.pulsoslp.com.mx/images/2026/12/15/otorgan-a-broxel-licitacion-de-vales-de-despensa-71e5dd25-focus-0-0-600-315.webp",
-   "tema": "Secretaría de Hacienda"
+   "titulo": "Garantizará Nuevo León recursos para las elecciones de 2027, cualquiera que sea el resultado del Paquete Fiscal",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/garantizara-nuevo-leon-recursos-para-las-elecciones-de-2027-cualquiera-que-sea-el",
+   "fecha": "2026-12-15T12:00-06:00",
+   "imagen": "",
+   "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Le dan contratos a Broxel por 13 mmdp a pesar de alertas; es para vales de despensa en dependencias federales",
-   "fuente": "El Universal",
-   "enlace": "https://www.eluniversal.com.mx/nacion/le-dan-contratos-a-broxel-por-13-mmdp-a-pesar-de-alertas-es-para-vales-de-despensa-en-dependencias-federales/",
-   "fecha": "2026-12-14T18:53+00:00",
-   "imagen": "https://www.eluniversal.com.mx/resizer/v2/RCUFQYTUOFGVXPIGS4IE2FLSLY.jpg?auth=347a11a5ba5f91e31962e5c5e53dd8604c51349087ba8ec6e22a4e2aff26f421",
-   "tema": "Secretaría de Hacienda"
+   "titulo": "Aclara Estado alcance de resolución judicial sobre juicio político",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/aclara-estado-alcance-de-resolucion-judicial-sobre-juicio-politico",
+   "fecha": "2026-12-15T12:00-06:00",
+   "imagen": "",
+   "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "SAT habilita simulador para declaración anual 2026 de empresas en Tampico, Tamaulipas",
-   "fuente": "Vox Populi Noticias",
-   "enlace": "https://voxpopulinoticias.com.mx/2026/12/sat-habilita-simulador-para-declaracion-anual-2026-en-tampico/",
-   "fecha": "2026-12-14T16:57+00:00",
-   "imagen": "https://voxpopulinoticias.com.mx/wp-content/uploads/2026/12/declaracion-anual-2026-Tampico.jpg",
+   "titulo": "Invita Agua y Drenaje a comercios a sumarse al Manifiesto Digital",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/invita-agua-y-drenaje-comercios-sumarse-al-manifiesto-digital",
+   "fecha": "2026-12-15T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Servicios%20de%20Agua%20y%20Drenaje%20de%20Monterrey/Noticias/20261215_03_ayd_manifiesto_digital_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Actinver y tapi llevan el pago al SAT a billeteras y apps",
+   "fuente": "fintechexpert.mx",
+   "enlace": "https://www.fintechexpert.mx/p/actinver-tapi-pago-sat-apps",
+   "fecha": "2026-12-15T16:00+00:00",
+   "imagen": "https://substackcdn.com/image/fetch/$s_!tooa!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F30a7e52c-4e7a-4704-b73b-91a41a080cf4_1920x1080.png",
    "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "UPC, de Grupo ARHE, capacita a colaboradores sobre la Reforma Fiscal 2027",
+   "fuente": "Punto MX",
+   "enlace": "https://punto.mx/2026/12/15/upc-grupo-arhe-capacitacion-reforma-fiscal/",
+   "fecha": "2026-12-15T15:50+00:00",
+   "imagen": "https://punto.mx/wp-content/uploads/2026/12/UPC-CAPACITACION-17-1000x600.jpeg",
+   "tema": "reforma fiscal México"
+  },
+  {
+   "titulo": "Vacaciones del SAT en diciembre de 2026: qué se sabe de las fechas y qué trámites puedes hacer",
+   "fuente": "Bloomberg Línea",
+   "enlace": "https://www.bloomberglinea.com/latinoamerica/mexico/vacaciones-del-sat-en-diciembre-de-2026-que-se-sabe-de-las-fechas-y-que-tramites-puedes-hacer/",
+   "fecha": "2026-12-15T15:14+00:00",
+   "imagen": "https://www.bloomberglinea.com/resizer/v2/6QYXF45RLBBKNMQ7QSWG5FCP7Y.jpg?auth=a00aaaae602f7d50724ad55caaadc530d58fe95147e8a5bf098c057f9b3cf5b0&width=1200&height=630&quality=80&smart=true",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "SAT abre 10 módulos en ocho estados",
+   "fuente": "La Verdad del Sureste",
+   "enlace": "https://la-verdad.com.mx/sat-nuevos-modulos-atencion-2026-157838.html",
+   "fecha": "2026-12-15T14:00+00:00",
+   "imagen": "https://la-verdad.com.mx/media/img_notas/e8cb69275322adb10c0b.webp",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Reforma a la Ley de Monumentos amplía protección, pero genera dudas sobre su aplicación",
+   "fuente": "La Razón de México",
+   "enlace": "https://www.razon.com.mx/cultura/2026/12/15/reforma-a-la-ley-de-monumentos-amplia-proteccion-pero-genera-dudas-sobre-su-aplicacion/",
+   "fecha": "2026-12-14T17:45+00:00",
+   "imagen": "https://www.razon.com.mx/resizer/v2/ILMOSTO5ABB4HC3MDFHZSE5U4I.jpg?auth=701d12edb6fd657d817ed68fee045db547289ad91c9266b465c1360c752d38fb&smart=true&width=1200&height=630&quality=85",
+   "tema": "reforma ley DOF publica"
   },
   {
    "titulo": "Costará 35.6 mdp impartir justicia administrativa federal",
@@ -50,50 +90,10 @@
    "tema": "Tribunal Federal de Justicia Administrativa"
   },
   {
-   "titulo": "En 2030, ¿cómo será la jornada laboral con la reforma de las 40 horas en México?",
-   "fuente": "Debate on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/en-2030-c%C3%B3mo-ser%C3%A1-la-jornada-laboral-con-la-reforma-de-las-40-horas-en-m%C3%A9xico/ar-AA2jxxq7",
-   "fecha": "2026-12-14T13:16+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxpp6.img",
-   "tema": "reforma ley DOF publica"
-  },
-  {
-   "titulo": "El SAT proyecta más de 5 mil trámites gratuitos mediante su programa Oficina Móvil en 14 estados",
-   "fuente": "Mi Bolsillo on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/el-sat-proyecta-m%C3%A1s-de-5-mil-tr%C3%A1mites-gratuitos-mediante-su-programa-oficina-m%C3%B3vil-en-14-estados/ar-AA2jxEzL",
-   "fecha": "2026-12-14T12:01+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jxmYk.img",
-   "tema": "SAT contribuyentes México"
-  },
-  {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
    "fecha": "2026-12-14T03:48+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "Atiende AyD más de 19 mil reportes de agua potable y drenaje sanitario en noviembre",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/atiende-ayd-mas-de-19-mil-reportes-de-agua-potable-y-drenaje-sanitario-en-noviembre",
-   "fecha": "2026-12-13T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Servicios%20de%20Agua%20y%20Drenaje%20de%20Monterrey/Noticias/20261213_03_reportes_agua_drenaje_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Interviene Nueva División Ambiental retira 4 toneladas de residuos en Monterrey",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/interviene-nueva-division-ambiental-retira-4-toneladas-de-residuos-en-monterrey",
-   "fecha": "2026-12-13T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20de%20Medio%20Ambiente/Noticias/20261213_02_retira_ndambiental_residuos_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
-   "fecha": "2026-12-13T04:32+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
   }

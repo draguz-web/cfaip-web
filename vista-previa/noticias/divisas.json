@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "fuente": "Diario Oficial de la Federación (dólar) y Banco Central Europeo (demás monedas)",
  "monedas": [
   {
@@ -11,20 +11,20 @@
   {
    "clave": "EUR",
    "nombre": "Euro",
-   "valor": 21.434849,
-   "cambio": -0.5
+   "valor": 21.231873,
+   "cambio": -0.95
   },
   {
    "clave": "CAD",
    "nombre": "Dólar canadiense",
-   "valor": 13.822846,
-   "cambio": -0.39
+   "valor": 13.706892,
+   "cambio": -0.84
   },
   {
    "clave": "CNY",
    "nombre": "Yuan chino",
-   "valor": 2.978495,
-   "cambio": -0.06
+   "valor": 2.953163,
+   "cambio": -0.85
   }
  ],
  "indicadores": [
@@ -45,29 +45,29 @@
   {
    "clave": "ORO",
    "nombre": "Oro (onza)",
-   "valor": 72985,
-   "cambio": -0.22,
+   "valor": 72963,
+   "cambio": 0.25,
    "formato": "pesos0"
   },
   {
    "clave": "BTC",
    "nombre": "Bitcoin",
-   "valor": 890304,
-   "cambio": -4.69,
+   "valor": 891239,
+   "cambio": 1.41,
    "formato": "pesos0"
   },
   {
    "clave": "ETH",
    "nombre": "Ethereum",
-   "valor": 27227,
-   "cambio": -6.48,
+   "valor": 27978,
+   "cambio": 2.89,
    "formato": "pesos0"
   },
   {
    "clave": "SOL",
    "nombre": "Solana",
-   "valor": 1097.86,
-   "cambio": -4.06,
+   "valor": 1109.85,
+   "cambio": 1.87,
    "formato": "pesos0"
   }
  ],
