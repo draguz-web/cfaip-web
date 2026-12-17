@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-16T21:09+00:00",
+ "actualizado": "2026-12-17T03:18+00:00",
  "notas": [
+  {
+   "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
+   "fecha": "2026-12-17T03:17+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
+  },
   {
    "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
    "fuente": "SCJN",
@@ -26,60 +34,52 @@
    "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Por orden del SAT, podrán bloquear las cuentas bancarias y dejarán sin acceso al dinero a los contribuyentes con deudas fiscales firmes",
-   "fuente": "El Cronista",
-   "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcGRyVUlyVS1nVlMzc05DaGgtbVZOZ21kNWRMS1h6OHF1ZmRVM3V5MWxTeHNCNEdxVVVISld2ZGRJbXc2YktjVnhWOHVEVko5X3pQLWtwc0N5YlBGZHNKd3dqczF1THBySXpGWjJneVRjR1VCVE15V003RFJVbUNReFBkRndLNUcydjJOWk1TM2Vzems3d1Y2ZGloblUzQWtnRFZBQWg0NVB2dWZKYjlFdHJvbjE4bk55aEgzRlRFODZNV3M1dUc3b1BmN24zNU1KMVZBYjl5eEx5UXNfUS1xdXF3RzMwaGR2NndwcExQTkZKbldFYXUyRUF3SmJkNlFsSkZpUUk2ZE83bnFyb2fSAagCQVVfeXFMUHhlRU8tbV85b1dqMXgxTDBXRGxBd2pVOVFZMUZLc2xieVRXWXdjSDU5WDBpQkUtWTZfcW8tbGhkdE9FTl9UVmZVTEU4dTVjSTZWVkFvbmo0cGM5a2c1WXZYUU9QX2Y4dURyVVZ3R3FRTUNfV0RzMEhhQndreWdJNDhEb3NpNHU5eFZUY0RhcmI3dWV3QXRSTDZodlVZMUozTklKVlF2M3BSTTZ5aUpMNjA5SVNJQ0pqUmhfb1lKejlvWjVVMVRodlBROUFrS05aQzQ1dk9wR2R5eS1WV2hsRkxXemdkLUY3Wk83QUJvR1U1M3NteWI5NzByTFp4bndHNTFhU0FEcGdVMDRidTJjdDFKRXZsQjR2TjdFZFU2OVNHVVBOX0VCRXk?oc=5",
-   "fecha": "2026-12-16T17:39+00:00",
-   "imagen": "",
+   "titulo": "Tribunal de Justicia Administrativa de la Ciudad de México crea portal para juicio en línea",
+   "fuente": "El Heraldo de México",
+   "enlace": "https://heraldodemexico.com.mx/nacional/2026/12/16/tjacdmx-crea-portal-para-juicio-en-linea-2933485.html",
+   "fecha": "2026-12-16T16:26+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.8L6JmECsfhyWP1FYHxwGaA&pid=News&w=640&h=360&c=7",
+   "tema": "Tribunal Federal de Justicia Administrativa"
+  },
+  {
+   "titulo": "SAT abre 10 nuevos módulos para e.firma y RFC en 2026: LISTA completa de ubicaciones",
+   "fuente": "El Informador",
+   "enlace": "https://www.informador.mx/economia/sat-abre-10-nuevos-modulos-para-e.firma-rfc-y-constancia-de-situacion-fiscal-en-2026-lista-completa-de-ubicaciones-20261216-0166.html",
+   "fecha": "2026-12-16T15:29+00:00",
+   "imagen": "https://www.informador.mx/__export/1797463793031/sites/elinformador/img/2026/12/16/sat_abre_10_nuevos_mxdulos.jpg_261533010.jpg",
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "Alerta en el SAT: el error de cinco dígitos que puede impedirte emitir facturas electrónicas en enero 2027",
-   "fuente": "Ambito",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYV9YbV9jcmxrY3F4d2x6OUtuS0RaaUdlVzl5VTJqb09DNlFNZF9IUWVRY25tb3VWOVA5cUpsZ0pNV2xEeU4tdjN5WGhzRlpMWTNWS1FxNUdET1MtU0RUb1BFUEE4UUdMUkpDZzlReU5kOUhobWNLUnoyOGJzMzVoUkRoS0xwRDN2aEJHWEt5X3laTkthdkx0R0toaHBKWjhuUWM2Sl9pS1hfekpPWnRBTTM4V0h4bWs2R2lGQUwycWV4YWsxTG8tUFFleEdnWDlVc1RfMks1bmZfMlluU0VjelFiZ3FrdmFZSVZr0gHwAUFVX3lxTE5zTDBaVDNyZlp4c0NSTnVuZWR3Xy01YXhBdlZBaWZJLXlqdEx4Q3o1YVpXQXRzcWNyZlM3b0kxNFFwQ01zNVVLZXUtdUlMd0VTRTZ1Zm1yWUgwc0U4M0xvaXlUSUlSYUZFYzQweU9RUy02MDdrbkFseDN4bERjZElId2VobkRtWmdXb1BXNGN0VjRJeXBvSXZRVmlUeGVURk5wQ1VNRkdNYkpOU3VuRVlNaU5oTGJCbUI4aG4wY2E3NFhnNk5aY0ZJY21nVEM5MFNwVHdYTURLZkdVTXkxd2xDRUE5a1Qwek5rejRUSXBaSg?oc=5",
-   "fecha": "2026-12-16T17:10+00:00",
-   "imagen": "",
+   "titulo": "Un error en un solo dígito puede hacer que el SAT rechace tu factura electrónica: cuál es y cómo corregirlo",
+   "fuente": "Xataka MX on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/tecnologia/un-error-en-un-solo-d%C3%ADgito-puede-hacer-que-el-sat-rechace-tu-factura-electr%C3%B3nica-cu%C3%A1l-es-y-c%C3%B3mo-corregirlo/ar-AA2jIPXD",
+   "fecha": "2026-12-16T14:37+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIBel.img",
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "E.firma por primera vez: Requisitos, citas en el SAT y recomendaciones de seguridad para contribuyentes",
-   "fuente": "Alternativo.MX",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEx3SXJxM04wOG9LbFEyUDVjSWJFekpyaUMxZWliekNJVlpzcXpTcWVQSmhPMEVTQWFod3VtemUzQnNycTY0RTdSUEM3bndiYlFCbkp4b0pyZW9jR2ZXd09kNzNlNHhac0JEcmtvQTU5WGNCTzR2UjJQaHlJV0JBQmgwZXVmYWNmeHRGMWhpZ2k1cWVrcDVxVDhoMnE3WXJ1blRzVEplRW11bXpHYjE2TF9kaTcxcnotRmlPUnJDUWo3QU0?oc=5",
-   "fecha": "2026-12-16T16:50+00:00",
-   "imagen": "",
+   "titulo": "SAT abre 10 nuevos módulos de atención. Conoce dónde están y los tramites que puedes realizar",
+   "fuente": "Mediotiempo on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/sat-abre-10-nuevos-m%C3%B3dulos-de-atenci%C3%B3n-conoce-d%C3%B3nde-est%C3%A1n-y-los-tramites-que-puedes-realizar/ar-AA2jHJwN",
+   "fecha": "2026-12-16T14:17+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIAXL.img",
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "SAT abre 10 nuevos módulos de atención: ubicaciones para tramitar tu RFC, e.firma y más",
-   "fuente": "Radio Fórmula",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbTByTnFUME94ZXJoTzBQejlNWl9xcGtGZE9QZHdrZnF2ZzVEX1F2eW9ESzBEXzlFUVZBcnpQcDgxcVNhbDFRTS15UUxNY240OEVBVDVqVWVPSFBiUERheHRpSzhOdVdRb2JXWW5TTG1zUzFOTTlpVG9MUEhtRWVGdDF6UlJlRkF1dkZJY1BRNG04Tmx6dC1heThHNXpkSWNlbXdaeWhINTNpUXEtZnpVdXV3NDFpOHhhNENha1MxNkZia2VmUHNpSWN0RGtZdjhrWmg0Z2xkdzMwRjIxUVE?oc=5",
-   "fecha": "2026-12-16T15:58+00:00",
-   "imagen": "",
-   "tema": "SAT contribuyentes México"
+   "titulo": "TJA Guanajuato fortalece la justicia administrativa mediante la innovación y resultados institucionales",
+   "fuente": "Periódico Correo",
+   "enlace": "https://periodicocorreo.com.mx/vida-publica/2026/dec/16/tja-guanajuato-fortalece-la-justicia-administrativa-mediante-la-innovacion-y-resultados-institucionales-174138.html",
+   "fecha": "2026-12-16T12:16+00:00",
+   "imagen": "https://periodicocorreo.com.mx/core/correo/assets/images/2026/12/16/middle-photo-2026-12-16-19-08-51-3-5o11eGqdN.jpg",
+   "tema": "Tribunal Federal de Justicia Administrativa"
   },
   {
-   "titulo": "Reforma de 40 horas: aerolíneas, autotransporte y otros sectores exentos del registro de jornada laboral",
-   "fuente": "EL CEO",
-   "enlace": "https://elceo.com/negocios/reforma-40-horas-sectores-que-quedan-exentos-del-reloj-checador/",
-   "fecha": "2026-12-16T10:20+00:00",
-   "imagen": "https://elceo.com/wp-content/uploads/2026/12/Reforma_40horas_sectores_que_queddan_exentos_reloj_checador.jpg",
-   "tema": "reforma ley DOF publica"
-  },
-  {
-   "titulo": "La Corte Suprema revisará la apelación de Trump contra el veredicto de US$ 83 millones a favor de E Jean Carroll",
-   "fuente": "CNN en Español on MSN",
-   "enlace": "https://www.msn.com/es-us/noticias/otras/la-corte-suprema-revisar%C3%A1-la-apelaci%C3%B3n-de-trump-contra-el-veredicto-de-us-83-millones-a-favor-de-e-jean-carroll/ar-AA2jHuC3",
-   "fecha": "2026-12-16T10:10+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.ijE1_YRW2CtbdjZUS7qb_w&pid=News&w=640&h=360&c=7",
-   "tema": "Suprema Corte contribuyentes"
-  },
-  {
-   "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8598",
-   "fecha": "2026-12-16T05:59+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
+   "titulo": "Predial, herencias y agua: los beneficios fiscales que tendrá la CDMX en 2027",
+   "fuente": "Alto Nivel",
+   "enlace": "https://www.altonivel.com.mx/beneficios-fiscales-cdmx-2027/",
+   "fecha": "2026-12-16T11:00+00:00",
+   "imagen": "https://www.altonivel.com.mx/wp-content/uploads/2025/12/ciudad-de-mexico-perdona-predial-agua.webp",
+   "tema": "reforma fiscal México"
   },
   {
    "titulo": "Establece Tesorería lineamientos para garantizar la continuidad y el ejercicio responsable del Presupuesto",
