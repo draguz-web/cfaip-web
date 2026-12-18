@@ -1,52 +1,68 @@
 {
- "actualizado": "2026-12-18T17:44+00:00",
+ "actualizado": "2026-12-18T22:04+00:00",
  "notas": [
   {
-   "titulo": "¡Que no te tome por sorpresa! SAT mantendrá abiertas sus oficinas durante las vacaciones, excepto estos dos días",
-   "fuente": "enblancoynegro",
-   "enlace": "https://enblancoynegro.com.mx/2026/12/18/que-no-te-tome-por-sorpresa-sat-mantendra-abiertas-sus-oficinas-durante-las-vacaciones-excepto-estos-dos-dias/",
-   "fecha": "2026-12-18T09:21+00:00",
-   "imagen": "https://enblancoynegro.com.mx/wp-content/uploads/2026/12/Screenshot_20261218-111419_ChatGPT.jpg",
+   "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
+   "fecha": "2026-12-18T22:02+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
+  },
+  {
+   "titulo": "Lleva Samuel García alegría a niñas y niños del Hospital Materno Infantil con Navidad en las alturas",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/lleva-samuel-garcia-alegria-ninas-y-ninos-del-hospital-materno-infantil-con-navidad-en",
+   "fecha": "2026-12-18T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261218_03_lleva_samuel_alegr%C3%ADa_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Resultados, coordinación y mejor percepción en Seguridad en NL al cierre de año destaca Samuel García",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/resultados-coordinacion-y-mejor-percepcion-en-seguridad-en-nl-al-cierre-de-ano-destaca",
+   "fecha": "2026-12-18T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261218_01_resultados_coordinacion_seguridad_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Entrega Samuel García equipamiento de la Estación Paseo La Fe de la Línea 6 del Metro",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/entrega-samuel-garcia-equipamiento-de-la-estacion-paseo-la-fe-de-la-linea-6-del-metro",
+   "fecha": "2026-12-18T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261218_02_estacion_paseo_lafe_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Lo vigila la autoridad fiscal en cuentas bancarias: los depósitos en efectivo mayores a 15,000 pesos mensuales se reportan al SAT para cruce contable",
+   "fuente": "El Cronista on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/lo-vigila-la-autoridad-fiscal-en-cuentas-bancarias-los-dep%C3%B3sitos-en-efectivo-mayores-a-15000-pesos-mensuales-se-reportan-al-sat-para-cruce-contable/ar-AA2jTnLJ",
+   "fecha": "2026-12-18T13:47+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTsEq.img",
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "Hacienda bloquea cuentas en Nuevo León por irregularidades en el manejo de recursos públicos",
-   "fuente": "Publimetro on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/hacienda-bloquea-cuentas-en-nuevo-le%C3%B3n-por-irregularidades-en-el-manejo-de-recursos-p%C3%BAblicos/ar-AA2jSiLi",
-   "fecha": "2026-12-18T09:08+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSlHE.img",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "UIF congela más de mil 800 millones de pesos por presuntas irregularidades en Nuevo León",
-   "fuente": "Diario de Yucatán",
-   "enlace": "https://www.yucatan.com.mx/mexico/2026/12/18/uif-congela-mas-de-mil-800-millones-de-pesos-por-presuntas-irregularidades-en-nuevo-leon.html",
-   "fecha": "2026-12-18T08:52+00:00",
-   "imagen": "https://i0.wp.com/newspack-yucatan.s3.amazonaws.com/uploads/2026/12/UIF-congela-mas-de-mil-800-millones-de-pesos-por-presuntas-irregularidades-en-Nuevo-Leon.png",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "SAT: Este trámite es OBLIGATORIO y tienes hasta el 31 de diciembre del 2026 para hacerlo y evitar sanciones",
-   "fuente": "Milenio on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/sat-este-tr%C3%A1mite-es-obligatorio-y-tienes-hasta-el-31-de-diciembre-del-2026-para-hacerlo-y-evitar-sanciones/ar-AA2jSkYG",
-   "fecha": "2026-12-18T08:00+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jRQC5.img",
+   "titulo": "SAT suspenderá atención presencial el 25 de diciembre y el 1 de enero por Navidad y Año Nuevo",
+   "fuente": "Debate",
+   "enlace": "https://www.debate.com.mx/sinaloa/losmochis/sat-suspendera-atencion-presencial-el-25-de-diciembre-y-el-1-de-enero-por-navidad-y-ano-nuevo-20261218-0076.html",
+   "fecha": "2026-12-18T13:30+00:00",
+   "imagen": "",
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "Incertidumbre fiscal en México amenaza inversiones y empleo de empresas estadounidenses hacia 2027",
-   "fuente": "Diario de México",
-   "enlace": "https://www.diariodemexico.com/mi-nacion/incertidumbre-fiscal-en-mexico-amenaza-inversiones-empleo-empresas-estadounidenses-hacia-2027",
-   "fecha": "2026-12-18T07:07+00:00",
-   "imagen": "https://www.diariodemexico.com/uploads/s1/47/41/23/2/1107707-conferencia-larry-rubin-impreso_23_1200x630.jpeg?t=1797606364",
+   "titulo": "Reformas fiscales elevarían hasta 160% los pagos provisionales de ISR para algunas empresas",
+   "fuente": "Debate",
+   "enlace": "https://www.debate.com.mx/sinaloa/losmochis/reformas-fiscales-elevarian-hasta-160-los-pagos-provisionales-de-isr-para-algunas-empresas-20261218-0072.html",
+   "fecha": "2026-12-18T13:27+00:00",
+   "imagen": "",
    "tema": "reforma fiscal México"
   },
   {
-   "titulo": "Lo establecen el Código Fiscal de la Federación y el SAT: no habilitar el Buzón Tributario hasta el 31 de diciembre de 2026 expone a multas",
-   "fuente": "El Cronista on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/lo-establecen-el-c%C3%B3digo-fiscal-de-la-federaci%C3%B3n-y-el-sat-no-habilitar-el-buz%C3%B3n-tributario-hasta-el-31-de-diciembre-de-2026-expone-a-multas/ar-AA2jSoDD",
-   "fecha": "2026-12-18T06:03+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jmpEy.img",
+   "titulo": "SAT registra a migrantes y refugiados para entrar al empleo formal",
+   "fuente": "Fortuna y Poder",
+   "enlace": "https://fortunaypoder.com/yo-contribuyente/sat-registra-a-migrantes-y-refugiados-para-entrar-al-empleo-formal",
+   "fecha": "2026-12-18T13:21+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.vlGDledHc4BtgRPqRfUyDg&pid=News&w=640&h=360&c=7",
    "tema": "SAT contribuyentes México"
   },
   {
@@ -55,14 +71,6 @@
    "enlace": "https://www.nl.gob.mx/es/boletines/finalizan-trabajos-de-conservacion-de-teorema-lunar-de-manuel-felguerez",
    "fecha": "2026-12-17T12:00-06:00",
    "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Consejo%20para%20la%20Cultura%20y%20las%20Artes%20de%20Nuevo%20Le%C3%B3n%20%28CONARTE%29/Noticias/20261217_07_conservacion_teorema_lunar_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "“Este puente refleja lo moderno y lo nuevo”; inaugura Samuel García el Puente Nuevo",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/este-puente-refleja-lo-moderno-y-lo-nuevo-inaugura-samuel-garcia-el-puente-nuevo",
-   "fecha": "2026-12-17T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261217_06_puente_moderno_lonuevo_01.png",
    "tema": "Gobierno de Nuevo León"
   },
   {
@@ -88,14 +96,6 @@
    "fecha": "2026-12-17T14:24+00:00",
    "imagen": "https://www.bing.com/th?id=ONUT.9_DOqn0JkORMqMNjEvkOwA&pid=News&w=640&h=360&c=7",
    "tema": "Tribunal Federal de Justicia Administrativa"
-  },
-  {
-   "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
-   "fecha": "2026-12-17T03:17+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
   }
  ]
 }
