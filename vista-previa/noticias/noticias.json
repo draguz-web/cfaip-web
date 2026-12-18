@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-17T22:10+00:00",
+ "actualizado": "2026-12-18T02:25+00:00",
  "notas": [
+  {
+   "titulo": "Es Rosa Montero la ganadora del Séptimo Premio Nuevo León Alfonso Reyes",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/es-rosa-montero-la-ganadora-del-septimo-premio-nuevo-leon-alfonso-reyes",
+   "fecha": "2026-12-17T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20de%20Cultura/Noticias/20261217_05_premio_alfonso_reyes_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
   {
    "titulo": "Iniciarán vacaciones decembrinas más de un millón de estudiantes de Educación Básica",
    "fuente": "Gobierno de Nuevo León",
    "enlace": "https://www.nl.gob.mx/es/boletines/iniciaran-vacaciones-decembrinas-mas-de-un-millon-de-estudiantes-de-educacion-basica",
    "fecha": "2026-12-17T12:00-06:00",
    "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20de%20Educaci%C3%B3n/Noticias/20261217_04_inician_vacaciones_decembrinas_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Luce “China Poblana” el Museo de Historia Mexicana",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/luce-china-poblana-el-museo-de-historia-mexicana",
-   "fecha": "2026-12-17T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/3%20Museos/Noticias/20261217_03_luce_china_poblana_01.png",
    "tema": "Gobierno de Nuevo León"
   },
   {
@@ -26,35 +26,43 @@
    "tema": "SCJN comunicados"
   },
   {
-   "titulo": "Aprueba Congreso de Chihuahua reforma fiscal con nuevos cobros y buzón obligatorio",
-   "fuente": "Netnoticias",
-   "enlace": "https://netnoticias.mx/estatal/aprueba-congreso-de-chihuahua-reforma-fiscal-con-nuevos-cobros-y-buzon-obligatorio",
-   "fecha": "2026-12-17T12:14+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.qpxoC9wt8mAR5VNUpkwRrw&pid=News&w=640&h=360&c=7",
-   "tema": "reforma fiscal México"
+   "titulo": "Sin filas ni traslados al SAT: Así puedes tramitar tu RFC y Constancia desde cualquier parte",
+   "fuente": "Radio Fórmula",
+   "enlace": "https://www.radioformula.com.mx/nacional/sin-filas-ni-traslados-al-sat-asi-puedes-tramitar-tu-rfc-y-constancia-desde-cualquier-parte-20261217-0110.html",
+   "fecha": "2026-12-17T17:32+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.h5TRhhQWC_7TyvGfPmj9hA&pid=News&w=640&h=360&c=7",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Oficial | El SAT multará con hasta 11,540 pesos a los contribuyentes que no tengan actualizados estos dos datos desde el 1 de enero",
+   "fuente": "El Cronista",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZDBfY0szYWRfU0JTSlhvd3E3MXNKVDExQ05JQ2hZeVZMVlZpSUhqY2pRWmthcEJ5MDBTbF9LWHE3QVdGdTJ0VWVuZ3N3RlBMOHp0clNpT1EzM2U5WW9VTWZwMENUUFlvZUtwQmhHRXlUNTQ5QVQwLWxLbGxrN3BuTVdTWDRPaUpXcFFDQVdUU18yamFYbEZ3S1F3ak15Y1lMZEh2NkYyVEhyWXhrMWhnWTIxZHlpWWpLbUdSTlp1VXNjeFhWd1RTNVFoWjlELXo2eHc0bXB1OGxSZC01eHotei03UHNRcm1ZR3NoWjVpYkxmaGRwOHhOaURPNEZjZFZqZGVzSjRR0gGgAkFVX3lxTE5BaWpJR18zRkxxM016Zzh5eldsVXZGVE80MmVaY0kybnIyNFA3VzNWQlZQQ1BtaThBeGZfNFZ5NVl1cGE1ZGVOdzRnempnMFVTaGhHY1otU3pkdVUtdmg1LWM0dzlFSGs4TVVHakkxTjd4Z2NuLV9Uc0JPWFVjWXlzWTFTWWFnamNsQzdHaWhSYzhVdGZQRzd6SzVWbHY1Um03MmltT2pBMnpueldqdmFxd1dDa1ViY0ozR3Z1VkdhelBMYkZZQUF2YXR4OWVlYW9rbFA3dFN0NnpiOUdoRXgtRHA1WlFLUGNMQXF5TzRZS3dKLVloelBFRWdOUGpPcW52YVdCc256QTl5SmZYNHotUHZGcmk5THZIZ05fZDRRWA?oc=5",
+   "fecha": "2026-12-17T17:22+00:00",
+   "imagen": "",
+   "tema": "Resolución Miscelánea Fiscal"
+  },
+  {
+   "titulo": "¿Un pendiente fiscal en Navidad? Calendario SAT para el cierre del año",
+   "fuente": "El Heraldo de México",
+   "enlace": "https://heraldodemexico.com.mx/economia/2026/12/17/un-pendiente-fiscal-en-navidad-calendario-sat-para-el-cierre-del-ano-2933923.html",
+   "fecha": "2026-12-17T14:59+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.fKBnzqscmG4Z-XgIRdqjQg&pid=News&w=640&h=360&c=7",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Más del 60% de las nuevas magistraturas del TFJA son mujeres: así operará el Tribunal en 2027",
+   "fuente": "El Heraldo de México",
+   "enlace": "https://heraldodemexico.com.mx/nacional/2026/12/17/mas-del-60-de-las-nuevas-magistraturas-del-tfja-son-mujeres-asi-operara-el-tribunal-en-2027-2933920.html",
+   "fecha": "2026-12-17T14:24+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.9_DOqn0JkORMqMNjEvkOwA&pid=News&w=640&h=360&c=7",
+   "tema": "Tribunal Federal de Justicia Administrativa"
   },
   {
    "titulo": "SAT aplicará multas por Buzón Tributario desde 2027 y esto debes saber",
-   "fuente": "Debate on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/sat-aplicar%C3%A1-multas-por-buz%C3%B3n-tributario-desde-2027-y-esto-debes-saber/ar-AA2jNQBg",
+   "fuente": "Debate",
+   "enlace": "https://www.debate.com.mx/economia/sat-aplicara-multas-por-buzon-tributario-desde-2027-y-esto-debes-saber-20261217-0126.html",
    "fecha": "2026-12-17T11:44+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jOcHp.img",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "SAT multará con hasta 11 mil 540 pesos a quien no active su Buzón Tributario antes de fin de año",
-   "fuente": "Periódico Zócalo",
-   "enlace": "https://www.zocalo.com.mx/sat-multara-con-hasta-11-mil-540-pesos-a-quien-no-active-su-buzon-tributario-antes-de-fin-de-ano/",
-   "fecha": "2026-12-17T11:12+00:00",
-   "imagen": "https://www.zocalo.com.mx/wp-content/uploads/2026/12/buzon-tributario.jpg",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "SAT mantendrá abiertas sus oficinas durante vacaciones; estos días suspenderá atención",
-   "fuente": "UnoTV on MSN",
-   "enlace": "https://www.msn.com/es-mx/dinero/noticias/sat-mantendr%C3%A1-abiertas-sus-oficinas-durante-vacaciones-estos-d%C3%ADas-suspender%C3%A1-atenci%C3%B3n/ar-AA2jNgK2",
-   "fecha": "2026-12-17T10:17+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jNbwe.img",
+   "imagen": "https://www.bing.com/th?id=ONUT.iEWl0_yZsn8pE0cVeOFPvw&pid=News&w=640&h=360&c=7",
    "tema": "SAT contribuyentes México"
   },
   {
@@ -72,14 +80,6 @@
    "fecha": "2026-12-16T21:06+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "Registro electrónico de jornada: STPS publica reglas y calendario",
-   "fuente": "El Contribuyente",
-   "enlace": "https://www.elcontribuyente.mx/2026/12/registro-electronico-de-jornada-stps-publica-reglas-y-calendario/",
-   "fecha": "2026-12-16T05:59+00:00",
-   "imagen": "https://img.elcontribuyente.mx/articulos/varias/reloj-checador-lineamientos.webp",
-   "tema": "reforma ley DOF publica"
   },
   {
    "titulo": "Fiscalización de Nuevo León habilita días hábiles del 16 al 18 y del 21 Al 23 de Diciembre",
