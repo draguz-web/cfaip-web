@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-18T22:04+00:00",
+ "actualizado": "2026-12-19T02:16+00:00",
  "notas": [
+  {
+   "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
+   "fecha": "2026-12-19T02:15+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
+  },
   {
    "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
    "fuente": "SCJN",
@@ -8,6 +16,22 @@
    "fecha": "2026-12-18T22:02+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
+  },
+  {
+   "titulo": "Repunta economía mexicana 0.7% en octubre; anticipa Inegi caída de 0.1% en noviembre",
+   "fuente": "La Jornada",
+   "enlace": "https://www.jornada.com.mx/noticia/2026/12/18/economia/repunta-economia-mexicana-07-en-octubre-anticipa-inegi-caida-de-01-en-noviembre",
+   "fecha": "2026-12-18T18:07+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.5ufyj0z8GP5r5XD1l0Sghw&pid=News&w=640&h=360&c=7",
+   "tema": "Secretaría de Economía México"
+  },
+  {
+   "titulo": "Ven a disfrutar de la Macronavidad este fin de semana",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/ven-disfrutar-de-la-macronavidad-este-fin-de-semana",
+   "fecha": "2026-12-18T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20de%20Cultura/Noticias/20261218_04_ven_disfruta_macronavidad_01.png",
+   "tema": "Gobierno de Nuevo León"
   },
   {
    "titulo": "Lleva Samuel García alegría a niñas y niños del Hospital Materno Infantil con Navidad en las alturas",
@@ -18,35 +42,19 @@
    "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Resultados, coordinación y mejor percepción en Seguridad en NL al cierre de año destaca Samuel García",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/resultados-coordinacion-y-mejor-percepcion-en-seguridad-en-nl-al-cierre-de-ano-destaca",
-   "fecha": "2026-12-18T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261218_01_resultados_coordinacion_seguridad_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Entrega Samuel García equipamiento de la Estación Paseo La Fe de la Línea 6 del Metro",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/entrega-samuel-garcia-equipamiento-de-la-estacion-paseo-la-fe-de-la-linea-6-del-metro",
-   "fecha": "2026-12-18T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261218_02_estacion_paseo_lafe_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Lo vigila la autoridad fiscal en cuentas bancarias: los depósitos en efectivo mayores a 15,000 pesos mensuales se reportan al SAT para cruce contable",
-   "fuente": "El Cronista on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/lo-vigila-la-autoridad-fiscal-en-cuentas-bancarias-los-dep%C3%B3sitos-en-efectivo-mayores-a-15000-pesos-mensuales-se-reportan-al-sat-para-cruce-contable/ar-AA2jTnLJ",
-   "fecha": "2026-12-18T13:47+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTsEq.img",
+   "titulo": "SAT mantiene atención presencial en vacaciones decembrinas",
+   "fuente": "El Porvenir",
+   "enlace": "https://elporvenir.mx/economico/sat-mantiene-atencion-presencial-en-vacaciones-decembrinas/1054935",
+   "fecha": "2026-12-18T16:59+00:00",
+   "imagen": "https://blob.elporvenir.mx/images/2026/12/18/sat_1-focus-0.03-0.3-1200-675.jpg",
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "SAT suspenderá atención presencial el 25 de diciembre y el 1 de enero por Navidad y Año Nuevo",
-   "fuente": "Debate",
-   "enlace": "https://www.debate.com.mx/sinaloa/losmochis/sat-suspendera-atencion-presencial-el-25-de-diciembre-y-el-1-de-enero-por-navidad-y-ano-nuevo-20261218-0076.html",
-   "fecha": "2026-12-18T13:30+00:00",
-   "imagen": "",
+   "titulo": "SAT atendió a más de 4,300 migrantes y refugiados en 2026 para incorporarlos al RFC",
+   "fuente": "La Verdad del Sureste",
+   "enlace": "https://la-verdad.com.mx/sat-registro-fiscal-migrantes-refugiados-mexico-157898.html",
+   "fecha": "2026-12-18T15:30+00:00",
+   "imagen": "https://la-verdad.com.mx/media/img_notas/af9af541ebea4f2f58d5.webp",
    "tema": "SAT contribuyentes México"
   },
   {
@@ -66,36 +74,28 @@
    "tema": "SAT contribuyentes México"
   },
   {
+   "titulo": "Publican en el DOF las reformas a la Ley Federal del Derecho de Autor",
+   "fuente": "El Economista",
+   "enlace": "https://www.eleconomista.com.mx/politica/publican-dof-reformas-ley-federal-derecho-autor-20261218-849829.html",
+   "fecha": "2026-12-18T12:00+00:00",
+   "imagen": "https://imagenes.eleconomista.com.mx/files/image_1200_600/uploads/2024/09/30/66fad7f98cf5b.jpeg",
+   "tema": "reforma ley DOF publica"
+  },
+  {
+   "titulo": "Operación cicatriz: tras polémica de Samsung... SAT y Hacienda refrendan certeza jurídica y fiscal para inversionistas",
+   "fuente": "Crónica",
+   "enlace": "https://www.cronica.com.mx/negocios/2026/12/18/operacion-cicatriz-tras-polemica-de-samsung-sat-y-hacienda-refrendan-certeza-juridica-y-fiscal-para-inversionistas/",
+   "fecha": "2026-12-18T07:02+00:00",
+   "imagen": "https://lacronicadehoy-lacronicadehoy-prod.web.arc-cdn.net/resizer/v2/YPXIFDAS6BFMRDCE3NYLOO2BHQ.png?auth=c673e643b2f33dc29571e0e1f12e98c87adef89375d101c409418660dd1156b1&width=1200",
+   "tema": "Suprema Corte contribuyentes"
+  },
+  {
    "titulo": "Finalizan trabajos de conservación de “Teorema Lunar” de Manuel Felguérez",
    "fuente": "Gobierno de Nuevo León",
    "enlace": "https://www.nl.gob.mx/es/boletines/finalizan-trabajos-de-conservacion-de-teorema-lunar-de-manuel-felguerez",
    "fecha": "2026-12-17T12:00-06:00",
    "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Consejo%20para%20la%20Cultura%20y%20las%20Artes%20de%20Nuevo%20Le%C3%B3n%20%28CONARTE%29/Noticias/20261217_07_conservacion_teorema_lunar_01.png",
    "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8598",
-   "fecha": "2026-12-17T17:56+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "Alcances y dilemas de la reforma a la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos. Una opinión sesgada.",
-   "fuente": "La Jornada Morelos",
-   "enlace": "https://www.lajornadamorelos.mx/opinion/alcances-y-dilemas-de-la-reforma-a-la-ley-federal-sobre-monumentos-y-zonas-arqueologicos-artisticos-e-historicos-una-opinion-sesgada/",
-   "fecha": "2026-12-17T16:00+00:00",
-   "imagen": "https://www.lajornadamorelos.mx/wp-content/uploads/2026/12/jpm-working-Alcances-y-dilemas-de-la-reforma-a-la-Ley-Federal-sobre-Monumentos-y-Zonas-Arqueologicos.webp",
-   "tema": "reforma ley DOF publica"
-  },
-  {
-   "titulo": "Más del 60% de las nuevas magistraturas del TFJA son mujeres: así operará el Tribunal en 2027",
-   "fuente": "El Heraldo de México",
-   "enlace": "https://heraldodemexico.com.mx/nacional/2026/12/17/mas-del-60-de-las-nuevas-magistraturas-del-tfja-son-mujeres-asi-operara-el-tribunal-en-2027-2933920.html",
-   "fecha": "2026-12-17T14:24+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.9_DOqn0JkORMqMNjEvkOwA&pid=News&w=640&h=360&c=7",
-   "tema": "Tribunal Federal de Justicia Administrativa"
   }
  ]
 }
