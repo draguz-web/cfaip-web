@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-19T17:09+00:00",
+ "actualizado": "2026-12-19T21:25+00:00",
  "notas": [
+  {
+   "titulo": "Fortalece Samuel García servicios de salud; inaugura área de tomografía en hospital de Linares",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/fortalece-samuel-garcia-servicios-de-salud-inaugura-area-de-tomografia-en-hospital-de",
+   "fecha": "2026-12-19T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Gobernador/Noticias/20261219_01_hospital_tac_linares_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
   {
    "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
    "fuente": "SCJN",
@@ -10,19 +18,43 @@
    "tema": "SCJN comunicados"
   },
   {
-   "titulo": "Hacienda retira el estímulo fiscal del IEPS a la gasolina Magna en México para la semana del 19 al 25 de diciembre, mientras Premium suma seis semanas sin apoyo y se recorta ...",
-   "fuente": "EL IMPARCIAL",
-   "enlace": "https://www.elimparcial.com/dinero/2026/12/19/hacienda-retira-el-estimulo-fiscal-del-ieps-a-la-gasolina-magna-en-mexico-para-la-semana-del-19-al-25-de-diciembre-mientras-premium-suma-seis-semanas-sin-apoyo-y-se-recorta-el-subsidio-al-diesel/",
-   "fecha": "2026-12-19T09:02+00:00",
-   "imagen": "https://www.elimparcial.com/resizer/v2/T7NZ6IUQ65AQTJC72P6A4IWZZA.jpg?auth=d2db36566fec737ea4b5e06db2e1c8bdb36dda3bd96690d8240105908ac3c76b&smart=true&width=1200&height=630&quality=70",
-   "tema": "Secretaría de Hacienda"
+   "titulo": "SAT: ¿De cuánto es la multa por no activar el Buzón Tributario antes de 2027?",
+   "fuente": "El Informador",
+   "enlace": "https://www.informador.mx/economia/sat-de-cuanto-es-la-multa-por-no-activar-el-buzon-tributario-antes-de-2027-20261215-0150.html",
+   "fecha": "2026-12-19T12:05+00:00",
+   "imagen": "https://www.informador.mx/__export/1766768982216/sites/elinformador/img/2025/12/26/gemini_generated_image_q7mxp6q7mxp6q7mx_version1766768981555.png_1926195171.png",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "SAT advierte que prestar la tarjeta de crédito a familiares o amigos puede generar multas, auditorías y sancionesde hasta 70% por discrepancia fiscal",
+   "fuente": "EL IMPARCIAL on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/sat-advierte-que-prestar-la-tarjeta-de-cr%C3%A9dito-a-familiares-o-amigos-puede-generar-multas-auditor%C3%ADas-y-sancionesde-hasta-70-por-discrepancia-fiscal/ar-AA2jWi0X",
+   "fecha": "2026-12-19T11:14+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWi0U.img",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "SAT revisará tus transferencias bancarias en 2027 si usas estas palabras; evita que eso pase",
+   "fuente": "Debate on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/sat-revisar%C3%A1-tus-transferencias-bancarias-en-2027-si-usas-estas-palabras-evita-que-eso-pase/ar-AA2jWwuW",
+   "fecha": "2026-12-19T10:35+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWVWG.img",
+   "tema": "SAT contribuyentes México"
   },
   {
    "titulo": "Subirá deuda pública a 55% de PIB en 2027",
    "fuente": "El Heraldo de Aguascalientes",
    "enlace": "https://www.heraldo.mx/subira-deuda-publica-a-55-de-pib-en-2027/",
    "fecha": "2026-12-19T08:40+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.sO4SSiuwUJW4uH-mNnzraA&pid=News&w=640&h=360&c=7",
+   "imagen": "https://www.bing.com/th?id=ONUT.sCgAeUFWkvqbf6jsnbnUbQ&pid=News&w=640&h=360&c=7",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "Proyecta Hacienda 75 mil 804 mdp para Tamaulipas en 2027",
+   "fuente": "Hoy Tamaulipas",
+   "enlace": "https://www.hoytamaulipas.net/notas/636645/Proyecta-Hacienda-75-mil-804-mdp-para-Tamaulipas-en-2027.html",
+   "fecha": "2026-12-19T08:26+00:00",
+   "imagen": "https://www.hoytamaulipas.net/fbfoto/344601/Proyecta-Hacienda-75-mil-804-mdp-para-Tamaulipas-en-2027.jpg",
    "tema": "Secretaría de Hacienda"
   },
   {
@@ -34,12 +66,12 @@
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "RFC: cómo tramitarlo ante el SAT, para qué sirve y qué multas puedes recibir por no tenerlo",
-   "fuente": "EL CEO",
-   "enlace": "https://elceo.com/tu-cartera/rfc-clave-fiscal-trabajar-facturar-evitar-multas-sat/",
-   "fecha": "2026-12-19T06:00+00:00",
-   "imagen": "https://elceo.com/wp-content/uploads/2026/12/RFC_que_es_y_para_que_sirve-.jpg",
-   "tema": "SAT contribuyentes México"
+   "titulo": "Publican DOF Ley Antimemes; proveedores de internet enfrentarán nuevas responsabilidades",
+   "fuente": "xpectrofm",
+   "enlace": "https://xpectrofm.com/publican-dof-ley-antimemes-proveedores-de-internet-enfrentaran-nuevas-responsabilidades/",
+   "fecha": "2026-12-19T06:04+00:00",
+   "imagen": "https://xpectrofm.com/wp-content/uploads/2026/12/image-214.png",
+   "tema": "reforma ley DOF publica"
   },
   {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
@@ -50,44 +82,12 @@
    "tema": "SCJN comunicados"
   },
   {
-   "titulo": "¿Vives en Coahuila y no has activado tu Buzón Tributario del SAT? Podrías recibir una multa de más de 11 mil pesos",
-   "fuente": "POSTA México",
-   "enlace": "https://www.posta.com.mx/coahuila/vives-en-coahuila-y-no-has-activado-tu-buzon-tributario-del-sat-podrias-recibir-una-multa-de-mas-de-11-mil-pesos/vl2292498",
-   "fecha": "2026-12-19T02:08+00:00",
-   "imagen": "https://blob.posta.com.mx/images/2026/12/18/vives-en-coahuila-y-no-has-activado-tu-buzon-tributario-del-sat-podrias-recibir-una-multa-de-mas-de-11-mil-pesos-d60b56cc-focus-0-0-1200-675.webp",
-   "tema": "SAT contribuyentes México"
-  },
-  {
    "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
    "fecha": "2026-12-18T22:02+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "Un regalo de Navidad que puede convertirse en una devolución del SAT",
-   "fuente": "Expansión",
-   "enlace": "https://expansion.mx/finanzas-personales/2026/12/19/aguinaldo-ppr-deducir-isr-2026-devolucion-sat-2027",
-   "fecha": "2026-12-18T21:50+00:00",
-   "imagen": "https://cdn-3.expansion.mx/dims4/default/fa5818c/2147483647/strip/true/crop/1254x658+0+89/resize/1200x630!/format/jpg/quality/80/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0a%2Fb2%2Fbbb6cad34cd9a8e709f68f2251e1%2Faguinaldo-ppr-ahorro-fiscal-isr-2026.jpg",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "Destinará Nuevo León más de 5 mil mdp al pago de nómina y prestaciones del magisterio",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/destinara-nuevo-leon-mas-de-5-mil-mdp-al-pago-de-nomina-y-prestaciones-del-magisterio",
-   "fecha": "2026-12-18T12:00-06:00",
-   "imagen": "",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Publican en el DOF reforma a la Ley de Derechos de Autor que establece nuevas reglas para plataformas digitales",
-   "fuente": "El Tiempo - Coahuila México",
-   "enlace": "https://eltiempomx.com/noticia/2026/publican-en-el-dof-reforma-a-la-ley-de-derechos-de-autor-que-establece-nuevas-reglas-para-plataformas-digitales.html",
-   "fecha": "2026-12-18T12:39+00:00",
-   "imagen": "https://eltiempomx.com/monclova/2026/12/6b25ef32415d8.jpg",
-   "tema": "reforma ley DOF publica"
   },
   {
    "titulo": "Finalizan trabajos de conservación de “Teorema Lunar” de Manuel Felguérez",
