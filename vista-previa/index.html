@@ -203,6 +203,10 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
 .ficha-cerrar{position:absolute;top:-6px;right:-8px;background:none;border:0;color:var(--tinta);padding:8px;border-radius:8px;cursor:pointer}
 .ficha-cerrar:hover{background:#ECEDEF}
 .ficha-cerrar svg{width:22px;height:22px;display:block}
+.ficha-desc p{white-space:pre-line}
+.ficha-desc ul{padding-left:1.2em}
+.ficha-desc li{margin-bottom:6px}
+.ficha-desc li::marker{color:var(--acero)}
 .ficha-docs{margin:0;padding-left:1.2em}
 .ficha-docs li{margin-bottom:6px}
 .ficha-docs li::marker{color:var(--acero)}
@@ -555,7 +559,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         <button class="ficha-cerrar" type="button" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg></button>
       </header>
       <ul class="ficha-casillas" id="ficha-casillas" hidden></ul>
-      <p id="ficha-desc" style="white-space:pre-line"></p>
+      <div id="ficha-desc" class="ficha-desc"></div>
       <fieldset class="ficha-eleccion" id="ficha-eleccion" hidden><legend>¿Qué te interesa?</legend></fieldset>
       <div class="ficha-temas" id="ficha-temas" hidden></div>
       <h4 id="ficha-docs-titulo">Documentos a solicitar (si el trámite lo requiere)</h4>
@@ -785,7 +789,7 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
         [], [{ items: [['Cuentas Bloqueadas (Especificar motivo y por qué autoridad tiene el bloqueo)', '']] }]],
       ['Nómina e IMSS', 'Especificar qué servicio o asunto necesita atender para darle la atención pertinente.',
         []],
-      ['Desarrollo Urbano, Catastro, Registro Público y Notarías', 'Nuestros servicios incluyen regularización de propiedades, gestión de permisos y licencias, actualización de información catastral, inscripciones registrales, certificados, escrituras, trámites notariales y seguimiento de procesos administrativos y legales, facilitando la gestión y agilización de cada procedimiento.',
+      ['Desarrollo Urbano, Catastro, Registro Público y Notarías', 'Nuestros servicios incluyen:\n\n• Regularización de propiedades\n• Permisos y licencias\n• Actualización catastral\n• Inscripciones y certificados\n• Escrituras y trámites notariales\n• Seguimiento de procesos administrativos y legales',
         ['Escritura de la propiedad', 'Expediente catastral o recibo de predial', 'Identificación del propietario', 'Planos (si el trámite lo requiere)']],
       ['Registro de Obras', 'Ofrecemos asesoría y gestión de trámites para el registro y regularización de obras ante las dependencias correspondientes, incluyendo licencias de construcción, permisos, manifestaciones de obra, registros, actualizaciones y seguimiento administrativo, facilitando el cumplimiento de los requisitos legales y normativos aplicables.',
         ['Licencia de construcción', 'Planos autorizados', 'Datos del perito responsable', 'Identificación del propietario']],
@@ -830,7 +834,8 @@ fieldset.campo{border:0;padding:0;margin:0 0 16px}
     casillas.forEach(([c, msg])=>{ const li = document.createElement('li'), a = document.createElement('a'); a.textContent = c; a.href = 'https://wa.me/528140297419?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener'; li.append(a); cas.append(li); });
     document.getElementById('ficha-area').textContent = SERVICIOS[cat].nombre;
     document.getElementById('ficha-titulo').textContent = titulo;
-    document.getElementById('ficha-desc').textContent = desc; document.getElementById('ficha-desc').hidden = !desc;
+    const fd = document.getElementById('ficha-desc'); fd.replaceChildren(); fd.hidden = !desc;
+    desc.split('\n\n').forEach(b=>{ const ls = b.split('\n'); if (ls.every(x=>x.startsWith('• '))) { const u = document.createElement('ul'); ls.forEach(x=>{ const li = document.createElement('li'); li.textContent = x.slice(2); u.append(li); }); fd.append(u); } else { const q = document.createElement('p'); q.textContent = b; fd.append(q); } });
     const ul = document.getElementById('ficha-docs'); ul.replaceChildren();
     ['ficha-docs-titulo','ficha-docs','ficha-aviso'].forEach(id=>document.getElementById(id).hidden = !docs.length);
     const caja = document.getElementById('ficha-temas'); caja.replaceChildren();
