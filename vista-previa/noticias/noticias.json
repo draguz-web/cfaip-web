@@ -1,6 +1,62 @@
 {
- "actualizado": "2026-12-25T00:19+00:00",
+ "actualizado": "2026-12-25T18:45+00:00",
  "notas": [
+  {
+   "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
+   "fecha": "2026-12-25T18:43+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
+  },
+  {
+   "titulo": "SAT promete multas de hasta 25 mil pesos para quienes no cumplan estas obligaciones",
+   "fuente": "El Informador",
+   "enlace": "https://www.informador.mx/economia/sat-promete-multas-de-hasta-25-mil-pesos-para-quienes-no-cumplan-estas-obligaciones-20261225-0036.html",
+   "fecha": "2026-12-25T09:26+00:00",
+   "imagen": "https://www.informador.mx/__export/1798219580955/sites/elinformador/img/2026/12/25/sat.png_1646699449.png",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "¿Por qué subió el jitomate? Hacienda explica la causa y anuncia plan para bajar precio",
+   "fuente": "Imagen Radio",
+   "enlace": "https://www.imagenradio.com.mx/finanzas/por-que-subio-jitomate-hacienda-explica-causa-anuncia-plan-para-bajar-precio",
+   "fecha": "2026-12-25T07:34+00:00",
+   "imagen": "https://imagenes.imagenradio.com.mx/files/og_thumbnail/uploads/2026/12/25/6b2e8bd3e7892.jpeg",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "Banamex, BBVA México, Banco Azteca, Santander y más bancos advierten que el SAT auditará a todos los clientes que realicen este movimiento en 2027",
+   "fuente": "Ámbito Financiero",
+   "enlace": "https://www.ambito.com/mexico/economia/banamex-bbva-mexico-banco-azteca-santander-y-mas-bancos-advierten-que-el-sat-auditara-todos-los-clientes-que-realicen-este-movimiento-2027-n6359655",
+   "fecha": "2026-12-25T06:22+00:00",
+   "imagen": "https://media.ambito.com/p/a690bb8f3809966d3b0f59c9da718fd4/adjuntos/360/imagenes/043/764/0043764539/1200x675/smart/bancos.jpg",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Reforma fiscal 2027: plantean cambios a deducciones y límites del Resico",
+   "fuente": "ANTENA SAN LUIS",
+   "enlace": "https://antenasanluis.mx/reforma-fiscal-2027-deducciones-resico/",
+   "fecha": "2026-12-25T05:00+00:00",
+   "imagen": "https://antenasanluis.mx/wp-content/uploads/2026/12/reforma-fiscal-2027-deducciones-resico-2923.jpg",
+   "tema": "reforma fiscal México"
+  },
+  {
+   "titulo": "Hacienda reveló que el tomate ha subido de precio debido a cambios comerciales con los Estados Unidos",
+   "fuente": "EL IMPARCIAL on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/hacienda-revel%C3%B3-que-el-tomate-ha-subido-de-precio-debido-a-cambios-comerciales-con-los-estados-unidos/ar-AA2kiAfN",
+   "fecha": "2026-12-25T04:55+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA21acyd.img",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "Reforma fiscal 2027 en México: qué cambia en RESICO para personas y empresas",
+   "fuente": "Bloomberg Línea",
+   "enlace": "https://www.bloomberglinea.com/latinoamerica/mexico/reforma-fiscal-2027-en-mexico-que-cambia-en-resico-para-personas-y-empresas/",
+   "fecha": "2026-12-25T04:00+00:00",
+   "imagen": "https://www.bloomberglinea.com/resizer/v2/5KZBJK7MFBAGFPA6KIIU3MW5IM.jpg?auth=41f402e535b64e035da359f95bf5a42582a41fda2d73b2252c9b4c0934449d4a&width=1200&height=630&quality=80&smart=true",
+   "tema": "reforma fiscal México"
+  },
   {
    "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
    "fuente": "SCJN",
@@ -18,76 +74,20 @@
    "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Walmart, Chedraui, La Comer y más tiendas no tendrán ganancias por vender jitomate en las próximas 3 semanas tras acuerdo con Hacienda",
-   "fuente": "EL CEO",
-   "enlace": "https://elceo.com/economia/walmart-chedraui-la-comer-y-mas-tiendas-no-tendran-ganancias-por-vender-jitomate-en-las-proximas-3-semanas-tras-acuerdo-con-hacienda/",
-   "fecha": "2026-12-24T14:38+00:00",
-   "imagen": "https://elceo.com/wp-content/uploads/2026/12/jitomate_estabilizar_precio_supermercados.jpg",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
-   "fuente": "Expansión on MSN",
-   "enlace": "https://www.msn.com/es-mx/dinero/econom%C3%ADa/inflaci%C3%B3n-en-m%C3%A9xico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor/ar-AA2khQBP",
-   "fecha": "2026-12-24T14:23+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kidgR.img",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "Magistrado denuncia al TFJA por represalias; solicita restitución de protección federal",
-   "fuente": "surestesur.com",
-   "enlace": "https://surestesur.com/magistrado-denuncia-al-tfja-por-represalias-solicita-restitucion-de-proteccion-federal",
-   "fecha": "2026-12-24T13:53+00:00",
-   "imagen": "https://bunny-wp-pullzone-jhep17cupm.b-cdn.net/wp-content/uploads/2026/12/IMG_7569.webp",
-   "tema": "Tribunal Federal de Justicia Administrativa"
-  },
-  {
-   "titulo": "Publica DOF decreto sobre seguros de gastos médicos",
-   "fuente": "News Hidalgo",
-   "enlace": "https://www.newshidalgo.com.mx/publica-dof-decreto-sobre-seguros-de-gastos-medicos/",
-   "fecha": "2026-12-24T12:00+00:00",
-   "imagen": "https://www.newshidalgo.com.mx/wp-content/uploads/2026/12/CONGRESO-9.jpg",
-   "tema": "reforma ley DOF publica"
-  },
-  {
-   "titulo": "SAT condonará hasta 100% de multas y recargos en 2027 a contribuyentes que paguen sus adeudos, según la Ley de Ingresos de la Federación",
-   "fuente": "El Heraldo de México",
-   "enlace": "https://heraldodemexico.com.mx/economia/2026/12/24/sat-condonara-hasta-100-de-multas-y-recargos-en-2027-a-contribuyentes-que-paguen-sus-adeudos-segun-la-ley-de-ingresos-de-la-federa-2937946.html",
-   "fecha": "2026-12-24T10:26+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.yyvZb5cUZR7LhYOMPhUmJQ&pid=News&w=640&h=360&c=7",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "SAT promete multas para quien rente un inmueble y no cumpla estas condiciones",
-   "fuente": "El Informador",
-   "enlace": "https://www.informador.mx/economia/sat-promete-multas-para-quien-rente-un-inmueble-y-no-cumpla-estas-condiciones-20261224-0053.html",
-   "fecha": "2026-12-24T09:41+00:00",
-   "imagen": "https://www.informador.mx/__export/1798134806335/sites/elinformador/img/2026/12/24/renta_version1798134798461.png_1510368650.png",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "SAT confirma cómo eliminar tus multas y deudas de un tirón en 2027",
-   "fuente": "El Informador",
-   "enlace": "https://www.informador.mx/economia/sat-confirma-como-eliminar-tus-multas-y-deudas-de-un-tiron-en-2027-20261224-0052.html",
-   "fecha": "2026-12-24T09:30+00:00",
-   "imagen": "https://www.informador.mx/__export/1795462615263/sites/elinformador/img/2026/11/23/foto-13-04-26-4-18-34-pm-2-20260413-art_version1795462613160.jpg_2109819911.jpg",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "Declaraciones atrasadas aumentan 54% en México; SAT prepara multas por incumplir con el Buzón Tributario en 2027",
-   "fuente": "Sociedad Noticias",
-   "enlace": "https://sociedad-noticias.com/2026/12/24/declaraciones-atrasadas-aumentan-54-en-mexico-sat-prepara-multas-por-incumplir-con-el-buzon-tributario-en-2027/",
-   "fecha": "2026-12-24T07:25+00:00",
-   "imagen": "https://sociedad-noticias.com/wp-content/uploads/2026/07/1-292.jpeg",
-   "tema": "SAT contribuyentes México"
-  },
-  {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
    "fecha": "2026-12-24T00:25+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
+  },
+  {
+   "titulo": "El DOF publica la reforma de seguros de gastos médicos",
+   "fuente": "fintechexpert.mx",
+   "enlace": "https://www.fintechexpert.mx/p/dof-publica-reforma-seguros-gastos-medicos",
+   "fecha": "2026-12-23T13:16+00:00",
+   "imagen": "https://substackcdn.com/image/fetch/$s_!sMZI!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d08fc3a-8aa4-4536-b9b5-09e4e11e94df_1920x1080.png",
+   "tema": "reforma ley DOF publica"
   },
   {
    "titulo": "Exhorta Secretaría del Trabajo a denunciar el incumplimiento del pago de aguinaldo 2026 a los trabajadores",
