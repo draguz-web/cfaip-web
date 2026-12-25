@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T18:50+00:00",
+ "actualizado": "2026-12-25T00:19+00:00",
  "notas": [
   {
    "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
@@ -10,6 +10,46 @@
    "tema": "SCJN comunicados"
   },
   {
+   "titulo": "Mantiene Nuevo León Operativo Carrusel ante bajas temperaturas",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/mantiene-nuevo-leon-operativo-carrusel-ante-bajas-temperaturas",
+   "fecha": "2026-12-24T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Direcci%C3%B3n%20de%20Protecci%C3%B3n%20Civil/Noticias/20261224_01_mantienenl_operativocarrusel_bajastemperaturas_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Walmart, Chedraui, La Comer y más tiendas no tendrán ganancias por vender jitomate en las próximas 3 semanas tras acuerdo con Hacienda",
+   "fuente": "EL CEO",
+   "enlace": "https://elceo.com/economia/walmart-chedraui-la-comer-y-mas-tiendas-no-tendran-ganancias-por-vender-jitomate-en-las-proximas-3-semanas-tras-acuerdo-con-hacienda/",
+   "fecha": "2026-12-24T14:38+00:00",
+   "imagen": "https://elceo.com/wp-content/uploads/2026/12/jitomate_estabilizar_precio_supermercados.jpg",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
+   "fuente": "Expansión on MSN",
+   "enlace": "https://www.msn.com/es-mx/dinero/econom%C3%ADa/inflaci%C3%B3n-en-m%C3%A9xico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor/ar-AA2khQBP",
+   "fecha": "2026-12-24T14:23+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kidgR.img",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "Magistrado denuncia al TFJA por represalias; solicita restitución de protección federal",
+   "fuente": "surestesur.com",
+   "enlace": "https://surestesur.com/magistrado-denuncia-al-tfja-por-represalias-solicita-restitucion-de-proteccion-federal",
+   "fecha": "2026-12-24T13:53+00:00",
+   "imagen": "https://bunny-wp-pullzone-jhep17cupm.b-cdn.net/wp-content/uploads/2026/12/IMG_7569.webp",
+   "tema": "Tribunal Federal de Justicia Administrativa"
+  },
+  {
+   "titulo": "Publica DOF decreto sobre seguros de gastos médicos",
+   "fuente": "News Hidalgo",
+   "enlace": "https://www.newshidalgo.com.mx/publica-dof-decreto-sobre-seguros-de-gastos-medicos/",
+   "fecha": "2026-12-24T12:00+00:00",
+   "imagen": "https://www.newshidalgo.com.mx/wp-content/uploads/2026/12/CONGRESO-9.jpg",
+   "tema": "reforma ley DOF publica"
+  },
+  {
    "titulo": "SAT condonará hasta 100% de multas y recargos en 2027 a contribuyentes que paguen sus adeudos, según la Ley de Ingresos de la Federación",
    "fuente": "El Heraldo de México",
    "enlace": "https://heraldodemexico.com.mx/economia/2026/12/24/sat-condonara-hasta-100-de-multas-y-recargos-en-2027-a-contribuyentes-que-paguen-sus-adeudos-segun-la-ley-de-ingresos-de-la-federa-2937946.html",
@@ -18,20 +58,12 @@
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "Hacienda en modo Santa: revive descuento a gasolina y diésel y esto te ahorrarás del 26 al 31 de diciembre",
-   "fuente": "Radio Fórmula",
-   "enlace": "https://www.radioformula.com.mx/economia/hacienda-en-modo-santa-revive-descuento-a-gasolina-y-diesel-y-esto-te-ahorraras-del-26-al-31-de-diciembre-20261224-0016.html",
-   "fecha": "2026-12-24T09:56+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.x7GLKbawprsYyUkmmW1WkQ&pid=News&w=640&h=360&c=7",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "Hacienda reactiva estímulo fiscal a la gasolina Magna para cerrar 2026",
-   "fuente": "AMEXI",
-   "enlace": "https://amexi.com.mx/economia-y-negocios/hacienda-estimulos-fiscales-gasolina-diesel-diciembre-2026/",
-   "fecha": "2026-12-24T09:34+00:00",
-   "imagen": "https://amexi.com.mx/wp-content/uploads/2026/12/Pemex-gasolinas.jpg",
-   "tema": "Secretaría de Hacienda"
+   "titulo": "SAT promete multas para quien rente un inmueble y no cumpla estas condiciones",
+   "fuente": "El Informador",
+   "enlace": "https://www.informador.mx/economia/sat-promete-multas-para-quien-rente-un-inmueble-y-no-cumpla-estas-condiciones-20261224-0053.html",
+   "fecha": "2026-12-24T09:41+00:00",
+   "imagen": "https://www.informador.mx/__export/1798134806335/sites/elinformador/img/2026/12/24/renta_version1798134798461.png_1510368650.png",
+   "tema": "SAT contribuyentes México"
   },
   {
    "titulo": "SAT confirma cómo eliminar tus multas y deudas de un tirón en 2027",
@@ -56,38 +88,6 @@
    "fecha": "2026-12-24T00:25+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
-   "fecha": "2026-12-23T19:01+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "¿Le debes al SAT? En 2027 podrás borrar hasta el 100% de multas y recargos",
-   "fuente": "Publimetro on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/le-debes-al-sat-en-2027-podr%C3%A1s-borrar-hasta-el-100-de-multas-y-recargos/ar-AA2kf8CO",
-   "fecha": "2026-12-23T18:51+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kei2B.img",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "Ofrece Nuevo León servicios digitales del Registro Civil las 24 horas",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/ofrece-nuevo-leon-servicios-digitales-del-registro-civil-las-24-horas",
-   "fecha": "2026-12-23T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20General%20de%20Gobierno/Noticias/20261223_01_nlserviciosdigitales_registrocivil_24horas_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "El DOF publica la reforma de seguros de gastos médicos",
-   "fuente": "fintechexpert.mx",
-   "enlace": "https://www.fintechexpert.mx/p/dof-publica-reforma-seguros-gastos-medicos",
-   "fecha": "2026-12-23T13:16+00:00",
-   "imagen": "https://substackcdn.com/image/fetch/$s_!sMZI!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d08fc3a-8aa4-4536-b9b5-09e4e11e94df_1920x1080.png",
-   "tema": "reforma ley DOF publica"
   },
   {
    "titulo": "Exhorta Secretaría del Trabajo a denunciar el incumplimiento del pago de aguinaldo 2026 a los trabajadores",
