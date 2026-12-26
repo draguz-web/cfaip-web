@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-26T17:42+00:00",
+ "actualizado": "2026-12-26T21:56+00:00",
  "notas": [
+  {
+   "titulo": "Hacienda destinará 560 mil mdp a infraestructura en 2027",
+   "fuente": "Enfoque Noticias",
+   "enlace": "https://enfoquenoticias.com.mx/noticias/hacienda-destinara-560-mil-mdp-a-infraestructura-en-2027",
+   "fecha": "2026-12-26T13:35+00:00",
+   "imagen": "https://media.enfoquenoticias.com.mx/api/media/file/hacienda-destinara-560-mil-mdp-a-infraestructura-en-2027-1280x960.webp?prefix=media",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "PAN exige a Hacienda recursos para conectar a la educación básica en 2027; advierte que 57.3% de las escuelas públicas de México no tiene internet y 56.1% enfrenta ...",
+   "fuente": "EL IMPARCIAL",
+   "enlace": "https://www.elimparcial.com/mexico/2026/12/26/pan-exige-a-hacienda-recursos-para-conectar-a-la-educacion-basica-en-2027-advierte-que-573-de-las-escuelas-publicas-de-mexico-no-tiene-internet-y-561-enfrenta-carencias-tecnologicas/",
+   "fecha": "2026-12-26T11:37+00:00",
+   "imagen": "https://www.elimparcial.com/resizer/v2/YY7GD2XUJBHRNIGI4I25WKEFHE.jpg?auth=f6e584042877471b06093dd8df9072d55e0ce911c7402a03bd400aabaf2bb500&smart=true&width=1200&height=630&quality=70",
+   "tema": "Secretaría de Hacienda"
+  },
+  {
+   "titulo": "El sitio del SAT para consultar todos tus datos en un solo lugar",
+   "fuente": "El Informador",
+   "enlace": "https://www.informador.mx/economia/el-sitio-del-sat-para-consultar-todos-tus-datos-en-un-solo-lugar-20261224-0074.html",
+   "fecha": "2026-12-26T10:41+00:00",
+   "imagen": "https://www.informador.mx/__export/1798143038252/sites/elinformador/img/2026/12/24/SAT_version1798143015401.png_150251886.png",
+   "tema": "SAT contribuyentes México"
+  },
   {
    "titulo": "SAT promete multas de más de 100 mil pesos a los contribuyentes que NO respeten esto",
    "fuente": "El Informador",
@@ -16,30 +40,6 @@
    "fecha": "2026-12-26T09:00+00:00",
    "imagen": "https://media.ambito.com/p/bace7449a5865426302cc121dade88ad/adjuntos/360/imagenes/043/000/0043000397/1200x675/smart/scjn.webp",
    "tema": "Suprema Corte contribuyentes"
-  },
-  {
-   "titulo": "Hacienda reactiva estímulo fiscal a la gasolina Magna y aumenta apoyo al diésel para cerrar 2026",
-   "fuente": "Potosí Noticias",
-   "enlace": "https://potosinoticias.com/2026/12/26/hacienda-reactiva-estimulo-fiscal-a-la-gasolina-magna-y-aumenta-apoyo-al-diesel-para-cerrar-2026/",
-   "fecha": "2026-12-26T08:48+00:00",
-   "imagen": "",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "Cómo descargar la constancia fiscal desde el panel personal del SAT",
-   "fuente": "ENTER.CO",
-   "enlace": "https://www.enter.co/fintech/mi-espacio-sat-documentos-constancia-fiscal/",
-   "fecha": "2026-12-26T08:35+00:00",
-   "imagen": "https://www.enter.co/wp-content/uploads/2026/12/enter-25dic-st26.jpg",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "IEPS 2027: el diésel pasa a $7.65 por litro de cuota legal, pero hoy se paga $3.89 por el estímulo",
-   "fuente": "transporte",
-   "enlace": "https://transporte.mx/ieps-2027-diesel-cuota-7-65-litro-estimulo-3-89-actualizacion-3-87-por-ciento/",
-   "fecha": "2026-12-26T06:00+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.lG368Wbn7Edf2oS6uP90-Q&pid=News&w=640&h=360&c=7",
-   "tema": "Secretaría de Hacienda"
   },
   {
    "titulo": "SAT 2027: estos cambios en RESICO, IVA y adeudos fiscales entrarán en vigor al comenzar el año",
@@ -58,11 +58,11 @@
    "tema": "SCJN comunicados"
   },
   {
-   "titulo": "SAT confirma multas al hacer transferencias en 2027: motivos y montos máximos",
-   "fuente": "El Informador",
-   "enlace": "https://www.informador.mx/economia/sat-confirma-multas-al-hacer-transferencias-en-2027-motivos-y-montos-maximos-20261225-0042.html",
-   "fecha": "2026-12-25T10:40+00:00",
-   "imagen": "https://www.informador.mx/__export/1798223462620/sites/elinformador/img/2026/12/25/sat_-1-_version1798223398561.png_1510368650.png",
+   "titulo": "SAT: así puedes consultar tus datos fiscales por internet sin acudir a una oficina",
+   "fuente": "Municipios Puebla",
+   "enlace": "https://municipiospuebla.mx/nota/nacion/sat-asi-puedes-consultar-tus-datos-fiscales-por-internet-sin-acudir-una-oficina",
+   "fecha": "2026-12-25T05:08+00:00",
+   "imagen": "https://nm25.municipiospuebla.mx/sites/default/files/2026-12/Gemini_Generated_Image_7742ff3f062a435c.jpeg",
    "tema": "SAT contribuyentes México"
   },
   {
