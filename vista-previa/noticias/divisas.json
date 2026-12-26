@@ -39,29 +39,29 @@
   {
    "clave": "ORO",
    "nombre": "Oro (onza)",
-   "valor": 71766,
-   "cambio": 0.15,
+   "valor": 71706,
+   "cambio": 0.03,
    "formato": "pesos0"
   },
   {
    "clave": "BTC",
    "nombre": "Bitcoin",
-   "valor": 981083,
-   "cambio": 1.71,
+   "valor": 988909,
+   "cambio": 1.32,
    "formato": "pesos0"
   },
   {
    "clave": "ETH",
    "nombre": "Ethereum",
-   "valor": 31277,
-   "cambio": 2.06,
+   "valor": 31491,
+   "cambio": 1.8,
    "formato": "pesos0"
   },
   {
    "clave": "SOL",
    "nombre": "Solana",
-   "valor": 1212.32,
-   "cambio": 1.48,
+   "valor": 1215.79,
+   "cambio": 0.21,
    "formato": "pesos0"
   }
  ],
