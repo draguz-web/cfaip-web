@@ -31,7 +31,7 @@
   {
    "clave": "UDI",
    "nombre": "UDI",
-   "valor": 8.99451,
+   "valor": 9.000216,
    "formato": "pesos4"
   }
  ],
@@ -39,29 +39,29 @@
   {
    "clave": "ORO",
    "nombre": "Oro (onza)",
-   "valor": 71697,
-   "cambio": -0.02,
+   "valor": 71868,
+   "cambio": 0.21,
    "formato": "pesos0"
   },
   {
    "clave": "BTC",
    "nombre": "Bitcoin",
-   "valor": 975444,
-   "cambio": -1.76,
+   "valor": 995483,
+   "cambio": 1.14,
    "formato": "pesos0"
   },
   {
    "clave": "ETH",
    "nombre": "Ethereum",
-   "valor": 31265,
-   "cambio": -0.87,
+   "valor": 31915,
+   "cambio": 1.44,
    "formato": "pesos0"
   },
   {
    "clave": "SOL",
    "nombre": "Solana",
-   "valor": 1181.78,
-   "cambio": -2.71,
+   "valor": 1210.51,
+   "cambio": 1.21,
    "formato": "pesos0"
   }
  ],
