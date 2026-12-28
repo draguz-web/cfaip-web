@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:22+00:00",
+ "actualizado": "2026-12-28T02:53+00:00",
  "notas": [
   {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
@@ -16,6 +16,14 @@
    "fecha": "2026-12-27T12:00-06:00",
    "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Servicios%20de%20Agua%20y%20Drenaje%20de%20Monterrey/Noticias/20261227_01_mantto_red_drenaje_01.png",
    "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "La Suprema Corte cambia las reglas del SAT e invalida el límite temporal para cancelar facturas electrónicas: esto debes saber",
+   "fuente": "Ámbito Financiero",
+   "enlace": "https://www.ambito.com/mexico/informacion-general/la-suprema-corte-cambia-las-reglas-del-sat-e-invalida-el-limite-temporal-cancelar-facturas-electronicas-esto-debes-saber-n6360082",
+   "fecha": "2026-12-27T17:05+00:00",
+   "imagen": "https://media.ambito.com/p/dadb57521379aaf3b399bf89d0a896fa/adjuntos/360/imagenes/043/857/0043857909/1200x675/smart/sat-logo-mx.avif",
+   "tema": "Suprema Corte contribuyentes"
   },
   {
    "titulo": "SAT promete visitas exprés para estos domicilios en enero 2027",
@@ -50,42 +58,34 @@
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "Hacienda defiende sostenibilidad de la deuda pública y ratifica grado de inversión de México",
-   "fuente": "Aristegui Noticias",
-   "enlace": "https://aristeguinoticias.com/2712/dinero-y-economia/hacienda-defiende-sostenibilidad-de-la-deuda-publica-y-ratifica-grado-de-inversion-de-mexico/",
-   "fecha": "2026-12-27T02:20+00:00",
-   "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/12/dinero-economia-mexico-generica-5-27122026.jpg",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "SAT no baja el ritmo en diciembre",
-   "fuente": "El Heraldo de Aguascalientes",
-   "enlace": "https://www.heraldo.mx/sat-no-baja-el-ritmo-en-diciembre/",
-   "fecha": "2026-12-26T22:15+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.REeL5cor50UG4kitqlPtRw&pid=News&w=640&h=360&c=7",
+   "titulo": "Cada mexicano tendría que aportar más de 47,000 pesos para cubrir la recaudación del SAT en 2027",
+   "fuente": "EL CEO",
+   "enlace": "https://elceo.com/economia/cada-mexicano-tendria-que-aportar-mas-de-47000-pesos-para-cubrir-la-recaudacion-del-sat-en-2027/",
+   "fecha": "2026-12-27T08:00+00:00",
+   "imagen": "https://elceo.com/wp-content/uploads/2026/12/sat_recaudacion_impuestos_poblacion.jpg",
    "tema": "SAT contribuyentes México"
   },
   {
-   "titulo": "Suprema Corte cambia reglas del SAT y cobrará doble IVA en ciertos casos",
-   "fuente": "El Clarinete",
-   "enlace": "https://elclarinete.com.mx/suprema-corte-cambia-reglas-del-sat-y-cobrara-doble-iva-en-ciertos-casos/",
-   "fecha": "2026-12-26T14:40+00:00",
-   "imagen": "",
+   "titulo": "La Suprema Corte falla a favor del SAT y avala que te cobre impuestos en todo depósito fuera de tus registros contables",
+   "fuente": "Ámbito Financiero",
+   "enlace": "https://www.ambito.com/mexico/economia/la-suprema-corte-falla-favor-del-sat-y-avala-que-te-cobre-impuestos-todo-deposito-fuera-tus-registros-contables-n6359982",
+   "fecha": "2026-12-27T07:03+00:00",
+   "imagen": "https://media.ambito.com/p/1b6017805c59c824806919e7bb591929/adjuntos/360/imagenes/043/216/0043216907/1200x675/smart/sat-gobierno-mexico.jpg",
    "tema": "Suprema Corte contribuyentes"
+  },
+  {
+   "titulo": "Alza del tomate, por cambios comerciales en EU: Hacienda",
+   "fuente": "El Diario",
+   "enlace": "https://diario.mx/economia/2026/dec/26/alza-del-tomate-por-cambios-comerciales-en-eu-hacienda-1154780.html",
+   "fecha": "2026-12-26T22:00+00:00",
+   "imagen": "https://diario.mx/core/dmx/assets/images/2026/12/26/middle-foto-el-diario-95-ob0cMauOG.jpg",
+   "tema": "Secretaría de Hacienda"
   },
   {
    "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
    "fecha": "2026-12-25T18:43+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8598",
-   "fecha": "2026-12-24T18:50+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
   },
