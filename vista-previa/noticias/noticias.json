@@ -1,6 +1,38 @@
 {
- "actualizado": "2026-12-29T04:40+00:00",
+ "actualizado": "2026-12-29T20:02+00:00",
  "notas": [
+  {
+   "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
+   "fecha": "2026-12-29T20:01+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
+  },
+  {
+   "titulo": "Lidera Nuevo León colocación de créditos de vivienda a nivel nacional",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/lidera-nuevo-leon-colocacion-de-creditos-de-vivienda-nivel-nacional",
+   "fecha": "2026-12-29T12:00-06:00",
+   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Instituto%20de%20la%20Vivienda%20de%20Nuevo%20Le%C3%B3n/Noticias/20261229_02_creditos_infonavit_viviendas_01.png",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Concluye María Teresa Herrera Tello su gestión al frente de la Contraloría de Nuevo León",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/concluye-maria-teresa-herrera-tello-su-gestion-al-frente-de-la-contraloria-de-nuevo-leon",
+   "fecha": "2026-12-29T12:00-06:00",
+   "imagen": "",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "EN 2027 EL SAT SABRÁ MÁS DE USTED",
+   "fuente": "petroleoenergia",
+   "enlace": "https://petroleoenergia.com/noticias/en-2027-el-sat-sabra-mas-de-usted/",
+   "fecha": "2026-12-29T11:04+00:00",
+   "imagen": "https://petroleoenergia.com/wp-content/uploads/2026/12/IMG_3070.jpeg",
+   "tema": "SAT contribuyentes México"
+  },
   {
    "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
    "fuente": "SCJN",
@@ -10,20 +42,28 @@
    "tema": "SCJN comunicados"
   },
   {
+   "titulo": "¿Vas a realizar un trámite fiscal? El SAT reporta amplia disponibilidad de citas",
+   "fuente": "El Siglo de Torreón",
+   "enlace": "https://www.elsiglodetorreon.com.mx/noticia/2026/vas-a-realizar-un-tramite-fiscal-el-sat-reporta-amplia-disponibilidad-de-citas.html",
+   "fecha": "2026-12-29T01:40+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.Pexc9i2bccptxGI6gwb0mw&pid=News&w=640&h=360&c=7",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Amplía el SAT su red de atención a contribuyentes",
+   "fuente": "La Jornada Zacatecas",
+   "enlace": "https://ljz.mx/29/12/2026/amplia-el-sat-su-red-de-atencion-a-contribuyentes/",
+   "fecha": "2026-12-28T23:57+00:00",
+   "imagen": "https://ljz.mx/wp-content/uploads/2026/12/ljz.mx-amplia-el-sat-su-red-de-atencion-a-contribuyentes-pagina-10-la-jornada-zacatecas-28122026-1-sat.jpg",
+   "tema": "SAT contribuyentes México"
+  },
+  {
    "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8598",
    "fecha": "2026-12-28T22:34+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "Hacienda reafirma estabilidad económica de México ante cuestionamientos sobre la deuda",
-   "fuente": "Canal 44",
-   "enlace": "https://canal44.com/hacienda-defiende-sostenibilidad-deuda-publica-ratifica-grado-inversion-mexico/",
-   "fecha": "2026-12-28T19:12+00:00",
-   "imagen": "https://canal44.com/wp-content/uploads/2026/12/monedas-pesos-caridad-2-696x464-1.jpg",
-   "tema": "Secretaría de Hacienda"
   },
   {
    "titulo": "Apoya Agua y Drenaje la economía familiar con tarifas preferenciales",
@@ -42,35 +82,11 @@
    "tema": "Gobierno de Nuevo León"
   },
   {
-   "titulo": "Invita Gobierno del Estado a seguir disfrutando de la Macro Navidad hasta el 20 de enero de 2027",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/invita-gobierno-del-estado-seguir-disfrutando-de-la-macro-navidad-hasta-el-20-de-enero-de",
-   "fecha": "2026-12-28T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Secretar%C3%ADa%20de%20Cultura/Noticias/20261228_04_sigue_macro_navidad_01.png",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
    "titulo": "SAT disminuye tiempos de espera para contribuyentes y amplía red de atención",
    "fuente": "Imagen del Golfo",
    "enlace": "https://imagendelgolfo.mx/economia/sat-disminuye-tiempos-de-espera-para-contribuyentes-y-amplia-red-de-atencion-20261228-0073.html",
    "fecha": "2026-12-28T15:13+00:00",
    "imagen": "https://www.bing.com/th?id=ONUT.3uZnM4hQtBb4icNXn_dWLg&pid=News&w=640&h=360&c=7",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "SAT reduce tiempos de espera y ofrece atención en un plazo de hasta 10 días",
-   "fuente": "Debate",
-   "enlace": "https://www.debate.com.mx/sinaloa/losmochis/sat-reduce-tiempos-de-espera-y-ofrece-atencion-en-un-plazo-de-hasta-10-dias-20261228-0101.html",
-   "fecha": "2026-12-28T14:43+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.BMFCeDkulby-F0KSCyJksQ&pid=News&w=640&h=360&c=7",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "SAT confirma ajustes en RESICO e IVA para 2027: ¿Cómo impactan los nuevos límites y la tasa opcional del 7%?",
-   "fuente": "El Informador",
-   "enlace": "https://www.informador.mx/economia/sat-confirma-ajustes-en-resico-e-iva-para-2027-como-impactan-los-nuevos-limites-y-la-tasa-opcional-del-7-20261228-0053.html",
-   "fecha": "2026-12-28T12:04+00:00",
-   "imagen": "https://www.informador.mx/__export/1798488119475/sites/elinformador/img/2026/12/28/SAT_confirma_ajustes_en_RESICO_e_IVA_para_2027_-C-mo_impactan_los_nuevos_l-mites_y_la_tasa_opcional_del_7-_version1798488081700.jpg_1939103081.jpg",
    "tema": "SAT contribuyentes México"
   },
   {
@@ -80,22 +96,6 @@
    "fecha": "2026-12-28T12:00+00:00",
    "imagen": "https://www.bing.com/th?id=ONUT.cYSSU_Bm_r6MShKygPTWHw&pid=News&w=640&h=360&c=7",
    "tema": "reforma ley DOF publica"
-  },
-  {
-   "titulo": "¿Cuándo toca la declaración anual 2027? Estas son las fechas del SAT",
-   "fuente": "Heraldo Binario",
-   "enlace": "https://www.heraldobinario.com.mx/tendencias/2026/12/28/cuando-toca-la-declaracion-anual-2027-estas-son-las-fechas-del-sat-44756.html",
-   "fecha": "2026-12-28T07:39+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.WEn55AEfQFtcniD_FRCNzg&pid=News&w=640&h=360&c=7",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "IMSS e ISSSTE: la Suprema Corte cambia las reglas del SAT y le prohíbe cobrar ISR a mexicanos que reciben dinero de cuenta Afore de un pariente fallecido",
-   "fuente": "Ámbito Financiero",
-   "enlace": "https://www.ambito.com/mexico/economia/imss-e-issste-la-suprema-corte-cambia-las-reglas-del-sat-y-le-prohibe-cobrar-isr-mexicanos-que-reciben-dinero-cuenta-afore-un-pariente-fallecido-n6360261",
-   "fecha": "2026-12-28T07:10+00:00",
-   "imagen": "https://media.ambito.com/p/a03cb10b0e23e3b1dc811f1a289b31c3/adjuntos/360/imagenes/042/816/0042816672/1200x675/smart/afore.webp",
-   "tema": "Suprema Corte contribuyentes"
   }
  ]
 }
