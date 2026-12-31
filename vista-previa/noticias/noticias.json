@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-30T23:35+00:00",
+ "actualizado": "2026-12-31T01:05+00:00",
  "notas": [
+  {
+   "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8598",
+   "fecha": "2026-12-31T01:05+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
+  },
   {
    "titulo": "Extiende AyD programa de descuentos “Liquida Ahorra” durante enero",
    "fuente": "Gobierno de Nuevo León",
@@ -8,6 +16,22 @@
    "fecha": "2026-12-30T12:00-06:00",
    "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Servicios%20de%20Agua%20y%20Drenaje%20de%20Monterrey/Noticias/20261230_01_liquida_ahorra_hastaenero_01.png",
    "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "¿Habrá prórroga para activar el Buzón Tributario del SAT? Se perfilan multas de hasta 13 mil pesos",
+   "fuente": "Crónica",
+   "enlace": "https://www.cronica.com.mx/nacional/2026/12/30/habra-prorroga-para-activar-el-buzon-tributario-del-sat-se-perfilan-multas-de-hasta-13-mil-pesos/",
+   "fecha": "2026-12-30T16:00+00:00",
+   "imagen": "https://lacronicadehoy-lacronicadehoy-prod.web.arc-cdn.net/resizer/v2/GNZI5R2SCVD23H6ETCZC6BZRLA.jpg?auth=550deb293c221ffbb620f1aaac62082276ebc97ff79f9f8e92e2752ee3e4fc7b&width=1200&quality=65",
+   "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "¡Hasta 13 mil pesos! SAT aumentará multas por no activar Buzón Tributario",
+   "fuente": "UnoTV on MSN",
+   "enlace": "https://www.msn.com/es-mx/dinero/noticias/hasta-13-mil-pesos-sat-aumentar%C3%A1-multas-por-no-activar-buz%C3%B3n-tributario/ar-AA2kDnzV",
+   "fecha": "2026-12-30T15:45+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kDv9A.img",
+   "tema": "Resolución Miscelánea Fiscal"
   },
   {
    "titulo": "Hacienda reporta mejores resultados en las finanzas públicas: déficit queda 282 mil mdp por debajo de lo programado",
@@ -18,36 +42,12 @@
    "tema": "Secretaría de Hacienda"
   },
   {
-   "titulo": "El SAT activó reforma al Resico para beneficiar a miles de personas y empresas a partir del 1 de enero de 2027: de qué se trata",
-   "fuente": "Ámbito Financiero",
-   "enlace": "https://www.ambito.com/mexico/economia/el-sat-activo-reforma-al-resico-beneficiar-miles-personas-y-empresas-partir-del-1-enero-2027-que-se-trata-n6361271",
-   "fecha": "2026-12-30T15:09+00:00",
-   "imagen": "https://media.ambito.com/p/75f667373e527c3b33cbebefa89502ca/adjuntos/360/imagenes/042/869/0042869125/1200x675/smart/sat-mx.jpg",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "México reforma Ley de Zonas Arqueológicas; INAH podrá ordenar demoliciones",
-   "fuente": "Quinta Fuerza",
-   "enlace": "https://quintafuerza.mx/mexico/mexico-refuerza-proteccion-zonas-arqueologicas-reforma-ley/",
-   "fecha": "2026-12-30T14:31+00:00",
-   "imagen": "https://www.bing.com/th?id=ONUT.DAf5zSZO2Npt7vnAS226Jg&pid=News&w=640&h=360&c=7",
-   "tema": "reforma ley DOF publica"
-  },
-  {
    "titulo": "Jugada del SAT con el RESICO beneficiará a más contribuyentes en 2027",
    "fuente": "Debate on MSN",
-   "enlace": "https://www.msn.com/es-mx/dinero/general/jugada-del-sat-con-el-resico-beneficiar%C3%A1-a-m%C3%A1s-contribuyentes-en-2027/ar-AA2kD2Q2",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/jugada-del-sat-con-el-resico-beneficiar%C3%A1-a-m%C3%A1s-contribuyentes-en-2027/ar-AA2kD2Q2",
    "fecha": "2026-12-30T13:22+00:00",
    "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kCXZr.img",
    "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "Resico 2027: cómo pagar tus pagos atrasados de ISR en 12 parcialidades sin perder el régimen",
-   "fuente": "Mi Bolsillo on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/otras/resico-2027-c%C3%B3mo-pagar-tus-pagos-atrasados-de-isr-en-12-parcialidades-sin-perder-el-r%C3%A9gimen/ar-AA2kDpid",
-   "fecha": "2026-12-30T12:20+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kDkdf.img",
-   "tema": "Resolución Miscelánea Fiscal"
   },
   {
    "titulo": "SAT da nueva prórroga para activar el Buzón Tributario; esta es la FECHA LÍMITE para evitar multas",
@@ -66,18 +66,18 @@
    "tema": "reforma ley DOF publica"
   },
   {
+   "titulo": "Publican reforma a la Ley sobre Monumentos y Zonas Arqueológicas, Artísticos e Históricos",
+   "fuente": "Proceso",
+   "enlace": "https://www.proceso.com.mx/cultura/2026/12/30/publican-reforma-a-la-ley-sobre-monumentos-y-zonas-arqueologicas-artisticos-e-historicos-386422.html",
+   "fecha": "2026-12-30T10:38+00:00",
+   "imagen": "https://www.bing.com/th?id=ONUT.BvU3EAfBWUDHfcJDnU7F0g&pid=News&w=640&h=360&c=7",
+   "tema": "reforma ley DOF publica"
+  },
+  {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
    "fecha": "2026-12-29T20:01+00:00",
-   "imagen": "",
-   "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
-   "fuente": "SCJN",
-   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
-   "fecha": "2026-12-29T04:38+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
   },
