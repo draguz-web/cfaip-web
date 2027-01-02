@@ -1,6 +1,46 @@
 {
- "actualizado": "2027-01-02T01:14+00:00",
+ "actualizado": "2027-01-02T18:28+00:00",
  "notas": [
+  {
+   "titulo": "La Suprema Corte protege el derecho a la salud de infancias con discapacidad y el ejercicio periodístico al limitar las obligaciones de confidencialidad a personas servidoras públicas.",
+   "fuente": "SCJN",
+   "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8596",
+   "fecha": "2027-01-02T18:26+00:00",
+   "imagen": "",
+   "tema": "SCJN comunicados"
+  },
+  {
+   "titulo": "Se suspende Fase de Advertencia, mejoran las condiciones de calidad del aire",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/se-suspende-fase-de-advertencia-mejoran-las-condiciones-de-calidad-del-aire",
+   "fecha": "2027-01-02T12:00-06:00",
+   "imagen": "",
+   "tema": "Gobierno de Nuevo León"
+  },
+  {
+   "titulo": "Más de 43 mil millones de dólares llegaron a México en 2026 por concepto de inversión extranjera directa; establece nueva cifra récord",
+   "fuente": "Reporte Índigo on MSN",
+   "enlace": "https://www.msn.com/es-mx/noticias/otras/m%C3%A1s-de-43-mil-millones-de-d%C3%B3lares-llegaron-a-m%C3%A9xico-en-2026-por-concepto-de-inversi%C3%B3n-extranjera-directa-establece-nueva-cifra-r%C3%A9cord/ar-AA2kOeO9",
+   "fecha": "2027-01-02T09:48+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jCwKS.img",
+   "tema": "Secretaría de Economía México"
+  },
+  {
+   "titulo": "¿Más subsidio? Hacienda arranca 2027 sin estímulos fiscales para gasolina Magna y Premium y recorta apoyo al diésel",
+   "fuente": "Milenio on MSN",
+   "enlace": "https://www.msn.com/es-mx/dinero/noticias/m%C3%A1s-subsidio-hacienda-arranca-2027-sin-est%C3%ADmulos-fiscales-para-gasolina-magna-y-premium-y-recorta-apoyo-al-di%C3%A9sel/ar-AA2kNsre",
+   "fecha": "2027-01-02T07:18+00:00",
+   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Z5EVX.img",
+   "tema": "reforma fiscal México"
+  },
+  {
+   "titulo": "Desaparecen costos de la Megafarmacia; mantenimiento anual se disparó",
+   "fuente": "Periódico Zócalo",
+   "enlace": "https://www.zocalo.com.mx/desaparecen-costos-de-la-megafarmacia-mantenimiento-anual-se-disparo/",
+   "fecha": "2027-01-02T02:30+00:00",
+   "imagen": "https://www.zocalo.com.mx/wp-content/uploads/2027/01/mega.jpg",
+   "tema": "Secretaría de Hacienda"
+  },
   {
    "titulo": "El Ministro Presidente Hugo Aguilar Ortiz rinde Segundo Informe de Labores y refrenda su compromiso con la construcción de un Estado de justicia.",
    "fuente": "SCJN",
@@ -10,12 +50,28 @@
    "tema": "SCJN comunicados"
   },
   {
-   "titulo": "¿Le debes al SAT? Así puedes obtener el 100% de descuento en multas y recargos",
-   "fuente": "Quinto Poder on MSN",
-   "enlace": "https://www.msn.com/es-mx/noticias/mexico/le-debes-al-sat-as%C3%AD-puedes-obtener-el-100-de-descuento-en-multas-y-recargos/ar-AA2kJOhq",
-   "fecha": "2027-01-01T17:00+00:00",
-   "imagen": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kIVev.img",
+   "titulo": "Alertan cierre de mil agencias de autos en México por nuevas reglas fiscales y aranceles",
+   "fuente": "Periódico Zócalo",
+   "enlace": "https://www.zocalo.com.mx/alertan-cierre-de-mil-agencias-de-autos-en-mexico-por-nuevas-reglas-fiscales-y-aranceles/",
+   "fecha": "2027-01-01T21:06+00:00",
+   "imagen": "https://www.zocalo.com.mx/wp-content/uploads/2027/01/agenciadeautos.jpg",
+   "tema": "reforma fiscal México"
+  },
+  {
+   "titulo": "SAT aplicará multas de hasta 13 mil 10 pesos por no habilitar el Buzón Tributario en 2027",
+   "fuente": "Diario del Yaqui",
+   "enlace": "https://diariodelyaqui.mx/nacional/sat-aplicara-multas-de-hasta-13-mil-10-pesos-por-no-habilitar-el-buzon-tributario-en-2027/151016",
+   "fecha": "2027-01-01T20:11+00:00",
+   "imagen": "https://blob.diariodelyaqui.mx/images/2027/01/02/sat-aplicara-multas-de-hasta-13-mil-10-pesos-por-no-habilitar-el-buzon-tributario-en-2027-041180f5-focus-0-0-1500-975.webp",
    "tema": "SAT contribuyentes México"
+  },
+  {
+   "titulo": "Se activa Fase de Advertencia del Programa de Respuesta a Contingencias Atmosféricas",
+   "fuente": "Gobierno de Nuevo León",
+   "enlace": "https://www.nl.gob.mx/es/boletines/se-activa-fase-de-advertencia-del-programa-de-respuesta-contingencias-atmosfericas",
+   "fecha": "2027-01-01T12:00-06:00",
+   "imagen": "",
+   "tema": "Gobierno de Nuevo León"
   },
   {
    "titulo": "¿Quiénes sí están obligados a activar el Buzón Tributario en 2027 y quiénes se salvan según las nuevas reglas del SAT?",
@@ -23,30 +79,6 @@
    "enlace": "https://www.radioformula.com.mx/economia/quienes-si-estan-obligados-a-activar-el-buzon-tributario-en-2027-y-quienes-se-salvan-segun-las-nuevas-reglas-del-sat-20270101-0041.html",
    "fecha": "2027-01-01T16:41+00:00",
    "imagen": "https://www.bing.com/th?id=ONUT.gc_YSgpuiMkKAzRPNEKoCw&pid=News&w=640&h=360&c=7",
-   "tema": "SAT contribuyentes México"
-  },
-  {
-   "titulo": "Hacienda arranca 2027 sin estímulos para las gasolinas",
-   "fuente": "Crónica",
-   "enlace": "https://www.cronica.com.mx/nacional/2027/01/01/hacienda-arranca-2027-sin-estimulos-para-las-gasolinas/",
-   "fecha": "2027-01-01T13:25+00:00",
-   "imagen": "https://lacronicadehoy-lacronicadehoy-prod.web.arc-cdn.net/resizer/v2/6C6KDWKCNFH3VNHUSRMQ5EA3UU.jpg?auth=b27cd977da475fc1c7823e3606f0b6d2a0c1d51b48313275c3e00cf94e7d702c&width=1200&quality=65",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
-   "titulo": "Ley General de Salud, Reforma Fiscal y Ley de protección a los animales: los cambios que llegan a partir de este 1 de enero de 2027",
-   "fuente": "Infobae",
-   "enlace": "https://www.infobae.com/mexico/2027/01/01/ley-general-de-salud-reforma-fiscal-y-ley-de-proteccion-a-los-animales-los-cambios-que-llegan-a-partir-de-este-1-de-enero-de-2027/",
-   "fecha": "2027-01-01T11:59+00:00",
-   "imagen": "https://www.infobae.com/resizer/v2/UCK34FA3CJGMBO65NCX3OC4FJY.png?auth=d77b784cacad7e9e450ad2be0d8d2f9dbba3c9a55f95d0547d62c3198ce11aad&smart=true&width=1200&height=630&quality=85",
-   "tema": "reforma fiscal México"
-  },
-  {
-   "titulo": "México inicia 2027 con cambios fiscales para contribuyentes",
-   "fuente": "quintanaroohoy",
-   "enlace": "https://quintanaroohoy.com/mexico/mexico-inicia-2027-con-cambios-fiscales-para-contribuyentes/",
-   "fecha": "2027-01-01T11:48+00:00",
-   "imagen": "https://quintanaroohoy.com/wp-content/uploads/2027/01/Jorge-6-900x576.jpg",
    "tema": "SAT contribuyentes México"
   },
   {
@@ -58,44 +90,12 @@
    "tema": "reforma ley DOF publica"
   },
   {
-   "titulo": "¡Golpe al bolsillo! Gasolina Magna y Premium comienzan 2027 sin subsidio de Hacienda",
-   "fuente": "ADN 40",
-   "enlace": "https://www.adn40.mx/finanzas/2027-01-01/golpe-al-bolsillo-gasolina-magna-y-premium-comienzan-2027-sin-subsidio-de-hacienda/",
-   "fecha": "2027-01-01T02:28+00:00",
-   "imagen": "https://tvazteca-adnnoticias-prod.web.arc-cdn.net/resizer/v2/JBU6I6ZTMZA2BOABEC4UC2P5YI.jpg?smart=true&auth=10599f75f471061d0076cdeaa282e8e5c4ead8a2ca2f7285fa0dd5f01791047c&width=1200&height=630",
-   "tema": "Secretaría de Hacienda"
-  },
-  {
    "titulo": "La Suprema Corte protege la participación política de las mujeres y personas con discapacidad y garantiza el acceso al empleo en condiciones de igualdad.",
    "fuente": "SCJN",
    "enlace": "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=8597",
    "fecha": "2027-01-01T01:25+00:00",
    "imagen": "",
    "tema": "SCJN comunicados"
-  },
-  {
-   "titulo": "Diario Oficial publica reforma a la Ley Federal de Monumentos",
-   "fuente": "El Porvenir",
-   "enlace": "https://elporvenir.mx/sabiasque/diario-oficial-publica-reforma-a-la-ley-federal-de-monumentos/1058382",
-   "fecha": "2027-01-01T00:00+00:00",
-   "imagen": "https://blob.elporvenir.mx/images/2026/12/31/leymonumentos-focus-0.05-0-1200-675.jpg",
-   "tema": "reforma ley DOF publica"
-  },
-  {
-   "titulo": "Disminución de participaciones federales exigen responsabilidad en la construcción del Presupuesto 2027",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/disminucion-de-participaciones-federales-exigen-responsabilidad-en-la-construccion-del",
-   "fecha": "2026-12-31T12:00-06:00",
-   "imagen": "",
-   "tema": "Gobierno de Nuevo León"
-  },
-  {
-   "titulo": "Apoya Agua y Drenaje la economía familiar con tarifas preferenciales",
-   "fuente": "Gobierno de Nuevo León",
-   "enlace": "https://www.nl.gob.mx/es/boletines/apoya-agua-y-drenaje-la-economia-familiar-con-tarifas-preferenciales",
-   "fecha": "2026-12-28T12:00-06:00",
-   "imagen": "https://www.nl.gob.mx/sites/default/files/repositorio/Dependencias/Servicios%20de%20Agua%20y%20Drenaje%20de%20Monterrey/Noticias/20261228_02_apoya_ayd_economia_01.png",
-   "tema": "Gobierno de Nuevo León"
   }
  ]
 }
